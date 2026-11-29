@@ -662,6 +662,13 @@
   platform: web
   description: Wordle where every guess and the answer must be a five-digit prime.
 
+- name: Rational Route
+  url: https://vxxqv.github.io/rational-route/
+  category: numbers-math
+  platform: web
+  description: Follow adjacent operations from Start to Finish to hit an exact fraction in eight moves or fewer.
+  tags: [open-source]
+
 - name: Summle
   url: https://summle.net/
   category: numbers-math
