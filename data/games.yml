@@ -2070,3 +2070,10 @@
   category: hubs
   platform: web
   description: Free crosswords, Keyword, Wridges and the daily news quiz.
+
+- name: Middle Word
+  url: https://middleword.games/
+  category: word-guessing
+  platform: web
+  description: Daily alphabetical word-narrowing puzzle where each guess tightens upper and lower dictionary bounds until you pinpoint the hidden word.
+  tags: [unlimited]
