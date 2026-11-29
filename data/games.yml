@@ -917,6 +917,13 @@
   platform: web
   description: Solve a short daily riddle, use a hint if needed, and reveal the answer when ready.
 
+- name: Rulemiss
+  url: https://webgamesdaily.com/rulemiss
+  category: logic
+  platform: web
+  description: Each daily case gives three rules and four choices; pick the one answer that matches exactly two of the rules.
+  tags: [unlimited]
+
 - name: Shikaku of the Day
   url: https://shikakuofthe.day/
   category: logic
