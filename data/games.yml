@@ -2070,3 +2070,9 @@
   category: hubs
   platform: web
   description: Free crosswords, Keyword, Wridges and the daily news quiz.
+
+- name: Guess the Gap
+  url: https://famemetric.com/en/gap
+  category: trivia
+  platform: web
+  description: Pick the pair of creators with the closest follower counts over three daily rounds, then see the real gaps.
