@@ -2070,3 +2070,9 @@
   category: hubs
   platform: web
   description: Free crosswords, Keyword, Wridges and the daily news quiz.
+
+- name: Hungerillion
+  url: https://hungerillion.net/
+  category: movies-tv
+  platform: web
+  description: Answer seven timed Hunger Games prompts, scoring more for less obvious valid characters, places and events.
