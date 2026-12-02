@@ -1494,6 +1494,12 @@
   platform: web
   description: Twelve questions a day across a fixed set of categories, with a streak to protect.
 
+- name: Enginillion
+  url: https://enginillion.org/
+  category: trivia
+  platform: web
+  description: Answer seven daily engineering prompts against a 25-second timer, where rarer correct answers score more and descend deeper into a pixel lab.
+
 - name: Factle
   url: https://frontofficesports.com/trivia/factle
   category: trivia
