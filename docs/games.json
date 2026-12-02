@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 330,
+    "games": 331,
     "categories": 18,
     "reddit": 21
   },
@@ -1096,6 +1096,17 @@
       "platform": "web",
       "description": "Wordle where every guess and the answer must be a five-digit prime.",
       "tags": []
+    },
+    {
+      "id": "rational-route",
+      "name": "Rational Route",
+      "url": "https://vxxqv.github.io/rational-route/",
+      "category": "numbers-math",
+      "platform": "web",
+      "description": "Follow adjacent operations from Start to Finish to hit an exact fraction in eight moves or fewer.",
+      "tags": [
+        "open-source"
+      ]
     },
     {
       "id": "summle",

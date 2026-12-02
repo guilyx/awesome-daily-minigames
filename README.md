@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **330 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **331 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -173,6 +173,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Numble](https://numble.wtf/) - Route through a grid of numbers and operators to hit the day's target.
 - [Numle](https://martintale.com/numle/) - Wordle but with numbers where you guess the 5-digit number in 6 or less tries.
 - [Primel](https://converged.yt/primel/) - Wordle where every guess and the answer must be a five-digit prime.
+- [Rational Route](https://vxxqv.github.io/rational-route/) - Follow adjacent operations from Start to Finish to hit an exact fraction in eight moves or fewer.
 - [Summle](https://summle.net/) - Reach the target number by chaining small sums, Countdown-style.
 - [Sumplete](https://sumplete.com/daily) - Delete numbers from a grid until every row and column adds up to its target.
 - 🟠 [Ten Blitz](https://www.reddit.com/r/TenBlitz/) - Clear rectangles whose numbers add up to 10, earning a point for each tile cleared in a three-minute daily challenge.
