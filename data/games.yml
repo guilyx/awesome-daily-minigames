@@ -1746,6 +1746,12 @@
   platform: web
   description: Identify an image from a handful of colour-sampled pixels.
 
+- name: Play Color by Number
+  url: https://playcolorbynumber.com/
+  category: visual
+  platform: web
+  description: A daily UTC color-by-number plate rendered in pixel or smooth vector modes, plus a free archive of 66 plates with zero signup or ads.
+
 - name: Play Color Guesser
   url: https://playcolorguesser.com/
   category: visual
