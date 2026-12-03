@@ -2077,3 +2077,9 @@
   category: hubs
   platform: web
   description: Free crosswords, Keyword, Wridges and the daily news quiz.
+
+- name: Enclose Horse
+  url: https://enclosehorse.org/
+  category: logic
+  platform: web
+  description: Place a limited number of fences so the horse cannot reach the edge, enclosing as much meadow as you can.
