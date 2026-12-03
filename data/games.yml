@@ -2077,3 +2077,9 @@
   category: hubs
   platform: web
   description: Free crosswords, Keyword, Wridges and the daily news quiz.
+
+- name: Witlet
+  url: https://witlet.day/
+  category: hubs
+  platform: web
+  description: Five shared daily puzzles covering word swaps, word connections, semantic clue hunting, chess-style challenges and illustrated logic.
