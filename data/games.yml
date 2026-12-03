@@ -1829,6 +1829,12 @@
   tags: [open-source]
 
 # ---------------------------------------------------------------------- arcade
+- name: Bridge Stress Test
+  url: https://antgames.ai/play/bridge-stress-test/
+  category: arcade
+  platform: web
+  description: Build a railway bridge from timber, rope, iron and steel for a daily engineering challenge with real-time stress colours and slow-motion break replay.
+
 - name: putt.day
   url: https://putt.day/play
   category: arcade
@@ -1889,6 +1895,12 @@
   category: arcade
   platform: web
   description: A daily trick-shot puzzle played with deformable billiard balls.
+
+- name: Star Against the Dark
+  url: https://antgames.ai/play/star-against-the-dark/
+  category: arcade
+  platform: web
+  description: A daily space survivor-like run where orbiting worlds whip around as weapons and line up to fire alignment beams across five epochs.
 
 # ------------------------------------------------------------------ board-card
 - name: Chess.com Daily Puzzle
