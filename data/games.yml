@@ -1358,6 +1358,13 @@
   platform: web
   description: The grid applied to world football, powered by FBref data.
 
+- name: Krillion UFC
+  url: https://krillionufc.org/
+  category: sports
+  platform: web
+  description: Name an MMA fighter for each of seven daily clues within 30 seconds and score more for rarer correct answers.
+  tags: [unlimited]
+
 - name: MLB Pickle
   url: https://www.mlbpickle.com/
   category: sports
