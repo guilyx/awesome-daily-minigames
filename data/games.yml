@@ -1364,6 +1364,13 @@
   platform: web
   description: Deduce a mystery baseball player from team, position, age and stat feedback.
 
+- name: NBA Krillion
+  url: https://guessnbaplayer.com/play/nba-krillion
+  category: sports
+  platform: web
+  description: Name NBA players for seven timed daily prompts and score more for less obvious correct answers.
+  tags: [unlimited]
+
 - name: Poeltl
   url: https://poeltl.nbpa.com/
   category: sports
