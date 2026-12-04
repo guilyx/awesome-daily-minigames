@@ -1784,6 +1784,12 @@
   platform: web
   description: A new pair of near-identical images every day.
 
+- name: Triptych
+  url: https://triptychgame.app/
+  category: visual
+  platform: web
+  description: Five daily rounds of three artworks each; name the art movement they share, and the artist for a bonus star.
+
 # -------------------------------------------------------------- science-nature
 - name: Metazooa
   url: https://metazooa.com/
