@@ -987,6 +987,12 @@
   platform: web
   description: Pin five historical events on a world map and guess the year of each one.
 
+- name: Country Caravan
+  url: https://tenminute.games/country-caravan
+  category: geography
+  platform: web
+  description: Hop across land borders from a starting country to build the chain with the most people, land or GDP in a set number of hops.
+
 - name: Countryle
   url: https://www.countryle.com/
   category: geography
