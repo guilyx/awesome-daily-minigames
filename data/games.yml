@@ -993,6 +993,12 @@
   platform: web
   description: Narrow down a country using continent, hemisphere, population and temperature clues.
 
+- name: Even Distance
+  url: https://tenminute.games/even-distance
+  category: geography
+  platform: web
+  description: Name a city as close as possible to equidistant from two given cities, across three daily pairs of rising difficulty.
+
 - name: Flagle
   url: https://www.flagle.io/
   category: geography
