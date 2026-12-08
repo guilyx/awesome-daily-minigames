@@ -1581,6 +1581,12 @@
   platform: web
   description: Put five things in the correct order — by size, date, price or whatever the day demands.
 
+- name: Quorbit
+  url: https://iquorbit.com/
+  category: trivia
+  platform: web
+  description: A free daily trivia quiz of 7 questions plus a bonus, with a Rings connect puzzle and duels with friends, covering India and the world.
+
 - name: Revealed
   url: https://www.britannica.com/games/revealed
   category: trivia
