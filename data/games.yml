@@ -1139,6 +1139,12 @@
   platform: web
   description: Sort a shuffled set of events chronologically, with themed daily rounds.
 
+- name: TimeTurtle
+  url: https://timeturtle.org/
+  category: history
+  platform: web
+  description: Visit five moments in history a day and slide to the year each one happened, from AD 1 to today.
+
 - name: WhenTaken
   url: https://whentaken.com/
   category: history
