@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 331,
+    "games": 332,
     "categories": 18,
     "reddit": 21
   },
@@ -1238,6 +1238,15 @@
       "category": "logic",
       "platform": "web",
       "description": "A daily deduction grid where each clue eliminates suspects, houses or objects.",
+      "tags": []
+    },
+    {
+      "id": "dad-s-garden-hose",
+      "name": "Dad's Garden Hose",
+      "url": "https://lieofsight.com/hose",
+      "category": "logic",
+      "platform": "web",
+      "description": "Turn the pieces of a garden hose a quarter turn at a time until every flower bed gets water, nothing leaks and the cat's bed stays dry.",
       "tags": []
     },
     {
