@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 332,
+    "games": 333,
     "categories": 18,
     "reddit": 21
   },
@@ -2468,6 +2468,15 @@
       "category": "trivia",
       "platform": "web",
       "description": "The Washington Post's daily news quiz.",
+      "tags": []
+    },
+    {
+      "id": "quorbit",
+      "name": "Quorbit",
+      "url": "https://iquorbit.com/",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Eight daily trivia questions, with a separate Rings connections puzzle.",
       "tags": []
     },
     {

@@ -1575,17 +1575,17 @@
   platform: web
   description: The Washington Post's daily news quiz.
 
-- name: Rankle
-  url: https://www.rankle.app/
-  category: trivia
-  platform: web
-  description: Put five things in the correct order — by size, date, price or whatever the day demands.
-
 - name: Quorbit
   url: https://iquorbit.com/
   category: trivia
   platform: web
   description: Eight daily trivia questions, with a separate Rings connections puzzle.
+
+- name: Rankle
+  url: https://www.rankle.app/
+  category: trivia
+  platform: web
+  description: Put five things in the correct order — by size, date, price or whatever the day demands.
 
 - name: Revealed
   url: https://www.britannica.com/games/revealed
