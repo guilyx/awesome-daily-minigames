@@ -1642,6 +1642,13 @@
   platform: web
   description: Twenty general-knowledge questions a day, generated from Wikidata facts, with each answer linked to its source item.
 
+- name: PuzzleBlip
+  url: https://puzzleblip.com/krillion/daily-challenge
+  category: trivia
+  platform: web
+  description: A daily 7-prompt rare-answer trivia game where obscure valid answers drill deeper toward Earth's core, with unlimited themed and reverse modes.
+  tags: [unlimited]
+
 # ---------------------------------------------------------------------- visual
 - name: Artle
   url: https://www.nga.gov/artle.html
