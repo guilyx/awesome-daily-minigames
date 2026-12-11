@@ -2089,3 +2089,9 @@
   category: hubs
   platform: web
   description: Free crosswords, Keyword, Wridges and the daily news quiz.
+
+- name: Daily Numberlink
+  url: https://coffeehourgames.com/daily-numberlink/
+  category: logic
+  platform: web
+  description: Connect each pair of matching numbers with non-crossing paths that together fill every square of the grid.
