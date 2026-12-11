@@ -1495,6 +1495,12 @@
   platform: web
   description: Test your tastebuds! Discover world cuisines and pinpoint where every dish comes from.
 
+- name: Batter Hurry!
+  url: https://webgamesdaily.com/batter-hurry
+  category: trivia
+  platform: web
+  description: Answer five daily trivia questions by typing, where faster answers save more pancakes from burning.
+
 - name: Clocked
   url: https://playclocked.com/
   category: trivia
