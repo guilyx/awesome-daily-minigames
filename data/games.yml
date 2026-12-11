@@ -2089,3 +2089,9 @@
   category: hubs
   platform: web
   description: Free crosswords, Keyword, Wridges and the daily news quiz.
+
+- name: Krillion Marvel
+  url: https://krillionmarvel.org/
+  category: movies-tv
+  platform: web
+  description: Answer seven timed MCU trivia prompts a day, scoring more for correct answers that fewer players give.
