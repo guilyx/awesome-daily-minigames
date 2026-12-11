@@ -2089,3 +2089,9 @@
   category: hubs
   platform: web
   description: Free crosswords, Keyword, Wridges and the daily news quiz.
+
+- name: Daily Hashi
+  url: https://coffeehourgames.com/daily-hashi/
+  category: logic
+  platform: web
+  description: Link numbered islands with bridges so each has as many bridges as its number and all islands form one connected network.
