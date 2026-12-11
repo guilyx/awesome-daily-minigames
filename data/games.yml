@@ -2089,3 +2089,9 @@
   category: hubs
   platform: web
   description: Free crosswords, Keyword, Wridges and the daily news quiz.
+
+- name: Hold the Line Daily
+  url: https://puredalek.github.io/a-guilds-tale-press-kit/hold-the-line.html?challenge=daily
+  category: arcade
+  platform: web
+  description: Clear three enemy lanes in two rounds by choosing when each recruit should slash or guard against attacks shown in advance.
