@@ -255,6 +255,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Wherecast](https://wherecast.com) - A daily city-guessing game where players use a real weather forecast to identify a mystery city in six tries.
 - [WhereTaken](https://wheretaken.teuteuf.fr/) - Guess where a photograph was taken, with proximity feedback after each attempt.
 - [World Flag Games](https://worldflagmap.com/games/daily/) - Identify ten countries from their flags, then ten more from real outlines and map positions in two shared daily challenges.
+- [Farflung Play](https://farflungplay.com/) — Guess the hidden country in six tries using great-circle distance and compass direction clues on an illustrated world map (daily + unlimited modes).
 
 ## ⏳ History & Time
 
