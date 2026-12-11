@@ -1276,6 +1276,12 @@
   platform: web
   description: Name the film from emoji clues revealed one per miss, with the genre and year shown from the start.
 
+- name: Emoji Guessing Game
+  url: https://www.500toolbox.com/tools/games/emoji-guess
+  category: movies-tv
+  platform: web
+  description: Name the film, TV show, food or phrase from one shared daily emoji clue, against a timer with three lives.
+
 - name: FilmLink
   url: https://filmlink.io/
   category: movies-tv
