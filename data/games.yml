@@ -2089,3 +2089,53 @@
   category: hubs
   platform: web
   description: Free crosswords, Keyword, Wridges and the daily news quiz.
+
+- name: Animal Guessing Game
+  url: https://gameseachday.com/animal-guessing-game
+  category: science-nature
+  platform: web
+  description: Guess the daily animal in a free browser trivia game with no sign-up.
+
+- name: Fartherle
+  url: https://gameseachday.com/fartherle
+  category: geography
+  platform: web
+  description: Guess which place is farther in a daily geography puzzle, with unlimited mode and a flag quiz.
+
+- name: Howbigle
+  url: https://gameseachday.com/howbigle
+  category: visual
+  platform: web
+  description: Estimate and rank real-world objects by size in a daily comparison puzzle.
+
+- name: Instinctle
+  url: https://gameseachday.com/instinctle
+  category: visual
+  platform: web
+  description: Judge colors by eye in a daily perception and color-intuition puzzle.
+
+- name: Peakillion
+  url: https://gameseachday.com/peakillion
+  category: trivia
+  platform: web
+  description: Daily rare-answer trivia where obscure correct answers score higher.
+
+- name: Regionle
+  url: https://gameseachday.com/regionle
+  category: logic
+  platform: web
+  description: Solve a daily Star Battle region grid in the browser with no sign-up.
+
+- name: Rungle
+  url: https://gameseachday.com/rungle
+  category: word-connections
+  platform: web
+  description: Turn one four-letter word into another one letter at a time and match the daily Par, with free unlimited 4- and 5-letter practice.
+  tags: [unlimited]
+
+- name: Threadle
+  url: https://gameseachday.com/threadle
+  category: logic
+  platform: web
+  description: Draw one continuous path through numbered dots in order to fill every cell, routing around barrier walls.
+  tags: [unlimited]
