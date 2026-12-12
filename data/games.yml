@@ -2125,3 +2125,10 @@
   category: logic
   platform: web
   description: Solve a daily Star Battle region grid in the browser with no sign-up.
+
+- name: Rungle
+  url: https://gameseachday.com/rungle
+  category: word-connections
+  platform: web
+  description: Turn one four-letter word into another one letter at a time and match the daily Par, with free unlimited 4- and 5-letter practice.
+  tags: [unlimited]
