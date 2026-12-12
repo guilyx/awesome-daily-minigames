@@ -2089,3 +2089,9 @@
   category: hubs
   platform: web
   description: Free crosswords, Keyword, Wridges and the daily news quiz.
+- name: Krillion auf Deutsch
+  url: https://krillion.de/
+  category: trivia
+  platform: web
+  description: Answer seven original German trivia questions each day and earn more points for less obvious correct answers.
+  tags: [non-english, paywalled]
