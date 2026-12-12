@@ -2132,3 +2132,10 @@
   platform: web
   description: Turn one four-letter word into another one letter at a time and match the daily Par, with free unlimited 4- and 5-letter practice.
   tags: [unlimited]
+
+- name: Threadle
+  url: https://gameseachday.com/threadle
+  category: logic
+  platform: web
+  description: Draw one continuous path through numbered dots in order to fill every cell, routing around barrier walls.
+  tags: [unlimited]
