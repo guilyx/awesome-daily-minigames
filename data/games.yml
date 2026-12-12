@@ -2089,3 +2089,9 @@
   category: hubs
   platform: web
   description: Free crosswords, Keyword, Wridges and the daily news quiz.
+
+- name: Oh My Stars
+  url: https://astroblurbs.work/games/ohmystars
+  category: trivia
+  platform: web
+  description: Guess a featured celebrity's Sun, Moon and Rising signs in a daily astrology puzzle.
