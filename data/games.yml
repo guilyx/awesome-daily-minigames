@@ -1853,6 +1853,12 @@
   platform: web
   description: A daily brick-breaking layout where everyone plays the identical board.
 
+- name: "Died Here: The Shifting Hall"
+  url: https://diedhere-ak6.pages.dev/play?daily=1
+  category: arcade
+  platform: web
+  description: Cross three daily platformer halls for stars while your ghost replays your jumps from the previous hall.
+
 - name: Dungleon
   url: https://www.dungleon.com/
   category: arcade
