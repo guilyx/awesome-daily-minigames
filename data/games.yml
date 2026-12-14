@@ -619,6 +619,12 @@
   platform: web
   description: Trace words from filled dots to open rings so the paths cover every letter of the grid without crossing.
 
+- name: WordSearchClub Daily
+  url: https://wordsearchclub.com/daily/
+  category: word-grids
+  platform: web
+  description: Find the words in a themed grid that changes daily, with a large-print layout and a printable copy.
+
 - name: WordSeekr
   url: https://www.reddit.com/r/WordSeekr/
   category: word-grids
@@ -2155,9 +2161,3 @@
   category: hubs
   platform: web
   description: Free crosswords, Keyword, Wridges and the daily news quiz.
-
-- name: WordSearchClub Daily
-  url: https://wordsearchclub.com/daily/
-  category: word-grids
-  platform: web
-  description: Find the words in a themed grid that changes daily, with a large-print layout and a printable copy.
