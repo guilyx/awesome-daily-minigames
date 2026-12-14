@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 337,
+    "games": 338,
     "categories": 18,
     "reddit": 21
   },
@@ -2365,6 +2365,15 @@
       "category": "trivia",
       "platform": "web",
       "description": "Twelve questions a day across a fixed set of categories, with a streak to protect.",
+      "tags": []
+    },
+    {
+      "id": "deep-cut",
+      "name": "Deep Cut",
+      "url": "https://gameslikewordle.org/games-like-krillion",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Answer five daily prompts in 30 seconds each, where rarer correct answers score higher.",
       "tags": []
     },
     {
