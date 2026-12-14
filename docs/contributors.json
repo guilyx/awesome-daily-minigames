@@ -2206,6 +2206,12 @@
       "title": "Revert \"Add Farflung Play to Geography & Maps\"",
       "merged": "2026-12-14",
       "login": null
+    },
+    "233": {
+      "number": 233,
+      "title": "Add a contributor ladder to the site",
+      "merged": "2026-12-14",
+      "login": null
     }
   }
 }
