@@ -2167,3 +2167,15 @@
   category: hubs
   platform: web
   description: Free crosswords, Keyword, Wridges and the daily news quiz.
+
+- name: Fartherle
+  url: https://gameseachday.com/fartherle
+  category: geography
+  platform: web
+  description: Pin a country on the world map for each of five clues and see your score instantly, with zero for a miss and more points for rarer correct picks.
+
+- name: Regionle
+  url: https://gameseachday.com/regionle
+  category: logic
+  platform: web
+  description: Place one star per row, column and colored region on an 8×8 grid that highlights conflicts, including stars that touch along an edge or at a corner.
