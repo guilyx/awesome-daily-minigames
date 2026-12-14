@@ -1,0 +1,66 @@
+name: Thank contributors
+
+# Says thank you on every merged pull request — the moment a contributor is
+# happiest with the project — and points them at the contributor ladder.
+#
+# pull_request_target runs with a write token. That is only safe because this
+# workflow never checks out or runs anything from the pull request: it reads
+# the event payload and posts one comment. Keep it that way.
+#
+# Credit follows scripts/contributors.mjs: the pull request's author, or, for a
+# `claude/issue-N` pull request opened by the maintainer's automation, whoever
+# opened issue #N. Maintainers and bots are not thanked.
+on:
+  pull_request_target:
+    types: [closed]
+    branches: [main]
+
+permissions:
+  pull-requests: write
+  issues: read
+
+jobs:
+  thank:
+    name: Thank the contributor
+    if: github.event.pull_request.merged == true
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const MAINTAINERS = ['guilyx']
+            const LADDER = 'https://guilyx.github.io/awesome-daily-minigames/#contributors'
+            const MARKER = '<!-- contributor-thanks -->'
+
+            const pr = context.payload.pull_request
+            const ownBranch = pr.head.repo?.full_name === `${context.repo.owner}/${context.repo.repo}`
+            const issue = ownBranch && /^claude\/issue-(\d+)$/.exec(pr.head.ref)?.[1]
+
+            let user = pr.user
+            if (issue) {
+              user = (await github.rest.issues.get({ ...context.repo, issue_number: Number(issue) })).data.user
+            }
+            if (!user || user.type === 'Bot' || user.login.endsWith('[bot]') || MAINTAINERS.includes(user.login)) {
+              core.info(`Nobody to thank: credit goes to ${user?.login ?? 'nobody'}.`)
+              return
+            }
+
+            // A re-run must not thank twice.
+            const comments = await github.paginate(github.rest.issues.listComments, {
+              ...context.repo,
+              issue_number: pr.number,
+              per_page: 100,
+            })
+            if (comments.some((comment) => comment.body?.includes(MARKER))) {
+              core.info('Already thanked.')
+              return
+            }
+
+            await github.rest.issues.createComment({
+              ...context.repo,
+              issue_number: pr.number,
+              body:
+                `🎉 Thanks @${user.login}! You're now on the [contributors ladder](${LADDER}). ` +
+                `If the list helps you, a ⭐ helps others find it.\n\n${MARKER}`,
+            })
+            core.info(`Thanked @${user.login}.`)

@@ -12,6 +12,7 @@
     "build": "node scripts/build.mjs",
     "validate": "node scripts/validate.mjs",
     "sort": "node scripts/sort.mjs",
+    "contributors": "node scripts/contributors.mjs",
     "check": "npm run sort && npm run validate && npm run build",
     "test": "npm run check"
   },
