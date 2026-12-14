@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 340,
+    "games": 341,
     "categories": 18,
     "reddit": 21
   },
@@ -3221,6 +3221,17 @@
       "platform": "web",
       "description": "Quordle, Blossom and friends, hosted by the dictionary itself.",
       "tags": []
+    },
+    {
+      "id": "minigamedaily",
+      "name": "MiniGameDaily",
+      "url": "https://minigamedaily.com/",
+      "category": "hubs",
+      "platform": "web",
+      "description": "Free daily browser puzzle hub with 25-second rarity-scoring trivia drills, daily consensus surveys, and an interactive 197-country world map game.",
+      "tags": [
+        "unlimited"
+      ]
     },
     {
       "id": "netflix-puzzled",

@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **340 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **341 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -464,6 +464,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Lex.Games](https://lex.games/) - Six free word puzzles a day, including a mini crossword and a Connections variant.
 - [LinkedIn Games](https://www.linkedin.com/games/) - Queens, Tango, Zip, Pinpoint and Crossclimb — free, but you need a LinkedIn account.
 - [Merriam-Webster Games](https://www.merriam-webster.com/games) - Quordle, Blossom and friends, hosted by the dictionary itself.
+- [MiniGameDaily](https://minigamedaily.com/) - Free daily browser puzzle hub with 25-second rarity-scoring trivia drills, daily consensus surveys, and an interactive 197-country world map game.
 - [Netflix Puzzled](https://www.netflix.com/tudum/puzzled) - Netflix's free daily puzzle collection — sudoku, jigsaws, crosswords and word games.
 - [The New Yorker Puzzles & Games](https://www.newyorker.com/puzzles-and-games-dept) - Crosswords, cryptics and original word games from the magazine.
 - [Nibble Games](https://nibble.games/) - A set of short pencil-and-paper style puzzles refreshed daily.
