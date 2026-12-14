@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 336,
+    "games": 337,
     "categories": 18,
     "reddit": 21
   },
@@ -2487,6 +2487,17 @@
       "platform": "web",
       "description": "Put five things in the correct order — by size, date, price or whatever the day demands.",
       "tags": []
+    },
+    {
+      "id": "rare-answer-games",
+      "name": "Rare Answer Games",
+      "url": "https://rareanswergames.wiki/",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Answer seven daily open-ended prompts in 25 seconds each and score higher for rarer valid answers on a 7,000-meter depth scale.",
+      "tags": [
+        "unlimited"
+      ]
     },
     {
       "id": "revealed",
