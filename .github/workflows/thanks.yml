@@ -5,7 +5,12 @@ name: Thank contributors
 #
 # pull_request_target runs with a write token. That is only safe because this
 # workflow never checks out or runs anything from the pull request: it reads
-# the event payload and posts one comment. Keep it that way.
+# the event payload and posts one comment. Keep it that way. Event fields reach
+# the script through env, never through ${{ }} inside `run`, so a crafted
+# branch name cannot inject shell.
+#
+# It uses no actions, only the gh CLI that ships on the runner, so it works
+# whatever the repository's list of allowed actions is.
 #
 # Credit follows scripts/contributors.mjs: the pull request's author, or, for a
 # `claude/issue-N` pull request opened by the maintainer's automation, whoever
@@ -25,42 +30,40 @@ jobs:
     if: github.event.pull_request.merged == true
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/github-script@v7
-        with:
-          script: |
-            const MAINTAINERS = ['guilyx']
-            const LADDER = 'https://guilyx.github.io/awesome-daily-minigames/#contributors'
-            const MARKER = '<!-- contributor-thanks -->'
+      - name: Comment on the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          AUTHOR: ${{ github.event.pull_request.user.login }}
+          AUTHOR_TYPE: ${{ github.event.pull_request.user.type }}
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+        run: |
+          set -euo pipefail
+          MAINTAINERS=" guilyx "
+          LADDER="https://guilyx.github.io/awesome-daily-minigames/#contributors"
+          MARKER="<!-- contributor-thanks -->"
 
-            const pr = context.payload.pull_request
-            const ownBranch = pr.head.repo?.full_name === `${context.repo.owner}/${context.repo.repo}`
-            const issue = ownBranch && /^claude\/issue-(\d+)$/.exec(pr.head.ref)?.[1]
+          login="$AUTHOR"
+          type="$AUTHOR_TYPE"
+          if [[ "$HEAD_REPO" == "$REPO" && "$HEAD_REF" =~ ^claude/issue-([0-9]+)$ ]]; then
+            read -r login type < <(gh api "repos/$REPO/issues/${BASH_REMATCH[1]}" --jq '"\(.user.login) \(.user.type)"')
+          fi
 
-            let user = pr.user
-            if (issue) {
-              user = (await github.rest.issues.get({ ...context.repo, issue_number: Number(issue) })).data.user
-            }
-            if (!user || user.type === 'Bot' || user.login.endsWith('[bot]') || MAINTAINERS.includes(user.login)) {
-              core.info(`Nobody to thank: credit goes to ${user?.login ?? 'nobody'}.`)
-              return
-            }
+          if [[ -z "$login" || "$type" == "Bot" || "$login" == *"[bot]" || "$MAINTAINERS" == *" $login "* ]]; then
+            echo "Nobody to thank: credit goes to ${login:-nobody}."
+            exit 0
+          fi
 
-            // A re-run must not thank twice.
-            const comments = await github.paginate(github.rest.issues.listComments, {
-              ...context.repo,
-              issue_number: pr.number,
-              per_page: 100,
-            })
-            if (comments.some((comment) => comment.body?.includes(MARKER))) {
-              core.info('Already thanked.')
-              return
-            }
+          # A re-run must not thank twice.
+          if gh api --paginate "repos/$REPO/issues/$PR_NUMBER/comments" --jq '.[].body' | grep -qF "$MARKER"; then
+            echo "Already thanked."
+            exit 0
+          fi
 
-            await github.rest.issues.createComment({
-              ...context.repo,
-              issue_number: pr.number,
-              body:
-                `🎉 Thanks @${user.login}! You're now on the [contributors ladder](${LADDER}). ` +
-                `If the list helps you, a ⭐ helps others find it.\n\n${MARKER}`,
-            })
-            core.info(`Thanked @${user.login}.`)
+          body=$(printf '%s\n\n%s' \
+            "🎉 Thanks @$login! You're now on the [contributors ladder]($LADDER). If the list helps you, a ⭐ helps others find it." \
+            "$MARKER")
+          gh api "repos/$REPO/issues/$PR_NUMBER/comments" -f body="$body" --silent
+          echo "Thanked @$login."
