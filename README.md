@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **339 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **340 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -334,6 +334,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [LoLdle](https://loldle.net/) - League of Legends champion deduction across classic, quote, ability and splash art modes.
 - [LoLdoku](https://www.loldoku.gg/) - Fill a League of Legends champion grid, identify champions from attribute clues, or guess their silhouettes.
 - [Minecraftle](https://minecraftle.zachmanson.com/) - Wordle played on a crafting table — reach the target item through valid recipes.
+- [Minellion Games](https://minelliongames.com/) - Seven 25-second Minecraft 1.21+ trivia prompts where rarer valid answers dig deeper toward Y-64 Bedrock, plus unlimited drills and a 5-bot party mode.
 - [Pokedle](https://pokedle.net/) - Guess the Pokémon from type, generation, habitat and stat comparisons.
 - [Pokedoku](https://pokedoku.com/) - The Immaculate Grid format applied to the National Pokédex.
 - [Seekade](https://seekade.com/) - Word search featuring a new video game theme every day.

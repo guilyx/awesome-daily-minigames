@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 339,
+    "games": 340,
     "categories": 18,
     "reddit": 21
   },
@@ -2286,6 +2286,18 @@
       "description": "Wordle played on a crafting table — reach the target item through valid recipes.",
       "tags": [
         "open-source"
+      ]
+    },
+    {
+      "id": "minellion-games",
+      "name": "Minellion Games",
+      "url": "https://minelliongames.com/",
+      "category": "video-games",
+      "platform": "web",
+      "description": "Seven 25-second Minecraft 1.21+ trivia prompts where rarer valid answers dig deeper toward Y-64 Bedrock, plus unlimited drills and a 5-bot party mode.",
+      "tags": [
+        "unlimited",
+        "multiplayer"
       ]
     },
     {
