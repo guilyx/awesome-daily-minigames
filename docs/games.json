@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 334,
+    "games": 335,
     "categories": 18,
     "reddit": 21
   },
@@ -2848,6 +2848,15 @@
       "category": "science-nature",
       "platform": "web",
       "description": "Pin down a periodic-table element using group, period and physical property hints.",
+      "tags": []
+    },
+    {
+      "id": "guess-the-animal-game",
+      "name": "Guess the Animal Game",
+      "url": "https://guesstheanimalgame.com/",
+      "category": "science-nature",
+      "platform": "web",
+      "description": "Identify the day's wild animal in eight guesses using taxonomy, continent, habitat, mass, silhouette and animal-call clues.",
       "tags": []
     },
     {
