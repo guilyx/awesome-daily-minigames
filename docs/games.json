@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 335,
+    "games": 336,
     "categories": 18,
     "reddit": 21
   },
@@ -2941,6 +2941,17 @@
       "platform": "web",
       "description": "A physics-golf daily that lives up to its name.",
       "tags": []
+    },
+    {
+      "id": "mini-golf",
+      "name": "Mini Golf",
+      "url": "https://golf.dayplaygames.com/",
+      "category": "arcade",
+      "platform": "web",
+      "description": "Putt one hole from each of nine courses in the shared daily round, or trade shots with a friend in a live six-hole duel.",
+      "tags": [
+        "multiplayer"
+      ]
     },
     {
       "id": "minigolfle",
