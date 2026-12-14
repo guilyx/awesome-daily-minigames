@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 345,
+    "games": 347,
     "categories": 18,
     "reddit": 21
   },
@@ -1505,6 +1505,15 @@
       "tags": []
     },
     {
+      "id": "regionle",
+      "name": "Regionle",
+      "url": "https://gameseachday.com/regionle",
+      "category": "logic",
+      "platform": "web",
+      "description": "Place one star per row, column and colored region on an 8×8 grid that highlights conflicts, including stars that touch along an edge or at a corner.",
+      "tags": []
+    },
+    {
       "id": "rex-s-fetch",
       "name": "Rex's Fetch",
       "url": "https://lieofsight.com/fetch",
@@ -1624,6 +1633,15 @@
       "category": "geography",
       "platform": "web",
       "description": "Narrow down a country using continent, hemisphere, population and temperature clues.",
+      "tags": []
+    },
+    {
+      "id": "fartherle",
+      "name": "Fartherle",
+      "url": "https://gameseachday.com/fartherle",
+      "category": "geography",
+      "platform": "web",
+      "description": "Pin a country on the world map for each of five clues and see your score instantly, with zero for a miss and more points for rarer correct picks.",
       "tags": []
     },
     {

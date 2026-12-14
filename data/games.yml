@@ -931,6 +931,12 @@
   platform: web
   description: A hexagonal crossword where every line is a regular expression you have to satisfy.
 
+- name: Regionle
+  url: https://gameseachday.com/regionle
+  category: logic
+  platform: web
+  description: Place one star per row, column and colored region on an 8×8 grid that highlights conflicts, including stars that touch along an edge or at a corner.
+
 - name: Rex's Fetch
   url: https://lieofsight.com/fetch
   category: logic
@@ -1011,6 +1017,12 @@
   category: geography
   platform: web
   description: Narrow down a country using continent, hemisphere, population and temperature clues.
+
+- name: Fartherle
+  url: https://gameseachday.com/fartherle
+  category: geography
+  platform: web
+  description: Pin a country on the world map for each of five clues and see your score instantly, with zero for a miss and more points for rarer correct picks.
 
 - name: Flagle
   url: https://www.flagle.io/
@@ -2167,15 +2179,3 @@
   category: hubs
   platform: web
   description: Free crosswords, Keyword, Wridges and the daily news quiz.
-
-- name: Fartherle
-  url: https://gameseachday.com/fartherle
-  category: geography
-  platform: web
-  description: Pin a country on the world map for each of five clues and see your score instantly, with zero for a miss and more points for rarer correct picks.
-
-- name: Regionle
-  url: https://gameseachday.com/regionle
-  category: logic
-  platform: web
-  description: Place one star per row, column and colored region on an 8×8 grid that highlights conflicts, including stars that touch along an edge or at a corner.

@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **345 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **347 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -221,6 +221,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Pips Hints](https://pipshints.org/) - Daily hints and answers for the NYT Pips domino puzzle, plus free unlimited Pips puzzles to play.
 - [Queens](https://www.linkedin.com/games/queens) - Place one crown per row, column and colour region without any two touching.
 - [Regexle](https://regexle.com/) - A hexagonal crossword where every line is a regular expression you have to satisfy.
+- [Regionle](https://gameseachday.com/regionle) - Place one star per row, column and colored region on an 8×8 grid that highlights conflicts, including stars that touch along an edge or at a corner.
 - [Rex's Fetch](https://lieofsight.com/fetch) - Lead a dog through every square of the yard exactly once to his ball without crossing his own trail.
 - [Riddle of the Day](https://brainbreaklab.com/riddle-of-the-day/) - Solve a short daily riddle, use a hint if needed, and reveal the answer when ready.
 - [Shikaku of the Day](https://shikakuofthe.day/) - Cut a grid into rectangles so that each one contains exactly one number equal to its area.
@@ -239,6 +240,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Worldle](https://worldle.teuteuf.fr/) - Name the country from its silhouette, with distance and bearing hints after each miss.
 - [Chartered](https://playchartered.com/) - Pin five historical events on a world map and guess the year of each one.
 - [Countryle](https://www.countryle.com/) - Narrow down a country using continent, hemisphere, population and temperature clues.
+- [Fartherle](https://gameseachday.com/fartherle) - Pin a country on the world map for each of five clues and see your score instantly, with zero for a miss and more points for rarer correct picks.
 - [Flagle](https://www.flagle.io/) - A flag revealed one tile at a time; guess it before the whole thing is uncovered.
 - [GeoGrid](https://www.geogridgame.com/) - Fill a 3x3 grid with countries that satisfy both the row and the column criteria.
 - [Geonections](https://geonections.com/) - Connections, but every group is a geographic category.
