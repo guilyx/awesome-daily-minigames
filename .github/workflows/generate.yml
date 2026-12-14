@@ -23,6 +23,9 @@ on:
 
 permissions:
   contents: write
+  # Read-only, for the contributor ladder: merged pull requests and the issues behind them.
+  pull-requests: read
+  issues: read
 
 # One regeneration at a time; two racing runs would fight over the push.
 concurrency:
@@ -50,16 +53,25 @@ jobs:
           npm run sort
           npm run build
 
+      # The site's contributor ladder comes from the GitHub API, which is why it
+      # is refreshed here on main and never in pull request CI. Committing it
+      # keeps the cache current, so each run only looks up new merges. It does
+      # not fail the job: if GitHub is unreachable the committed file stays.
+      - name: Refresh contributor ladder
+        run: npm run contributors
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
       - name: Commit if anything changed
         run: |
-          if git diff --quiet -- data/games.yml README.md docs/games.json; then
+          if git diff --quiet -- data/games.yml README.md docs/games.json docs/contributors.json; then
             echo "Generated files already up to date — nothing to commit."
             exit 0
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/games.yml README.md docs/games.json
+          git add data/games.yml README.md docs/games.json docs/contributors.json
           git commit -m "Regenerate README and site data
 
           Rebuilt from data/*.yml by the Regenerate workflow."
