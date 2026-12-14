@@ -103,6 +103,13 @@
   platform: web
   description: Wordle where the game lies to you once per guess and you have to work out which tile it was.
 
+- name: Middle Word
+  url: https://middleword.games/
+  category: word-guessing
+  platform: web
+  description: Daily alphabetical word-narrowing puzzle where each guess tightens upper and lower dictionary bounds until you pinpoint the hidden word.
+  tags: [unlimited]
+
 - name: Octordle
   url: https://www.britannica.com/games/octordle/
   category: word-guessing
@@ -2122,10 +2129,3 @@
   category: hubs
   platform: web
   description: Free crosswords, Keyword, Wridges and the daily news quiz.
-
-- name: Middle Word
-  url: https://middleword.games/
-  category: word-guessing
-  platform: web
-  description: Daily alphabetical word-narrowing puzzle where each guess tightens upper and lower dictionary bounds until you pinpoint the hidden word.
-  tags: [unlimited]
