@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 341,
+    "games": 342,
     "categories": 18,
     "reddit": 21
   },
@@ -2855,6 +2855,15 @@
       "category": "visual",
       "platform": "web",
       "description": "A new pair of near-identical images every day.",
+      "tags": []
+    },
+    {
+      "id": "triptych",
+      "name": "Triptych",
+      "url": "https://triptychgame.app/",
+      "category": "visual",
+      "platform": "web",
+      "description": "Five daily rounds of three artworks each; name the art movement they share, and the artist for a bonus star.",
       "tags": []
     },
     {
