@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 333,
+    "games": 334,
     "categories": 18,
     "reddit": 21
   },
@@ -2764,6 +2764,17 @@
       "platform": "web",
       "description": "Guess which of two real-world numbers is bigger, from box office grosses to country populations, across a shared daily board.",
       "tags": []
+    },
+    {
+      "id": "play-size-comparison",
+      "name": "Play Size Comparison",
+      "url": "https://playsizecomparison.com/",
+      "category": "visual",
+      "platform": "web",
+      "description": "Judge the real-world scale of 3D-rendered objects, animals, landmarks and countries across five escalating daily rounds.",
+      "tags": [
+        "unlimited"
+      ]
     },
     {
       "id": "prompt-duel",

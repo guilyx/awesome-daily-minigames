@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **333 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **334 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -396,6 +396,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Picsey](https://picsey.io/) - Identify an image from a handful of colour-sampled pixels.
 - [Play Color Guesser](https://playcolorguesser.com/) - A logo, flag, Pokémon or football crest appears in grey; pick its exact colour from memory within 20 seconds.
 - [Play Higher Lower](https://playhigherlower.com/daily) - Guess which of two real-world numbers is bigger, from box office grosses to country populations, across a shared daily board.
+- [Play Size Comparison](https://playsizecomparison.com/) - Judge the real-world scale of 3D-rendered objects, animals, landmarks and countries across five escalating daily rounds.
 - [Prompt Duel](https://prompt-duel-delta.vercel.app/?daily) - Describe the day's AI-generated picture in 60 seconds; an image model paints your words and an AI judge scores the match from 0 to 100.
 - [Scrandle](https://scrandle.com/) - Two foods head to head, and you have to call which one packs more calories.
 - [SizeGuess](https://sizeguess.com/) - Resize real-world objects against a known reference over five daily rounds, then see the true measurement and how close you got.
