@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 342,
+    "games": 343,
     "categories": 18,
     "reddit": 21
   },
@@ -1833,6 +1833,15 @@
       "category": "history",
       "platform": "web",
       "description": "Sort a shuffled set of events chronologically, with themed daily rounds.",
+      "tags": []
+    },
+    {
+      "id": "timeturtle",
+      "name": "TimeTurtle",
+      "url": "https://timeturtle.org/",
+      "category": "history",
+      "platform": "web",
+      "description": "Visit five moments in history a day and slide to the year each one happened, from AD 1 to today.",
       "tags": []
     },
     {
