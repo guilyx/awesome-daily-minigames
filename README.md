@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **361 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **366 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -198,9 +198,11 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Clues by Sam](https://cluesbysam.com/) - A daily deduction grid where each clue eliminates suspects, houses or objects.
 - [Dad's Garden Hose](https://lieofsight.com/hose) - Turn the pieces of a garden hose a quarter turn at a time until every flower bed gets water, nothing leaks and the cat's bed stays dry.
 - [Daily Akari](https://dailyakari.com/) - Light up every square of a grid without letting two bulbs see each other.
+- [Daily Numberlink](https://coffeehourgames.com/daily-numberlink/) - Connect each pair of matching numbers with non-crossing paths that together fill every square of the grid.
 - [Daily train puzzle](https://griffinley.com/harold-miller/inglenook/) - Shunt eight numbered train cars across three short tracks to line up the day's five in the fewest moves.
 - [Domino Fit](https://dominofit.isotropic.us/) - Pack dominoes into an awkward grid so that the numbers line up correctly.
 - [Dusty's Rounds](https://lieofsight.com/dusty) - Give a robot vacuum a short row of moves that it repeats until every crumb in the room is gone; a bump skips a move.
+- [Enclose Horse](https://enclosehorse.org/) - Place a limited number of fences so the horse cannot reach the edge, enclosing as much meadow as you can.
 - 💰 [features](https://features.games/) - Drag dots until no lines cross on eight shared daily untangling boards, with frozen, fused and linked dot twists.
 - [Fibs' Laser Chase](https://lieofsight.com/laser) - Turn small mirrors around a living room to bounce a laser pointer's beam onto the cat.
 - [Figure](https://figure.game/) - Clear a colour grid in a fixed number of moves by chaining matching tiles.
@@ -243,6 +245,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Chartered](https://playchartered.com/) - Pin five historical events on a world map and guess the year of each one.
 - [Country Caravan](https://tenminute.games/country-caravan) - Hop across land borders from a starting country to build the chain with the most people, land or GDP in a set number of hops.
 - [Countryle](https://www.countryle.com/) - Narrow down a country using continent, hemisphere, population and temperature clues.
+- [Even Distance](https://tenminute.games/even-distance) - Name a city as close as possible to equidistant from two given cities, across three daily pairs of rising difficulty.
 - [Fartherle](https://gameseachday.com/fartherle) - Pin a country on the world map for each of five clues and see your score instantly, with zero for a miss and more points for rarer correct picks.
 - [Flagle](https://www.flagle.io/) - A flag revealed one tile at a time; guess it before the whole thing is uncovered.
 - [GeoGrid](https://www.geogridgame.com/) - Fill a 3x3 grid with countries that satisfy both the row and the column criteria.
@@ -361,9 +364,11 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 
 - [FoodieGame](https://www.foodiegame.org/) - Test your tastebuds! Discover world cuisines and pinpoint where every dish comes from.
 - [Age of the Day](https://ageoftheday.com/) - Ten shared nostalgia questions estimate your age every day, with a result card, streak and friend challenge link.
+- [Batter Hurry!](https://webgamesdaily.com/batter-hurry) - Answer five daily trivia questions by typing, where faster answers save more pancakes from burning.
 - [Clocked](https://playclocked.com/) - Twenty general-knowledge questions against a five-minute clock; type answers in any order and they slot into place.
 - [Daily Dozen Trivia](https://dailydozentrivia.com/) - Twelve questions a day across a fixed set of categories, with a streak to protect.
 - [Deep Cut](https://gameslikewordle.org/games-like-krillion) - Answer five daily prompts in 30 seconds each, where rarer correct answers score higher.
+- [Enginillion](https://enginillion.org/) - Answer seven daily engineering prompts against a 25-second timer, where rarer correct answers score more and descend deeper into a pixel lab.
 - [Factle](https://frontofficesports.com/trivia/factle) - Guess the entries in a real top-five list, ranked in the right order.
 - [Floored](https://playfloored.com/) - Five ranked lists a day, each with a target rank; guess any item to see its rank and work higher or lower until you land on it.
 - [FoodGuessr](https://www.foodguessr.com/) - Name the country a dish comes from, three plates a day.

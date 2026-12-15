@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 361,
+    "games": 366,
     "categories": 18,
     "reddit": 21
   },
@@ -1290,6 +1290,15 @@
       "tags": []
     },
     {
+      "id": "daily-numberlink",
+      "name": "Daily Numberlink",
+      "url": "https://coffeehourgames.com/daily-numberlink/",
+      "category": "logic",
+      "platform": "web",
+      "description": "Connect each pair of matching numbers with non-crossing paths that together fill every square of the grid.",
+      "tags": []
+    },
+    {
       "id": "daily-train-puzzle",
       "name": "Daily train puzzle",
       "url": "https://griffinley.com/harold-miller/inglenook/",
@@ -1314,6 +1323,15 @@
       "category": "logic",
       "platform": "web",
       "description": "Give a robot vacuum a short row of moves that it repeats until every crumb in the room is gone; a bump skips a move.",
+      "tags": []
+    },
+    {
+      "id": "enclose-horse",
+      "name": "Enclose Horse",
+      "url": "https://enclosehorse.org/",
+      "category": "logic",
+      "platform": "web",
+      "description": "Place a limited number of fences so the horse cannot reach the edge, enclosing as much meadow as you can.",
       "tags": []
     },
     {
@@ -1664,6 +1682,15 @@
       "category": "geography",
       "platform": "web",
       "description": "Narrow down a country using continent, hemisphere, population and temperature clues.",
+      "tags": []
+    },
+    {
+      "id": "even-distance",
+      "name": "Even Distance",
+      "url": "https://tenminute.games/even-distance",
+      "category": "geography",
+      "platform": "web",
+      "description": "Name a city as close as possible to equidistant from two given cities, across three daily pairs of rising difficulty.",
       "tags": []
     },
     {
@@ -2496,6 +2523,15 @@
       "tags": []
     },
     {
+      "id": "batter-hurry",
+      "name": "Batter Hurry!",
+      "url": "https://webgamesdaily.com/batter-hurry",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Answer five daily trivia questions by typing, where faster answers save more pancakes from burning.",
+      "tags": []
+    },
+    {
       "id": "clocked",
       "name": "Clocked",
       "url": "https://playclocked.com/",
@@ -2520,6 +2556,15 @@
       "category": "trivia",
       "platform": "web",
       "description": "Answer five daily prompts in 30 seconds each, where rarer correct answers score higher.",
+      "tags": []
+    },
+    {
+      "id": "enginillion",
+      "name": "Enginillion",
+      "url": "https://enginillion.org/",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Answer seven daily engineering prompts against a 25-second timer, where rarer correct answers score more and descend deeper into a pixel lab.",
       "tags": []
     },
     {

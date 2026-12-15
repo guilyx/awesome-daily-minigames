@@ -795,6 +795,12 @@
   platform: web
   description: Link numbered islands with bridges so each has as many bridges as its number and all islands form one connected network.
 
+- name: Daily Numberlink
+  url: https://coffeehourgames.com/daily-numberlink/
+  category: logic
+  platform: web
+  description: Connect each pair of matching numbers with non-crossing paths that together fill every square of the grid.
+
 - name: Daily train puzzle
   url: https://griffinley.com/harold-miller/inglenook/
   category: logic
@@ -812,6 +818,12 @@
   category: logic
   platform: web
   description: Give a robot vacuum a short row of moves that it repeats until every crumb in the room is gone; a bump skips a move.
+
+- name: Enclose Horse
+  url: https://enclosehorse.org/
+  category: logic
+  platform: web
+  description: Place a limited number of fences so the horse cannot reach the edge, enclosing as much meadow as you can.
 
 - name: features
   url: https://features.games/
@@ -1043,6 +1055,12 @@
   category: geography
   platform: web
   description: Narrow down a country using continent, hemisphere, population and temperature clues.
+
+- name: Even Distance
+  url: https://tenminute.games/even-distance
+  category: geography
+  platform: web
+  description: Name a city as close as possible to equidistant from two given cities, across three daily pairs of rising difficulty.
 
 - name: Fartherle
   url: https://gameseachday.com/fartherle
@@ -1596,6 +1614,12 @@
   platform: web
   description: Ten shared nostalgia questions estimate your age every day, with a result card, streak and friend challenge link.
 
+- name: Batter Hurry!
+  url: https://webgamesdaily.com/batter-hurry
+  category: trivia
+  platform: web
+  description: Answer five daily trivia questions by typing, where faster answers save more pancakes from burning.
+
 - name: Clocked
   url: https://playclocked.com/
   category: trivia
@@ -1613,6 +1637,12 @@
   category: trivia
   platform: web
   description: Answer five daily prompts in 30 seconds each, where rarer correct answers score higher.
+
+- name: Enginillion
+  url: https://enginillion.org/
+  category: trivia
+  platform: web
+  description: Answer seven daily engineering prompts against a 25-second timer, where rarer correct answers score more and descend deeper into a pixel lab.
 
 - name: Factle
   url: https://frontofficesports.com/trivia/factle
