@@ -862,7 +862,14 @@
   platform: web
   description: "A nonogram knitted in yarn: fill runs of squares to match each row and column's numbers until the picture appears."
 
-- name: Ink Side Down
+- name: Hence
+  url: https://hencegame.com
+  category: logic
+  platform: web
+  description: Place picture tiles on a logic grid using playful picture clues instead of written text, always solvable by pure deduction with no guessing.
+  tags: [multiplayer]
+          
+  - name: Ink Side Down
   url: https://arkai.win/games/ink-side-down/
   category: logic
   platform: web
