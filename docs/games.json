@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 366,
+    "games": 367,
     "categories": 18,
     "reddit": 21
   },
@@ -1287,6 +1287,15 @@
       "category": "logic",
       "platform": "web",
       "description": "Light up every square of a grid without letting two bulbs see each other.",
+      "tags": []
+    },
+    {
+      "id": "daily-hashi",
+      "name": "Daily Hashi",
+      "url": "https://coffeehourgames.com/daily-hashi/",
+      "category": "logic",
+      "platform": "web",
+      "description": "Link numbered islands with bridges so each has as many bridges as its number and all islands form one connected network.",
       "tags": []
     },
     {
