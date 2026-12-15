@@ -1258,6 +1258,23 @@
     },
     {
       "rank": 20,
+      "login": "eliasrh",
+      "avatar": "https://avatars.githubusercontent.com/u/22649190?v=4",
+      "url": "https://github.com/eliasrh",
+      "contributions": 1,
+      "first": "2026-12-15",
+      "last": "2026-12-15",
+      "recent": [
+        {
+          "title": "Add Afterchime Daily to Logic & Deduction",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/236",
+          "merged": "2026-12-15"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
       "login": "istvan-kreisz",
       "avatar": "https://avatars.githubusercontent.com/u/22828003?v=4",
       "url": "https://github.com/istvan-kreisz",
@@ -2550,6 +2567,17 @@
       "title": "Run the thank-you bot on push instead of pull_request_target",
       "merged": "2026-12-14",
       "login": null
+    },
+    "237": {
+      "number": 237,
+      "title": "Add Afterchime Daily to Logic & Deduction",
+      "merged": "2026-12-15",
+      "login": "eliasrh",
+      "issue": 236,
+      "userId": 22649190,
+      "added": [
+        "Afterchime Daily"
+      ]
     }
   }
 }

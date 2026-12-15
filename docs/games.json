@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 360,
+    "games": 361,
     "categories": 18,
     "reddit": 21
   },
@@ -1172,6 +1172,17 @@
       "platform": "web",
       "description": "Tune and reorder cipher transformations until the daily encrypted phrase becomes readable.",
       "tags": []
+    },
+    {
+      "id": "afterchime-daily",
+      "name": "Afterchime Daily",
+      "url": "https://afterchime.com/daily",
+      "category": "logic",
+      "platform": "web",
+      "description": "Light cells that wake their neighbours on set beats so the day's bells ring on time, adding four notes to a weekly song.",
+      "tags": [
+        "paywalled"
+      ]
     },
     {
       "id": "alembic",
