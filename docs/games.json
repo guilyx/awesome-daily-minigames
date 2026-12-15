@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 363,
+    "games": 364,
     "categories": 18,
     "reddit": 21
   },
@@ -1673,6 +1673,15 @@
       "category": "geography",
       "platform": "web",
       "description": "Narrow down a country using continent, hemisphere, population and temperature clues.",
+      "tags": []
+    },
+    {
+      "id": "even-distance",
+      "name": "Even Distance",
+      "url": "https://tenminute.games/even-distance",
+      "category": "geography",
+      "platform": "web",
+      "description": "Name a city as close as possible to equidistant from two given cities, across three daily pairs of rising difficulty.",
       "tags": []
     },
     {
