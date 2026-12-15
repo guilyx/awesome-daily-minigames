@@ -1885,7 +1885,13 @@
   platform: web
   description: Deduce the day's chemical compound from its formula and properties.
 
-- name: Elemingle
+- name: CosmoRandom
+  url: https://cosmorandom.space/daily/
+  category: science-nature
+  platform: web
+  description: Guess the day's mystery celestial body in six guesses from progressive scientific clues.
+        
+  - name: Elemingle
   url: https://elemingle.com/
   category: science-nature
   platform: web
