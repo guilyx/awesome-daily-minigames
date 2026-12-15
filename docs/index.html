@@ -72,6 +72,14 @@
           >
         </p>
 
+        <p class="thanks" id="thanks" hidden>
+          <span class="thanks__faces" aria-hidden="true"></span>
+          <span>
+            Built with help from
+            <a href="#contributors"><strong data-count="contributors">—</strong> contributors</a> — thank you!
+          </span>
+        </p>
+
         <div class="controls">
           <div class="search">
             <span class="search__icon" aria-hidden="true">⌕</span>
@@ -127,6 +135,19 @@
           <a href="https://github.com/guilyx/awesome-daily-minigames#readme">README</a>.
         </p>
       </noscript>
+
+      <section id="contributors" class="ladder" aria-labelledby="ladder-title" hidden>
+        <h2 id="ladder-title">🏆 Contributor ladder</h2>
+        <p class="ladder__blurb">
+          The people who brought games to this list, ranked by how many they added — thank you! Want your name
+          on it?
+          <a href="https://github.com/guilyx/awesome-daily-minigames/issues/new/choose">Suggest a game</a>.
+        </p>
+        <ol class="podium" id="podium"></ol>
+        <ol class="ladder__list" id="ladder-list"></ol>
+        <button id="ladder-more" class="button button--ghost ladder__more" type="button" hidden></button>
+        <p class="ladder__note" id="ladder-note"></p>
+      </section>
 
       <section id="resources" class="resources"></section>
     </main>

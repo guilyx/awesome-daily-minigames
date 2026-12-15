@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 332,
+    "games": 361,
     "categories": 18,
     "reddit": 21
   },
@@ -253,6 +253,17 @@
       "platform": "web",
       "description": "Wordle where the game lies to you once per guess and you have to work out which tile it was.",
       "tags": []
+    },
+    {
+      "id": "middle-word",
+      "name": "Middle Word",
+      "url": "https://middleword.games/",
+      "category": "word-guessing",
+      "platform": "web",
+      "description": "Daily alphabetical word-narrowing puzzle where each guess tightens upper and lower dictionary bounds until you pinpoint the hidden word.",
+      "tags": [
+        "unlimited"
+      ]
     },
     {
       "id": "octordle",
@@ -1024,6 +1035,15 @@
       "tags": []
     },
     {
+      "id": "wordsearchclub-daily",
+      "name": "WordSearchClub Daily",
+      "url": "https://wordsearchclub.com/daily/",
+      "category": "word-grids",
+      "platform": "web",
+      "description": "Find the words in a themed grid that changes daily, with a large-print layout and a printable copy.",
+      "tags": []
+    },
+    {
       "id": "wordseekr",
       "name": "WordSeekr",
       "url": "https://www.reddit.com/r/WordSeekr/",
@@ -1152,6 +1172,17 @@
       "platform": "web",
       "description": "Tune and reorder cipher transformations until the daily encrypted phrase becomes readable.",
       "tags": []
+    },
+    {
+      "id": "afterchime-daily",
+      "name": "Afterchime Daily",
+      "url": "https://afterchime.com/daily",
+      "category": "logic",
+      "platform": "web",
+      "description": "Light cells that wake their neighbours on set beats so the day's bells ring on time, adding four notes to a weekly song.",
+      "tags": [
+        "paywalled"
+      ]
     },
     {
       "id": "alembic",
@@ -1485,6 +1516,15 @@
       "tags": []
     },
     {
+      "id": "regionle",
+      "name": "Regionle",
+      "url": "https://gameseachday.com/regionle",
+      "category": "logic",
+      "platform": "web",
+      "description": "Place one star per row, column and colored region on an 8×8 grid that highlights conflicts, including stars that touch along an edge or at a corner.",
+      "tags": []
+    },
+    {
       "id": "rex-s-fetch",
       "name": "Rex's Fetch",
       "url": "https://lieofsight.com/fetch",
@@ -1501,6 +1541,17 @@
       "platform": "web",
       "description": "Solve a short daily riddle, use a hint if needed, and reveal the answer when ready.",
       "tags": []
+    },
+    {
+      "id": "rulemiss",
+      "name": "Rulemiss",
+      "url": "https://webgamesdaily.com/rulemiss",
+      "category": "logic",
+      "platform": "web",
+      "description": "Each daily case gives three rules and four choices; pick the one answer that matches exactly two of the rules.",
+      "tags": [
+        "unlimited"
+      ]
     },
     {
       "id": "shikaku-of-the-day",
@@ -1598,12 +1649,30 @@
       "tags": []
     },
     {
+      "id": "country-caravan",
+      "name": "Country Caravan",
+      "url": "https://tenminute.games/country-caravan",
+      "category": "geography",
+      "platform": "web",
+      "description": "Hop across land borders from a starting country to build the chain with the most people, land or GDP in a set number of hops.",
+      "tags": []
+    },
+    {
       "id": "countryle",
       "name": "Countryle",
       "url": "https://www.countryle.com/",
       "category": "geography",
       "platform": "web",
       "description": "Narrow down a country using continent, hemisphere, population and temperature clues.",
+      "tags": []
+    },
+    {
+      "id": "fartherle",
+      "name": "Fartherle",
+      "url": "https://gameseachday.com/fartherle",
+      "category": "geography",
+      "platform": "web",
+      "description": "Pin a country on the world map for each of five clues and see your score instantly, with zero for a miss and more points for rarer correct picks.",
       "tags": []
     },
     {
@@ -1825,6 +1894,15 @@
       "tags": []
     },
     {
+      "id": "timeturtle",
+      "name": "TimeTurtle",
+      "url": "https://timeturtle.org/",
+      "category": "history",
+      "platform": "web",
+      "description": "Visit five moments in history a day and slide to the year each one happened, from AD 1 to today.",
+      "tags": []
+    },
+    {
       "id": "whentaken",
       "name": "WhenTaken",
       "url": "https://whentaken.com/",
@@ -2023,6 +2101,15 @@
       "tags": []
     },
     {
+      "id": "emoji-guessing-game",
+      "name": "Emoji Guessing Game",
+      "url": "https://www.500toolbox.com/tools/games/emoji-guess",
+      "category": "movies-tv",
+      "platform": "web",
+      "description": "Name the film, TV show, food or phrase from one shared daily emoji clue, against a timer with three lives.",
+      "tags": []
+    },
+    {
       "id": "filmlink",
       "name": "FilmLink",
       "url": "https://filmlink.io/",
@@ -2041,12 +2128,30 @@
       "tags": []
     },
     {
+      "id": "gachanime",
+      "name": "Gachanime",
+      "url": "https://gachanime.gg/en/personnage-mystere",
+      "category": "movies-tv",
+      "platform": "web",
+      "description": "Guess the anime character of the day in eight tries; each guess compares seven clues such as anime, genres, role and rarity.",
+      "tags": []
+    },
+    {
       "id": "gaps",
       "name": "Gaps",
       "url": "https://gaps.wtf/",
       "category": "movies-tv",
       "platform": "web",
       "description": "Fill in the blanked-out words of a famous film quote.",
+      "tags": []
+    },
+    {
+      "id": "hungerillion",
+      "name": "Hungerillion",
+      "url": "https://hungerillion.net/",
+      "category": "movies-tv",
+      "platform": "web",
+      "description": "Answer seven timed Hunger Games prompts, scoring more for less obvious valid characters, places and events.",
       "tags": []
     },
     {
@@ -2164,6 +2269,17 @@
       "tags": []
     },
     {
+      "id": "nba-krillion",
+      "name": "NBA Krillion",
+      "url": "https://guessnbaplayer.com/play/nba-krillion",
+      "category": "sports",
+      "platform": "web",
+      "description": "Name NBA players for seven timed daily prompts and score more for less obvious correct answers.",
+      "tags": [
+        "unlimited"
+      ]
+    },
+    {
       "id": "poeltl",
       "name": "Poeltl",
       "url": "https://poeltl.nbpa.com/",
@@ -2267,6 +2383,15 @@
       ]
     },
     {
+      "id": "minecraft-krillion",
+      "name": "Minecraft Krillion",
+      "url": "https://minecraftkrillion.net/",
+      "category": "video-games",
+      "platform": "web",
+      "description": "Name rare valid Minecraft answers across seven timed prompts to dig from the surface toward bedrock.",
+      "tags": []
+    },
+    {
       "id": "minecraftle",
       "name": "Minecraftle",
       "url": "https://minecraftle.zachmanson.com/",
@@ -2275,6 +2400,18 @@
       "description": "Wordle played on a crafting table — reach the target item through valid recipes.",
       "tags": [
         "open-source"
+      ]
+    },
+    {
+      "id": "minellion-games",
+      "name": "Minellion Games",
+      "url": "https://minelliongames.com/",
+      "category": "video-games",
+      "platform": "web",
+      "description": "Seven 25-second Minecraft 1.21+ trivia prompts where rarer valid answers dig deeper toward Y-64 Bedrock, plus unlimited drills and a 5-bot party mode.",
+      "tags": [
+        "unlimited",
+        "multiplayer"
       ]
     },
     {
@@ -2350,6 +2487,15 @@
       "tags": []
     },
     {
+      "id": "age-of-the-day",
+      "name": "Age of the Day",
+      "url": "https://ageoftheday.com/",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Ten shared nostalgia questions estimate your age every day, with a result card, streak and friend challenge link.",
+      "tags": []
+    },
+    {
       "id": "clocked",
       "name": "Clocked",
       "url": "https://playclocked.com/",
@@ -2365,6 +2511,15 @@
       "category": "trivia",
       "platform": "web",
       "description": "Twelve questions a day across a fixed set of categories, with a streak to protect.",
+      "tags": []
+    },
+    {
+      "id": "deep-cut",
+      "name": "Deep Cut",
+      "url": "https://gameslikewordle.org/games-like-krillion",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Answer five daily prompts in 30 seconds each, where rarer correct answers score higher.",
       "tags": []
     },
     {
@@ -2406,6 +2561,15 @@
       ]
     },
     {
+      "id": "guess-the-gap",
+      "name": "Guess the Gap",
+      "url": "https://famemetric.com/en/gap",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Pick the pair of creators with the closest follower counts over three daily rounds, then see the real gaps.",
+      "tags": []
+    },
+    {
       "id": "guesscrowd",
       "name": "GuessCrowd",
       "url": "https://guesscrowd.com/",
@@ -2431,6 +2595,18 @@
       "platform": "web",
       "description": "Answer seven daily campus trivia prompts against a timer, where less obvious correct answers score more points.",
       "tags": []
+    },
+    {
+      "id": "krillion-auf-deutsch",
+      "name": "Krillion auf Deutsch",
+      "url": "https://krillion.de/",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Answer seven original German trivia questions each day and earn more points for less obvious correct answers.",
+      "tags": [
+        "non-english",
+        "paywalled"
+      ]
     },
     {
       "id": "krillion-space",
@@ -2471,6 +2647,15 @@
       "tags": []
     },
     {
+      "id": "quorbit",
+      "name": "Quorbit",
+      "url": "https://iquorbit.com/",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Eight daily trivia questions, with a separate Rings connections puzzle.",
+      "tags": []
+    },
+    {
       "id": "rankle",
       "name": "Rankle",
       "url": "https://www.rankle.app/",
@@ -2478,6 +2663,17 @@
       "platform": "web",
       "description": "Put five things in the correct order — by size, date, price or whatever the day demands.",
       "tags": []
+    },
+    {
+      "id": "rare-answer-games",
+      "name": "Rare Answer Games",
+      "url": "https://rareanswergames.wiki/",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Answer seven daily open-ended prompts in 25 seconds each and score higher for rarer valid answers on a 7,000-meter depth scale.",
+      "tags": [
+        "unlimited"
+      ]
     },
     {
       "id": "revealed",
@@ -2757,6 +2953,17 @@
       "tags": []
     },
     {
+      "id": "play-size-comparison",
+      "name": "Play Size Comparison",
+      "url": "https://playsizecomparison.com/",
+      "category": "visual",
+      "platform": "web",
+      "description": "Judge the real-world scale of 3D-rendered objects, animals, landmarks and countries across five escalating daily rounds.",
+      "tags": [
+        "unlimited"
+      ]
+    },
+    {
       "id": "prompt-duel",
       "name": "Prompt Duel",
       "url": "https://prompt-duel-delta.vercel.app/?daily",
@@ -2795,6 +3002,15 @@
       "tags": []
     },
     {
+      "id": "triptych",
+      "name": "Triptych",
+      "url": "https://triptychgame.app/",
+      "category": "visual",
+      "platform": "web",
+      "description": "Five daily rounds of three artworks each; name the art movement they share, and the artist for a bonus star.",
+      "tags": []
+    },
+    {
       "id": "metazooa",
       "name": "Metazooa",
       "url": "https://metazooa.com/",
@@ -2828,6 +3044,15 @@
       "category": "science-nature",
       "platform": "web",
       "description": "Pin down a periodic-table element using group, period and physical property hints.",
+      "tags": []
+    },
+    {
+      "id": "guess-the-animal-game",
+      "name": "Guess the Animal Game",
+      "url": "https://guesstheanimalgame.com/",
+      "category": "science-nature",
+      "platform": "web",
+      "description": "Identify the day's wild animal in eight guesses using taxonomy, continent, habitat, mass, silhouette and animal-call clues.",
       "tags": []
     },
     {
@@ -2878,6 +3103,15 @@
       "tags": []
     },
     {
+      "id": "died-here-the-shifting-hall",
+      "name": "Died Here: The Shifting Hall",
+      "url": "https://diedhere-ak6.pages.dev/play?daily=1",
+      "category": "arcade",
+      "platform": "web",
+      "description": "Cross three daily platformer halls for stars while your ghost replays your jumps from the previous hall.",
+      "tags": []
+    },
+    {
       "id": "dungleon",
       "name": "Dungleon",
       "url": "https://www.dungleon.com/",
@@ -2912,6 +3146,17 @@
       "platform": "web",
       "description": "A physics-golf daily that lives up to its name.",
       "tags": []
+    },
+    {
+      "id": "mini-golf",
+      "name": "Mini Golf",
+      "url": "https://golf.dayplaygames.com/",
+      "category": "arcade",
+      "platform": "web",
+      "description": "Putt one hole from each of nine courses in the shared daily round, or trade shots with a friend in a live six-hole duel.",
+      "tags": [
+        "multiplayer"
+      ]
     },
     {
       "id": "minigolfle",
@@ -3046,6 +3291,15 @@
       "tags": []
     },
     {
+      "id": "tenpai-daily-riichi-puzzle",
+      "name": "Tenpai Daily Riichi Puzzle",
+      "url": "https://tenpai.gg/puzzles",
+      "category": "board-card",
+      "platform": "web",
+      "description": "Pick the discard from a real riichi mahjong position, then compare your choice with the engine's.",
+      "tags": []
+    },
+    {
       "id": "puzzmo",
       "name": "Puzzmo",
       "url": "https://www.puzzmo.com/",
@@ -3140,6 +3394,17 @@
       "tags": []
     },
     {
+      "id": "minigamedaily",
+      "name": "MiniGameDaily",
+      "url": "https://minigamedaily.com/",
+      "category": "hubs",
+      "platform": "web",
+      "description": "Free daily browser puzzle hub with 25-second rarity-scoring trivia drills, daily consensus surveys, and an interactive 197-country world map game.",
+      "tags": [
+        "unlimited"
+      ]
+    },
+    {
       "id": "netflix-puzzled",
       "name": "Netflix Puzzled",
       "url": "https://www.netflix.com/tudum/puzzled",
@@ -3190,6 +3455,17 @@
       ]
     },
     {
+      "id": "puzzle-fern",
+      "name": "Puzzle Fern",
+      "url": "https://puzzlefern.com/",
+      "category": "hubs",
+      "platform": "web",
+      "description": "Two dozen logic and word puzzles such as nonograms, sudoku, kakuro and lights out, with daily boards and progress saved in the browser.",
+      "tags": [
+        "unlimited"
+      ]
+    },
+    {
       "id": "puzzmallow",
       "name": "Puzzmallow",
       "url": "https://puzzmallow.com/",
@@ -3232,6 +3508,15 @@
       "category": "hubs",
       "platform": "web",
       "description": "Free crosswords, Keyword, Wridges and the daily news quiz.",
+      "tags": []
+    },
+    {
+      "id": "witlet",
+      "name": "Witlet",
+      "url": "https://witlet.day/",
+      "category": "hubs",
+      "platform": "web",
+      "description": "Five shared daily puzzles covering word swaps, word connections, semantic clue hunting, chess-style challenges and illustrated logic.",
       "tags": []
     }
   ],

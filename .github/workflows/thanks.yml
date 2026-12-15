@@ -1,0 +1,80 @@
+name: Thank contributors
+
+# Says thank you on every merged pull request — the moment a contributor is
+# happiest with the project — and points them at the contributor ladder.
+#
+# It runs on the push that a merge makes to main and looks up the pull request
+# whose merge commit that push is. It deliberately does not use
+# pull_request_target: runs on that event never start in this repository
+# (startup_failure, no jobs), while push workflows run normally. It needs no
+# checkout, uses no actions, only the gh CLI that ships on the runner, and
+# never runs anything from a pull request.
+#
+# Credit follows scripts/contributors.mjs: the pull request's author, or, for a
+# `claude/issue-N` pull request opened by the maintainer's automation, whoever
+# opened issue #N. Maintainers and bots are not thanked.
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pull-requests: write
+  issues: read
+
+jobs:
+  thank:
+    name: Thank the contributor
+    runs-on: ubuntu-latest
+    steps:
+      - name: Comment on the merged pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          MAINTAINERS=" guilyx "
+          LADDER="https://guilyx.github.io/awesome-daily-minigames/#contributors"
+          MARKER="<!-- contributor-thanks -->"
+
+          # The pull request this push merged: the one whose merge commit is the pushed commit.
+          # GitHub can take a few seconds to link a fresh merge commit to its pull request.
+          pr=null
+          for attempt in 1 2 3; do
+            pr=$(gh api "repos/$REPO/commits/$SHA/pulls" |
+              jq --arg sha "$SHA" 'map(select(.merged_at != null and .merge_commit_sha == $sha)) | first')
+            [[ "$pr" != "null" ]] && break
+            sleep 10
+          done
+          if [[ "$pr" == "null" ]]; then
+            echo "This push did not merge a pull request."
+            exit 0
+          fi
+
+          number=$(jq -r '.number' <<<"$pr")
+          login=$(jq -r '.user.login' <<<"$pr")
+          type=$(jq -r '.user.type' <<<"$pr")
+          head_ref=$(jq -r '.head.ref' <<<"$pr")
+          head_repo=$(jq -r '.head.repo.full_name // ""' <<<"$pr")
+
+          if [[ "$head_repo" == "$REPO" && "$head_ref" =~ ^claude/issue-([0-9]+)$ ]]; then
+            read -r login type < <(gh api "repos/$REPO/issues/${BASH_REMATCH[1]}" --jq '"\(.user.login) \(.user.type)"')
+          fi
+
+          if [[ -z "$login" || "$type" == "Bot" || "$login" == *"[bot]" || "$MAINTAINERS" == *" $login "* ]]; then
+            echo "Nobody to thank on #$number: credit goes to ${login:-nobody}."
+            exit 0
+          fi
+
+          # A re-run must not thank twice.
+          if gh api --paginate "repos/$REPO/issues/$number/comments" --jq '.[].body' | grep -qF "$MARKER"; then
+            echo "#$number is already thanked."
+            exit 0
+          fi
+
+          body=$(printf '%s\n\n%s' \
+            "🎉 Thanks @$login! You're now on the [contributors ladder]($LADDER). If the list helps you, a ⭐ helps others find it." \
+            "$MARKER")
+          gh api "repos/$REPO/issues/$number/comments" -f body="$body" --silent
+          echo "Thanked @$login on #$number."
