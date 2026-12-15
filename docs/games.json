@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 347,
+    "games": 348,
     "categories": 18,
     "reddit": 21
   },
@@ -2508,6 +2508,18 @@
       "platform": "web",
       "description": "Answer seven daily campus trivia prompts against a timer, where less obvious correct answers score more points.",
       "tags": []
+    },
+    {
+      "id": "krillion-auf-deutsch",
+      "name": "Krillion auf Deutsch",
+      "url": "https://krillion.de/",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Answer seven original German trivia questions each day and earn more points for less obvious correct answers.",
+      "tags": [
+        "non-english",
+        "paywalled"
+      ]
     },
     {
       "id": "krillion-space",

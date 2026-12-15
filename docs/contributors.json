@@ -1,6 +1,6 @@
 {
   "repository": "guilyx/awesome-daily-minigames",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "maintainers": [
     "guilyx"
   ],
@@ -1172,6 +1172,23 @@
         }
       ],
       "entries": 1
+    },
+    {
+      "rank": 18,
+      "login": "Liamarcx",
+      "avatar": "https://avatars.githubusercontent.com/u/282429665?v=4",
+      "url": "https://github.com/Liamarcx",
+      "contributions": 1,
+      "first": "2026-12-15",
+      "last": "2026-12-15",
+      "recent": [
+        {
+          "title": "Add Krillion auf Deutsch to daily trivia",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/227",
+          "merged": "2026-12-15"
+        }
+      ],
+      "entries": 1
     }
   ],
   "pulls": {
@@ -2201,6 +2218,16 @@
         "Regionle"
       ]
     },
+    "227": {
+      "number": 227,
+      "title": "Add Krillion auf Deutsch to daily trivia",
+      "merged": "2026-12-15",
+      "login": "Liamarcx",
+      "userId": 282429665,
+      "added": [
+        "Krillion auf Deutsch"
+      ]
+    },
     "232": {
       "number": 232,
       "title": "Revert \"Add Farflung Play to Geography & Maps\"",
@@ -2210,6 +2237,18 @@
     "233": {
       "number": 233,
       "title": "Add a contributor ladder to the site",
+      "merged": "2026-12-14",
+      "login": null
+    },
+    "234": {
+      "number": 234,
+      "title": "Run the thank-you bot without actions",
+      "merged": "2026-12-14",
+      "login": null
+    },
+    "235": {
+      "number": 235,
+      "title": "Run the thank-you bot on push instead of pull_request_target",
       "merged": "2026-12-14",
       "login": null
     }

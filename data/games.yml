@@ -1600,6 +1600,13 @@
   platform: web
   description: Answer seven daily campus trivia prompts against a timer, where less obvious correct answers score more points.
 
+- name: Krillion auf Deutsch
+  url: https://krillion.de/
+  category: trivia
+  platform: web
+  description: Answer seven original German trivia questions each day and earn more points for less obvious correct answers.
+  tags: [non-english, paywalled]
+
 - name: Krillion Space
   url: https://krilion.app/
   category: trivia
@@ -2179,9 +2186,3 @@
   category: hubs
   platform: web
   description: Free crosswords, Keyword, Wridges and the daily news quiz.
-- name: Krillion auf Deutsch
-  url: https://krillion.de/
-  category: trivia
-  platform: web
-  description: Answer seven original German trivia questions each day and earn more points for less obvious correct answers.
-  tags: [non-english, paywalled]
