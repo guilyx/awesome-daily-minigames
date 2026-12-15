@@ -1725,6 +1725,12 @@
   description: Guess the most familiar valid answer for each of seven categories on a shared daily board.
   tags: [unlimited]
 
+- name: Oh My Stars
+  url: https://astroblurbs.work/games/ohmystars
+  category: trivia
+  platform: web
+  description: Guess a featured celebrity's Sun, Moon and Rising signs in a daily astrology puzzle.
+
 - name: On the Record
   url: https://www.washingtonpost.com/news-quiz
   category: trivia
