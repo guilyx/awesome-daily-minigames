@@ -103,6 +103,13 @@
   platform: web
   description: Wordle where the game lies to you once per guess and you have to work out which tile it was.
 
+- name: Middle Word
+  url: https://middleword.games/
+  category: word-guessing
+  platform: web
+  description: Daily alphabetical word-narrowing puzzle where each guess tightens upper and lower dictionary bounds until you pinpoint the hidden word.
+  tags: [unlimited]
+
 - name: Octordle
   url: https://www.britannica.com/games/octordle/
   category: word-guessing
@@ -612,6 +619,12 @@
   platform: web
   description: Trace words from filled dots to open rings so the paths cover every letter of the grid without crossing.
 
+- name: WordSearchClub Daily
+  url: https://wordsearchclub.com/daily/
+  category: word-grids
+  platform: web
+  description: Find the words in a themed grid that changes daily, with a large-print layout and a printable copy.
+
 - name: WordSeekr
   url: https://www.reddit.com/r/WordSeekr/
   category: word-grids
@@ -699,6 +712,13 @@
   category: logic
   platform: web
   description: Tune and reorder cipher transformations until the daily encrypted phrase becomes readable.
+
+- name: Afterchime Daily
+  url: https://afterchime.com/daily
+  category: logic
+  platform: web
+  description: Light cells that wake their neighbours on set beats so the day's bells ring on time, adding four notes to a weekly song.
+  tags: [paywalled]
 
 - name: Alembic
   url: https://goblinarcade.com/play/alembic
@@ -918,6 +938,12 @@
   platform: web
   description: A hexagonal crossword where every line is a regular expression you have to satisfy.
 
+- name: Regionle
+  url: https://gameseachday.com/regionle
+  category: logic
+  platform: web
+  description: Place one star per row, column and colored region on an 8×8 grid that highlights conflicts, including stars that touch along an edge or at a corner.
+
 - name: Rex's Fetch
   url: https://lieofsight.com/fetch
   category: logic
@@ -929,6 +955,13 @@
   category: logic
   platform: web
   description: Solve a short daily riddle, use a hint if needed, and reveal the answer when ready.
+
+- name: Rulemiss
+  url: https://webgamesdaily.com/rulemiss
+  category: logic
+  platform: web
+  description: Each daily case gives three rules and four choices; pick the one answer that matches exactly two of the rules.
+  tags: [unlimited]
 
 - name: Shikaku of the Day
   url: https://shikakuofthe.day/
@@ -993,11 +1026,23 @@
   platform: web
   description: Pin five historical events on a world map and guess the year of each one.
 
+- name: Country Caravan
+  url: https://tenminute.games/country-caravan
+  category: geography
+  platform: web
+  description: Hop across land borders from a starting country to build the chain with the most people, land or GDP in a set number of hops.
+
 - name: Countryle
   url: https://www.countryle.com/
   category: geography
   platform: web
   description: Narrow down a country using continent, hemisphere, population and temperature clues.
+
+- name: Fartherle
+  url: https://gameseachday.com/fartherle
+  category: geography
+  platform: web
+  description: Pin a country on the world map for each of five clues and see your score instantly, with zero for a miss and more points for rarer correct picks.
 
 - name: Flagle
   url: https://www.flagle.io/
@@ -1145,6 +1190,12 @@
   platform: web
   description: Sort a shuffled set of events chronologically, with themed daily rounds.
 
+- name: TimeTurtle
+  url: https://timeturtle.org/
+  category: history
+  platform: web
+  description: Visit five moments in history a day and slide to the year each one happened, from AD 1 to today.
+
 - name: WhenTaken
   url: https://whentaken.com/
   category: history
@@ -1276,6 +1327,12 @@
   platform: web
   description: Name the film from emoji clues revealed one per miss, with the genre and year shown from the start.
 
+- name: Emoji Guessing Game
+  url: https://www.500toolbox.com/tools/games/emoji-guess
+  category: movies-tv
+  platform: web
+  description: Name the film, TV show, food or phrase from one shared daily emoji clue, against a timer with three lives.
+
 - name: FilmLink
   url: https://filmlink.io/
   category: movies-tv
@@ -1288,11 +1345,23 @@
   platform: web
   description: Guess the film from a one-second clip that grows longer with every wrong answer.
 
+- name: Gachanime
+  url: https://gachanime.gg/en/personnage-mystere
+  category: movies-tv
+  platform: web
+  description: Guess the anime character of the day in eight tries; each guess compares seven clues such as anime, genres, role and rarity.
+
 - name: Gaps
   url: https://gaps.wtf/
   category: movies-tv
   platform: web
   description: Fill in the blanked-out words of a famous film quote.
+
+- name: Hungerillion
+  url: https://hungerillion.net/
+  category: movies-tv
+  platform: web
+  description: Answer seven timed Hunger Games prompts, scoring more for less obvious valid characters, places and events.
 
 - name: Letterboxdle
   url: https://letterboxdle.net/
@@ -1370,6 +1439,13 @@
   platform: web
   description: Deduce a mystery baseball player from team, position, age and stat feedback.
 
+- name: NBA Krillion
+  url: https://guessnbaplayer.com/play/nba-krillion
+  category: sports
+  platform: web
+  description: Name NBA players for seven timed daily prompts and score more for less obvious correct answers.
+  tags: [unlimited]
+
 - name: Poeltl
   url: https://poeltl.nbpa.com/
   category: sports
@@ -1439,12 +1515,25 @@
   description: Fill a League of Legends champion grid, identify champions from attribute clues, or guess their silhouettes.
   tags: [unlimited]
 
+- name: Minecraft Krillion
+  url: https://minecraftkrillion.net/
+  category: video-games
+  platform: web
+  description: Name rare valid Minecraft answers across seven timed prompts to dig from the surface toward bedrock.
+
 - name: Minecraftle
   url: https://minecraftle.zachmanson.com/
   category: video-games
   platform: web
   description: Wordle played on a crafting table — reach the target item through valid recipes.
   tags: [open-source]
+
+- name: Minellion Games
+  url: https://minelliongames.com/
+  category: video-games
+  platform: web
+  description: Seven 25-second Minecraft 1.21+ trivia prompts where rarer valid answers dig deeper toward Y-64 Bedrock, plus unlimited drills and a 5-bot party mode.
+  tags: [unlimited, multiplayer]
 
 - name: Pokedle
   url: https://pokedle.net/
@@ -1495,6 +1584,12 @@
   platform: web
   description: Test your tastebuds! Discover world cuisines and pinpoint where every dish comes from.
 
+- name: Age of the Day
+  url: https://ageoftheday.com/
+  category: trivia
+  platform: web
+  description: Ten shared nostalgia questions estimate your age every day, with a result card, streak and friend challenge link.
+
 - name: Clocked
   url: https://playclocked.com/
   category: trivia
@@ -1506,6 +1601,18 @@
   category: trivia
   platform: web
   description: Twelve questions a day across a fixed set of categories, with a streak to protect.
+
+- name: Deep Cut
+  url: https://gameslikewordle.org/games-like-krillion
+  category: trivia
+  platform: web
+  description: Answer five daily prompts in 30 seconds each, where rarer correct answers score higher.
+
+- name: Enginillion
+  url: https://enginillion.org/
+  category: trivia
+  platform: web
+  description: Answer seven daily engineering prompts against a 25-second timer, where rarer correct answers score more and descend deeper into a pixel lab.
 
 - name: Factle
   url: https://frontofficesports.com/trivia/factle
@@ -1532,6 +1639,12 @@
   description: Complete the search query the way the rest of the internet did.
   tags: [classic]
 
+- name: Guess the Gap
+  url: https://famemetric.com/en/gap
+  category: trivia
+  platform: web
+  description: Pick the pair of creators with the closest follower counts over three daily rounds, then see the real gaps.
+
 - name: GuessCrowd
   url: https://guesscrowd.com/
   category: trivia
@@ -1549,6 +1662,13 @@
   category: trivia
   platform: web
   description: Answer seven daily campus trivia prompts against a timer, where less obvious correct answers score more points.
+
+- name: Krillion auf Deutsch
+  url: https://krillion.de/
+  category: trivia
+  platform: web
+  description: Answer seven original German trivia questions each day and earn more points for less obvious correct answers.
+  tags: [non-english, paywalled]
 
 - name: Krillion Space
   url: https://krilion.app/
@@ -1586,6 +1706,13 @@
   category: trivia
   platform: web
   description: Put five things in the correct order — by size, date, price or whatever the day demands.
+
+- name: Rare Answer Games
+  url: https://rareanswergames.wiki/
+  category: trivia
+  platform: web
+  description: Answer seven daily open-ended prompts in 25 seconds each and score higher for rarer valid answers on a 7,000-meter depth scale.
+  tags: [unlimited]
 
 - name: Revealed
   url: https://www.britannica.com/games/revealed
@@ -1771,6 +1898,13 @@
   platform: web
   description: Guess which of two real-world numbers is bigger, from box office grosses to country populations, across a shared daily board.
 
+- name: Play Size Comparison
+  url: https://playsizecomparison.com/
+  category: visual
+  platform: web
+  description: Judge the real-world scale of 3D-rendered objects, animals, landmarks and countries across five escalating daily rounds.
+  tags: [unlimited]
+
 - name: Prompt Duel
   url: https://prompt-duel-delta.vercel.app/?daily
   category: visual
@@ -1796,6 +1930,12 @@
   platform: web
   description: A new pair of near-identical images every day.
 
+- name: Triptych
+  url: https://triptychgame.app/
+  category: visual
+  platform: web
+  description: Five daily rounds of three artworks each; name the art movement they share, and the artist for a bonus star.
+
 # -------------------------------------------------------------- science-nature
 - name: Metazooa
   url: https://metazooa.com/
@@ -1820,6 +1960,12 @@
   category: science-nature
   platform: web
   description: Pin down a periodic-table element using group, period and physical property hints.
+
+- name: Guess the Animal Game
+  url: https://guesstheanimalgame.com/
+  category: science-nature
+  platform: web
+  description: Identify the day's wild animal in eight guesses using taxonomy, continent, habitat, mass, silhouette and animal-call clues.
 
 - name: Metaflora
   url: https://flora.metazooa.com/
@@ -1853,6 +1999,12 @@
   platform: web
   description: A daily brick-breaking layout where everyone plays the identical board.
 
+- name: "Died Here: The Shifting Hall"
+  url: https://diedhere-ak6.pages.dev/play?daily=1
+  category: arcade
+  platform: web
+  description: Cross three daily platformer halls for stars while your ghost replays your jumps from the previous hall.
+
 - name: Dungleon
   url: https://www.dungleon.com/
   category: arcade
@@ -1876,6 +2028,13 @@
   category: arcade
   platform: web
   description: A physics-golf daily that lives up to its name.
+
+- name: Mini Golf
+  url: https://golf.dayplaygames.com/
+  category: arcade
+  platform: web
+  description: Putt one hole from each of nine courses in the shared daily round, or trade shots with a friend in a live six-hole duel.
+  tags: [multiplayer]
 
 - name: Minigolfle
   url: https://minigolfle.com/
@@ -1965,6 +2124,12 @@
   platform: web
   description: Chess with a randomly generated army, as a daily beat-the-computer challenge.
 
+- name: Tenpai Daily Riichi Puzzle
+  url: https://tenpai.gg/puzzles
+  category: board-card
+  platform: web
+  description: Pick the discard from a real riichi mahjong position, then compare your choice with the engine's.
+
 # ------------------------------------------------------------------------ hubs
 - name: Puzzmo
   url: https://www.puzzmo.com/
@@ -2028,6 +2193,13 @@
   platform: web
   description: Quordle, Blossom and friends, hosted by the dictionary itself.
 
+- name: MiniGameDaily
+  url: https://minigamedaily.com/
+  category: hubs
+  platform: web
+  description: Free daily browser puzzle hub with 25-second rarity-scoring trivia drills, daily consensus surveys, and an interactive 197-country world map game.
+  tags: [unlimited]
+
 - name: Netflix Puzzled
   url: https://www.netflix.com/tudum/puzzled
   category: hubs
@@ -2059,6 +2231,13 @@
   platform: web
   description: 19 daily Pokémon games, from a Pokédle and a 3 x 3 grid to The Chain and Hidden Power, plus a ranked duel mode and collectible mascots.
   tags: [paywalled]
+
+- name: Puzzle Fern
+  url: https://puzzlefern.com/
+  category: hubs
+  platform: web
+  description: Two dozen logic and word puzzles such as nonograms, sudoku, kakuro and lights out, with daily boards and progress saved in the browser.
+  tags: [unlimited]
 
 - name: Puzzmallow
   url: https://puzzmallow.com/
@@ -2095,3 +2274,9 @@
   category: arcade
   platform: web
   description: Clear three enemy lanes in two rounds by choosing when each recruit should slash or guard against attacks shown in advance.
+
+- name: Witlet
+  url: https://witlet.day/
+  category: hubs
+  platform: web
+  description: Five shared daily puzzles covering word swaps, word connections, semantic clue hunting, chess-style challenges and illustrated logic.
