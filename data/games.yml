@@ -789,6 +789,12 @@
   platform: web
   description: Light up every square of a grid without letting two bulbs see each other.
 
+- name: Daily Numberlink
+  url: https://coffeehourgames.com/daily-numberlink/
+  category: logic
+  platform: web
+  description: Connect each pair of matching numbers with non-crossing paths that together fill every square of the grid.
+
 - name: Daily train puzzle
   url: https://griffinley.com/harold-miller/inglenook/
   category: logic
