@@ -713,6 +713,13 @@
   platform: web
   description: Tune and reorder cipher transformations until the daily encrypted phrase becomes readable.
 
+- name: Afterchime Daily
+  url: https://afterchime.com/daily
+  category: logic
+  platform: web
+  description: Light cells that wake their neighbours on set beats so the day's bells ring on time, adding four notes to a weekly song.
+  tags: [paywalled]
+
 - name: Alembic
   url: https://goblinarcade.com/play/alembic
   category: logic
