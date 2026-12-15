@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 356,
+    "games": 357,
     "categories": 18,
     "reddit": 21
   },
@@ -2123,6 +2123,15 @@
       "category": "movies-tv",
       "platform": "web",
       "description": "Fill in the blanked-out words of a famous film quote.",
+      "tags": []
+    },
+    {
+      "id": "hungerillion",
+      "name": "Hungerillion",
+      "url": "https://hungerillion.net/",
+      "category": "movies-tv",
+      "platform": "web",
+      "description": "Answer seven timed Hunger Games prompts, scoring more for less obvious valid characters, places and events.",
       "tags": []
     },
     {

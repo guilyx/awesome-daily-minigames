@@ -1344,6 +1344,12 @@
   platform: web
   description: Fill in the blanked-out words of a famous film quote.
 
+- name: Hungerillion
+  url: https://hungerillion.net/
+  category: movies-tv
+  platform: web
+  description: Answer seven timed Hunger Games prompts, scoring more for less obvious valid characters, places and events.
+
 - name: Letterboxdle
   url: https://letterboxdle.net/
   category: movies-tv
@@ -2237,9 +2243,3 @@
   category: hubs
   platform: web
   description: Free crosswords, Keyword, Wridges and the daily news quiz.
-
-- name: Hungerillion
-  url: https://hungerillion.net/
-  category: movies-tv
-  platform: web
-  description: Answer seven timed Hunger Games prompts, scoring more for less obvious valid characters, places and events.
