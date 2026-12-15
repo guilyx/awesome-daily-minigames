@@ -1602,6 +1602,12 @@
   platform: web
   description: Ten shared nostalgia questions estimate your age every day, with a result card, streak and friend challenge link.
 
+- name: Batter Hurry!
+  url: https://webgamesdaily.com/batter-hurry
+  category: trivia
+  platform: web
+  description: Answer five daily trivia questions by typing, where faster answers save more pancakes from burning.
+
 - name: Clocked
   url: https://playclocked.com/
   category: trivia
