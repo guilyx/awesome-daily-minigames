@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **355 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **356 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -462,6 +462,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Pile-Up Poker](https://www.puzzmo.com/play/pile-up-poker) - Build the highest-scoring poker grid from a fixed daily deal.
 - [Pokle](https://poklegame.com/) - Reconstruct the board of a poker hand from the players' final results.
 - [Really Bad Chess](https://www.puzzmo.com/play/really-bad-chess) - Chess with a randomly generated army, as a daily beat-the-computer challenge.
+- [Tenpai Daily Riichi Puzzle](https://tenpai.gg/puzzles) - Pick the discard from a real riichi mahjong position, then compare your choice with the engine's.
 
 ## 🏛️ Multi-Game Hubs
 

@@ -1270,6 +1270,23 @@
     },
     {
       "rank": 19,
+      "login": "taOsemc",
+      "avatar": "https://avatars.githubusercontent.com/u/32459602?v=4",
+      "url": "https://github.com/taOsemc",
+      "contributions": 1,
+      "first": "2026-12-15",
+      "last": "2026-12-15",
+      "recent": [
+        {
+          "title": "Add Tenpai Daily Riichi Puzzle to Board & Card Games",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/159",
+          "merged": "2026-12-15"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 19,
       "login": "webgamelove",
       "avatar": "https://avatars.githubusercontent.com/u/362049723?v=4",
       "url": "https://github.com/webgamelove",
@@ -2170,6 +2187,17 @@
       "userId": 26875907,
       "added": [
         "Riddle of the Day"
+      ]
+    },
+    "161": {
+      "number": 161,
+      "title": "Add Tenpai Daily Riichi Puzzle to Board & Card Games",
+      "merged": "2026-12-15",
+      "login": "taOsemc",
+      "issue": 159,
+      "userId": 32459602,
+      "added": [
+        "Tenpai Daily Riichi Puzzle"
       ]
     },
     "163": {
