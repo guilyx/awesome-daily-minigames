@@ -38,6 +38,12 @@ const els = {
   categoryChips: $('#category-chips'),
   themeToggle: $('#theme-toggle'),
   themeIcon: $('[data-theme-icon]'),
+  thanks: $('#thanks'),
+  ladder: $('#contributors'),
+  podium: $('#podium'),
+  ladderList: $('#ladder-list'),
+  ladderMore: $('#ladder-more'),
+  ladderNote: $('#ladder-note'),
 }
 
 const state = {
@@ -330,6 +336,137 @@ function renderResources() {
   )
 }
 
+/* ------------------------------------------------------------ contributors */
+
+const MEDALS = { 1: '🥇', 2: '🥈', 3: '🥉' }
+const PODIUM_SIZE = 3
+const ROWS_BEFORE_MORE = 24
+const FACES_IN_THANKS = 5
+
+const contributionsLabel = (count) => `${count} contribution${count === 1 ? '' : 's'}`
+const entriesLabel = (count) => `${count} ${count === 1 ? 'entry' : 'entries'}`
+const monthYear = (day) =>
+  new Date(`${day}T00:00:00Z`).toLocaleDateString('en', { month: 'short', year: 'numeric', timeZone: 'UTC' })
+
+function avatar(person, size) {
+  const img = document.createElement('img')
+  img.className = 'avatar'
+  // Their login sits right next to it, so the picture itself is decorative.
+  img.alt = ''
+  img.width = size
+  img.height = size
+  img.loading = 'lazy'
+  img.decoding = 'async'
+  img.src = `${person.avatar}&s=${size * 2}`
+  return img
+}
+
+function profileLink(person) {
+  const link = document.createElement('a')
+  link.href = person.url
+  link.rel = 'noopener'
+  link.target = '_blank'
+  link.textContent = `@${person.login}`
+  return link
+}
+
+function podiumCard(person) {
+  const item = document.createElement('li')
+  item.className = 'podium__card'
+
+  const medal = document.createElement('span')
+  medal.className = 'podium__medal'
+  medal.textContent = MEDALS[person.rank] ?? `#${person.rank}`
+  medal.title = `Rank ${person.rank}`
+
+  const name = document.createElement('p')
+  name.className = 'podium__name'
+  name.append(profileLink(person))
+
+  const stats = document.createElement('p')
+  stats.className = 'podium__stats'
+  stats.textContent = `${entriesLabel(person.entries)} · ${contributionsLabel(person.contributions)}`
+
+  const since = document.createElement('p')
+  since.className = 'podium__since'
+  since.textContent = `since ${monthYear(person.first)}`
+
+  item.append(medal, avatar(person, 64), name, stats, since)
+  return item
+}
+
+function ladderRow(person) {
+  const item = document.createElement('li')
+  item.className = 'ladder__row'
+
+  const rank = document.createElement('span')
+  rank.className = 'ladder__rank'
+  rank.textContent = MEDALS[person.rank] ?? `${person.rank}`
+
+  const name = document.createElement('span')
+  name.className = 'ladder__name'
+  name.append(profileLink(person))
+
+  const entries = document.createElement('span')
+  entries.className = 'ladder__entries'
+  entries.textContent = String(person.entries)
+  entries.title = entriesLabel(person.entries)
+
+  item.append(rank, avatar(person, 28), name, entries)
+  return item
+}
+
+/**
+ * docs/contributors.json is written on main by scripts/contributors.mjs. It loads
+ * on its own so the catalogue never waits for it, and if it is missing the
+ * section simply stays hidden.
+ */
+async function loadContributors() {
+  let ladder
+  try {
+    const response = await fetch('contributors.json')
+    if (!response.ok) throw new Error(`HTTP ${response.status}`)
+    ladder = await response.json()
+  } catch (error) {
+    console.warn('Contributor ladder unavailable:', error)
+    return
+  }
+
+  const people = (ladder.contributors ?? []).filter((person) => person.url?.startsWith('https://github.com/'))
+  if (people.length === 0) return
+
+  els.podium.replaceChildren(...people.slice(0, PODIUM_SIZE).map(podiumCard))
+  const rows = people.slice(PODIUM_SIZE).map(ladderRow)
+  els.ladderList.replaceChildren(...rows)
+  els.ladderList.start = PODIUM_SIZE + 1
+
+  // Everyone is on the page; past the first screenful they wait behind a button.
+  if (rows.length > ROWS_BEFORE_MORE) {
+    for (const row of rows.slice(ROWS_BEFORE_MORE)) row.hidden = true
+    els.ladderMore.textContent = `Show all ${people.length} contributors`
+    els.ladderMore.hidden = false
+    els.ladderMore.addEventListener(
+      'click',
+      () => {
+        for (const row of rows) row.hidden = false
+        els.ladderMore.hidden = true
+      },
+      { once: true },
+    )
+  }
+  els.ladderNote.textContent =
+    'Ranked by entries added, then contributions, then who came first. A pull request credits its author; ' +
+    'a game suggested in an issue credits whoever opened the issue. Maintainers are not listed.' +
+    (ladder.updated ? ` Updated ${monthYear(ladder.updated)}.` : '')
+  els.ladder.hidden = false
+
+  const faces = els.thanks.querySelector('.thanks__faces')
+  faces.replaceChildren(...people.slice(0, FACES_IN_THANKS).map((person) => avatar(person, 22)))
+  const count = els.thanks.querySelector('[data-count="contributors"]')
+  count.textContent = String(people.length)
+  els.thanks.hidden = false
+}
+
 /* ------------------------------------------------------------------ events */
 
 function commit() {
@@ -391,6 +528,7 @@ function bindEvents() {
 
 async function boot() {
   initTheme()
+  loadContributors()
 
   try {
     const response = await fetch('games.json')
