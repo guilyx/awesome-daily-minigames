@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 348,
+    "games": 355,
     "categories": 18,
     "reddit": 21
   },
@@ -1532,6 +1532,17 @@
       "tags": []
     },
     {
+      "id": "rulemiss",
+      "name": "Rulemiss",
+      "url": "https://webgamesdaily.com/rulemiss",
+      "category": "logic",
+      "platform": "web",
+      "description": "Each daily case gives three rules and four choices; pick the one answer that matches exactly two of the rules.",
+      "tags": [
+        "unlimited"
+      ]
+    },
+    {
       "id": "shikaku-of-the-day",
       "name": "Shikaku of the Day",
       "url": "https://shikakuofthe.day/",
@@ -2097,6 +2108,15 @@
       "tags": []
     },
     {
+      "id": "gachanime",
+      "name": "Gachanime",
+      "url": "https://gachanime.gg/en/personnage-mystere",
+      "category": "movies-tv",
+      "platform": "web",
+      "description": "Guess the anime character of the day in eight tries; each guess compares seven clues such as anime, genres, role and rarity.",
+      "tags": []
+    },
+    {
       "id": "gaps",
       "name": "Gaps",
       "url": "https://gaps.wtf/",
@@ -2220,6 +2240,17 @@
       "tags": []
     },
     {
+      "id": "nba-krillion",
+      "name": "NBA Krillion",
+      "url": "https://guessnbaplayer.com/play/nba-krillion",
+      "category": "sports",
+      "platform": "web",
+      "description": "Name NBA players for seven timed daily prompts and score more for less obvious correct answers.",
+      "tags": [
+        "unlimited"
+      ]
+    },
+    {
       "id": "poeltl",
       "name": "Poeltl",
       "url": "https://poeltl.nbpa.com/",
@@ -2323,6 +2354,15 @@
       ]
     },
     {
+      "id": "minecraft-krillion",
+      "name": "Minecraft Krillion",
+      "url": "https://minecraftkrillion.net/",
+      "category": "video-games",
+      "platform": "web",
+      "description": "Name rare valid Minecraft answers across seven timed prompts to dig from the surface toward bedrock.",
+      "tags": []
+    },
+    {
       "id": "minecraftle",
       "name": "Minecraftle",
       "url": "https://minecraftle.zachmanson.com/",
@@ -2418,6 +2458,15 @@
       "tags": []
     },
     {
+      "id": "age-of-the-day",
+      "name": "Age of the Day",
+      "url": "https://ageoftheday.com/",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Ten shared nostalgia questions estimate your age every day, with a result card, streak and friend challenge link.",
+      "tags": []
+    },
+    {
       "id": "clocked",
       "name": "Clocked",
       "url": "https://playclocked.com/",
@@ -2481,6 +2530,15 @@
       "tags": [
         "classic"
       ]
+    },
+    {
+      "id": "guess-the-gap",
+      "name": "Guess the Gap",
+      "url": "https://famemetric.com/en/gap",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Pick the pair of creators with the closest follower counts over three daily rounds, then see the real gaps.",
+      "tags": []
     },
     {
       "id": "guesscrowd",
@@ -3347,6 +3405,17 @@
       "description": "19 daily Pokémon games, from a Pokédle and a 3 x 3 grid to The Chain and Hidden Power, plus a ranked duel mode and collectible mascots.",
       "tags": [
         "paywalled"
+      ]
+    },
+    {
+      "id": "puzzle-fern",
+      "name": "Puzzle Fern",
+      "url": "https://puzzlefern.com/",
+      "category": "hubs",
+      "platform": "web",
+      "description": "Two dozen logic and word puzzles such as nonograms, sudoku, kakuro and lights out, with daily boards and progress saved in the browser.",
+      "tags": [
+        "unlimited"
       ]
     },
     {

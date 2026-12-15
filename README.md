@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **348 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **355 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -224,6 +224,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Regionle](https://gameseachday.com/regionle) - Place one star per row, column and colored region on an 8×8 grid that highlights conflicts, including stars that touch along an edge or at a corner.
 - [Rex's Fetch](https://lieofsight.com/fetch) - Lead a dog through every square of the yard exactly once to his ball without crossing his own trail.
 - [Riddle of the Day](https://brainbreaklab.com/riddle-of-the-day/) - Solve a short daily riddle, use a hint if needed, and reveal the answer when ready.
+- [Rulemiss](https://webgamesdaily.com/rulemiss) - Each daily case gives three rules and four choices; pick the one answer that matches exactly two of the rules.
 - [Shikaku of the Day](https://shikakuofthe.day/) - Cut a grid into rectangles so that each one contains exactly one number equal to its area.
 - [Shinro Garden](https://shinro-garden.daily-game.page/) - Plant 12 flowers using the arrow and count clues.
 - [Sudoku (NYT)](https://www.nytimes.com/puzzles/sudoku) - Easy, medium and hard grids refreshed every day, free to play.
@@ -304,6 +305,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Emoji Guessing Game](https://www.500toolbox.com/tools/games/emoji-guess) - Name the film, TV show, food or phrase from one shared daily emoji clue, against a timer with three lives.
 - [FilmLink](https://filmlink.io/) - Connect two films through shared cast and crew in as few steps as you can.
 - [Flickle](https://flickle.app/) - Guess the film from a one-second clip that grows longer with every wrong answer.
+- [Gachanime](https://gachanime.gg/en/personnage-mystere) - Guess the anime character of the day in eight tries; each guess compares seven clues such as anime, genres, role and rarity.
 - [Gaps](https://gaps.wtf/) - Fill in the blanked-out words of a famous film quote.
 - [Letterboxdle](https://letterboxdle.net/) - Identify a film from its Letterboxd reviews, poster and stats.
 - [Movie Grid](https://moviegrid.io/) - Immaculate Grid for cinema — nine cells, nine films, each matching two constraints.
@@ -322,6 +324,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [HoopGrids](https://www.hoopgrids.com/) - The grid format for the NBA, with a rarity score that rewards obscure picks.
 - [Immaculate Footy](https://www.sports-reference.com/immaculate-footy/) - The grid applied to world football, powered by FBref data.
 - [MLB Pickle](https://www.mlbpickle.com/) - Deduce a mystery baseball player from team, position, age and stat feedback.
+- [NBA Krillion](https://guessnbaplayer.com/play/nba-krillion) - Name NBA players for seven timed daily prompts and score more for less obvious correct answers.
 - [Poeltl](https://poeltl.nbpa.com/) - Eight guesses to find the mystery NBA player, with feedback on team, height, age and number.
 - [Puckdoku](https://www.puckdoku.com/) - The grid for hockey, covering the full history of the NHL.
 - [Weddle](https://www.weddlegame.com/) - Wordle rules applied to NFL players — conference, division, position, height and number.
@@ -338,6 +341,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Isaaconnect](https://isaaconnect.com/) - Connections for The Binding of Isaac's enormous item pool.
 - [LoLdle](https://loldle.net/) - League of Legends champion deduction across classic, quote, ability and splash art modes.
 - [LoLdoku](https://www.loldoku.gg/) - Fill a League of Legends champion grid, identify champions from attribute clues, or guess their silhouettes.
+- [Minecraft Krillion](https://minecraftkrillion.net/) - Name rare valid Minecraft answers across seven timed prompts to dig from the surface toward bedrock.
 - [Minecraftle](https://minecraftle.zachmanson.com/) - Wordle played on a crafting table — reach the target item through valid recipes.
 - [Minellion Games](https://minelliongames.com/) - Seven 25-second Minecraft 1.21+ trivia prompts where rarer valid answers dig deeper toward Y-64 Bedrock, plus unlimited drills and a 5-bot party mode.
 - [Pokedle](https://pokedle.net/) - Guess the Pokémon from type, generation, habitat and stat comparisons.
@@ -353,6 +357,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 > General knowledge, rankings, news quizzes and list-completion games.
 
 - [FoodieGame](https://www.foodiegame.org/) - Test your tastebuds! Discover world cuisines and pinpoint where every dish comes from.
+- [Age of the Day](https://ageoftheday.com/) - Ten shared nostalgia questions estimate your age every day, with a result card, streak and friend challenge link.
 - [Clocked](https://playclocked.com/) - Twenty general-knowledge questions against a five-minute clock; type answers in any order and they slot into place.
 - [Daily Dozen Trivia](https://dailydozentrivia.com/) - Twelve questions a day across a fixed set of categories, with a streak to protect.
 - [Deep Cut](https://gameslikewordle.org/games-like-krillion) - Answer five daily prompts in 30 seconds each, where rarer correct answers score higher.
@@ -360,6 +365,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Floored](https://playfloored.com/) - Five ranked lists a day, each with a target rank; guess any item to see its rank and work higher or lower until you land on it.
 - [FoodGuessr](https://www.foodguessr.com/) - Name the country a dish comes from, three plates a day.
 - [Google Feud](https://googlefeud.com/) - Complete the search query the way the rest of the internet did.
+- [Guess the Gap](https://famemetric.com/en/gap) - Pick the pair of creators with the closest follower counts over three daily rounds, then see the real gaps.
 - [GuessCrowd](https://guesscrowd.com/) - Predict the most popular answer to each of five daily survey questions and see where your guesses rank.
 - [Jeopardy! J6](https://www.jeopardy.com/play/j6) - Six official Jeopardy! clues a day, in ascending difficulty.
 - [Kegillion](https://kegillion.org/) - Answer seven daily campus trivia prompts against a timer, where less obvious correct answers score more points.
@@ -477,6 +483,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Nibble Games](https://nibble.games/) - A set of short pencil-and-paper style puzzles refreshed daily.
 - 💰 [NYT Games](https://www.nytimes.com/crosswords) - Wordle, Connections, Strands and the Mini are free; the full crossword and archive are not.
 - 💰 [Pokequizz](https://pokequizz.com/en/) - 19 daily Pokémon games, from a Pokédle and a 3 x 3 grid to The Chain and Hidden Power, plus a ranked duel mode and collectible mascots.
+- [Puzzle Fern](https://puzzlefern.com/) - Two dozen logic and word puzzles such as nonograms, sudoku, kakuro and lights out, with daily boards and progress saved in the browser.
 - [Puzzmallow](https://puzzmallow.com/) - Several original daily logic and word puzzles with a clean, ad-free interface.
 - [Simple Games Today](https://simplegamestoday.com/) - Twelve short original dailies, from a word ladder and a 5x5 crossword to 6x6 sudoku and a history timeline.
 - [TED Games](https://www.ted.com/games) - TED's free daily word and knowledge puzzles.

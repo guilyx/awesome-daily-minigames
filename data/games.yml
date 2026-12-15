@@ -1614,6 +1614,12 @@
   description: Complete the search query the way the rest of the internet did.
   tags: [classic]
 
+- name: Guess the Gap
+  url: https://famemetric.com/en/gap
+  category: trivia
+  platform: web
+  description: Pick the pair of creators with the closest follower counts over three daily rounds, then see the real gaps.
+
 - name: GuessCrowd
   url: https://guesscrowd.com/
   category: trivia
@@ -2125,13 +2131,6 @@
   platform: web
   description: A tidy collection of original dailies spanning words, trivia and logic.
 
-- name: Puzzle Fern
-  url: https://puzzlefern.com/
-  category: hubs
-  platform: web
-  description: Two dozen logic and word puzzles such as nonograms, sudoku, kakuro and lights out, with daily boards and progress saved in the browser.
-  tags: [unlimited]
-
 - name: Grid Puzzles
   url: https://gridpuzzles.app/
   category: hubs
@@ -2196,6 +2195,13 @@
   description: 19 daily Pokémon games, from a Pokédle and a 3 x 3 grid to The Chain and Hidden Power, plus a ranked duel mode and collectible mascots.
   tags: [paywalled]
 
+- name: Puzzle Fern
+  url: https://puzzlefern.com/
+  category: hubs
+  platform: web
+  description: Two dozen logic and word puzzles such as nonograms, sudoku, kakuro and lights out, with daily boards and progress saved in the browser.
+  tags: [unlimited]
+
 - name: Puzzmallow
   url: https://puzzmallow.com/
   category: hubs
@@ -2225,9 +2231,3 @@
   category: hubs
   platform: web
   description: Free crosswords, Keyword, Wridges and the daily news quiz.
-
-- name: Guess the Gap
-  url: https://famemetric.com/en/gap
-  category: trivia
-  platform: web
-  description: Pick the pair of creators with the closest follower counts over three daily rounds, then see the real gaps.
