@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 362,
+    "games": 363,
     "categories": 18,
     "reddit": 21
   },
@@ -1314,6 +1314,15 @@
       "category": "logic",
       "platform": "web",
       "description": "Give a robot vacuum a short row of moves that it repeats until every crumb in the room is gone; a bump skips a move.",
+      "tags": []
+    },
+    {
+      "id": "enclose-horse",
+      "name": "Enclose Horse",
+      "url": "https://enclosehorse.org/",
+      "category": "logic",
+      "platform": "web",
+      "description": "Place a limited number of fences so the horse cannot reach the edge, enclosing as much meadow as you can.",
       "tags": []
     },
     {

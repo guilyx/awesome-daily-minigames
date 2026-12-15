@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **362 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **363 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -201,6 +201,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Daily train puzzle](https://griffinley.com/harold-miller/inglenook/) - Shunt eight numbered train cars across three short tracks to line up the day's five in the fewest moves.
 - [Domino Fit](https://dominofit.isotropic.us/) - Pack dominoes into an awkward grid so that the numbers line up correctly.
 - [Dusty's Rounds](https://lieofsight.com/dusty) - Give a robot vacuum a short row of moves that it repeats until every crumb in the room is gone; a bump skips a move.
+- [Enclose Horse](https://enclosehorse.org/) - Place a limited number of fences so the horse cannot reach the edge, enclosing as much meadow as you can.
 - 💰 [features](https://features.games/) - Drag dots until no lines cross on eight shared daily untangling boards, with frozen, fused and linked dot twists.
 - [Fibs' Laser Chase](https://lieofsight.com/laser) - Turn small mirrors around a living room to bounce a laser pointer's beam onto the cat.
 - [Figure](https://figure.game/) - Clear a colour grid in a fixed number of moves by chaining matching tiles.

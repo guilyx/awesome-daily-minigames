@@ -132,6 +132,33 @@
     },
     {
       "rank": 3,
+      "login": "cdg18703860154-lang",
+      "avatar": "https://avatars.githubusercontent.com/u/229592927?v=4",
+      "url": "https://github.com/cdg18703860154-lang",
+      "contributions": 3,
+      "first": "2026-11-20",
+      "last": "2026-12-15",
+      "recent": [
+        {
+          "title": "Add Hungerillion to Movies & TV",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/178",
+          "merged": "2026-12-15"
+        },
+        {
+          "title": "Add Enclose Horse to Logic & Deduction",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/187",
+          "merged": "2026-12-15"
+        },
+        {
+          "title": "Add Kegillion to Trivia & Knowledge",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/147",
+          "merged": "2026-11-20"
+        }
+      ],
+      "entries": 3
+    },
+    {
+      "rank": 3,
       "login": "soler-yang",
       "avatar": "https://avatars.githubusercontent.com/u/57783308?v=4",
       "url": "https://github.com/soler-yang",
@@ -158,7 +185,7 @@
       "entries": 3
     },
     {
-      "rank": 7,
+      "rank": 8,
       "login": "griffinley",
       "avatar": "https://avatars.githubusercontent.com/u/270459263?v=4",
       "url": "https://github.com/griffinley",
@@ -180,7 +207,7 @@
       "entries": 2
     },
     {
-      "rank": 7,
+      "rank": 8,
       "login": "christopherjm",
       "avatar": "https://avatars.githubusercontent.com/u/5201338?v=4",
       "url": "https://github.com/christopherjm",
@@ -202,7 +229,7 @@
       "entries": 2
     },
     {
-      "rank": 7,
+      "rank": 8,
       "login": "colinhanson",
       "avatar": "https://avatars.githubusercontent.com/u/4389155?v=4",
       "url": "https://github.com/colinhanson",
@@ -224,29 +251,7 @@
       "entries": 2
     },
     {
-      "rank": 7,
-      "login": "cdg18703860154-lang",
-      "avatar": "https://avatars.githubusercontent.com/u/229592927?v=4",
-      "url": "https://github.com/cdg18703860154-lang",
-      "contributions": 2,
-      "first": "2026-11-20",
-      "last": "2026-12-15",
-      "recent": [
-        {
-          "title": "Add Hungerillion to Movies & TV",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/178",
-          "merged": "2026-12-15"
-        },
-        {
-          "title": "Add Kegillion to Trivia & Knowledge",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/147",
-          "merged": "2026-11-20"
-        }
-      ],
-      "entries": 2
-    },
-    {
-      "rank": 7,
+      "rank": 8,
       "login": "iyuyoung",
       "avatar": "https://avatars.githubusercontent.com/u/8666861?v=4",
       "url": "https://github.com/iyuyoung",
@@ -268,7 +273,7 @@
       "entries": 2
     },
     {
-      "rank": 7,
+      "rank": 8,
       "login": "Mrxtyyp",
       "avatar": "https://avatars.githubusercontent.com/u/30004228?v=4",
       "url": "https://github.com/Mrxtyyp",
@@ -290,7 +295,7 @@
       "entries": 2
     },
     {
-      "rank": 7,
+      "rank": 8,
       "login": "guyuedumingx",
       "avatar": "https://avatars.githubusercontent.com/u/36192889?v=4",
       "url": "https://github.com/guyuedumingx",
@@ -312,7 +317,7 @@
       "entries": 2
     },
     {
-      "rank": 7,
+      "rank": 8,
       "login": "sunrain113",
       "avatar": "https://avatars.githubusercontent.com/u/44554219?v=4",
       "url": "https://github.com/sunrain113",
@@ -334,7 +339,7 @@
       "entries": 2
     },
     {
-      "rank": 7,
+      "rank": 8,
       "login": "DougLee",
       "avatar": "https://avatars.githubusercontent.com/u/2282371?v=4",
       "url": "https://github.com/DougLee",
@@ -356,7 +361,7 @@
       "entries": 2
     },
     {
-      "rank": 7,
+      "rank": 8,
       "login": "webgamelove",
       "avatar": "https://avatars.githubusercontent.com/u/362049723?v=4",
       "url": "https://github.com/webgamelove",
@@ -2445,6 +2450,17 @@
       "userId": 249434926,
       "added": [
         "Witlet"
+      ]
+    },
+    "194": {
+      "number": 194,
+      "title": "Add Enclose Horse to Logic & Deduction",
+      "merged": "2026-12-15",
+      "login": "cdg18703860154-lang",
+      "issue": 187,
+      "userId": 229592927,
+      "added": [
+        "Enclose Horse"
       ]
     },
     "195": {
