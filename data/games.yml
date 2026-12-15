@@ -534,6 +534,12 @@
   platform: web
   description: Trace words across a letter grid by swiping lock-screen-style patterns.
 
+- name: Rareword
+  url: https://wordscorner.com/rareword
+  category: word-grids
+  platform: web
+  description: Seven daily prompts like "a word with Q but no U", where rarer real words score more points.
+
 - name: Scores
   url: https://scores.lol/
   category: word-grids
