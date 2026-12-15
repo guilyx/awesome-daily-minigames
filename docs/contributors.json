@@ -1326,6 +1326,23 @@
     },
     {
       "rank": 20,
+      "login": "trungpro5398",
+      "avatar": "https://avatars.githubusercontent.com/u/30364616?v=4",
+      "url": "https://github.com/trungpro5398",
+      "contributions": 1,
+      "first": "2026-12-15",
+      "last": "2026-12-15",
+      "recent": [
+        {
+          "title": "Add Died Here: The Shifting Hall to Arcade & Skill",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/229",
+          "merged": "2026-12-15"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
       "login": "webgamelove",
       "avatar": "https://avatars.githubusercontent.com/u/362049723?v=4",
       "url": "https://github.com/webgamelove",
@@ -2497,6 +2514,17 @@
       "userId": 282429665,
       "added": [
         "Krillion auf Deutsch"
+      ]
+    },
+    "230": {
+      "number": 230,
+      "title": "Add Died Here: The Shifting Hall to Arcade & Skill",
+      "merged": "2026-12-15",
+      "login": "trungpro5398",
+      "issue": 229,
+      "userId": 30364616,
+      "added": [
+        "Died Here: The Shifting Hall"
       ]
     },
     "232": {

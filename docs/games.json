@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 359,
+    "games": 360,
     "categories": 18,
     "reddit": 21
   },
@@ -3089,6 +3089,15 @@
       "category": "arcade",
       "platform": "web",
       "description": "A daily brick-breaking layout where everyone plays the identical board.",
+      "tags": []
+    },
+    {
+      "id": "died-here-the-shifting-hall",
+      "name": "Died Here: The Shifting Hall",
+      "url": "https://diedhere-ak6.pages.dev/play?daily=1",
+      "category": "arcade",
+      "platform": "web",
+      "description": "Cross three daily platformer halls for stars while your ghost replays your jumps from the previous hall.",
       "tags": []
     },
     {
