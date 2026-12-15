@@ -1258,6 +1258,23 @@
     },
     {
       "rank": 20,
+      "login": "istvan-kreisz",
+      "avatar": "https://avatars.githubusercontent.com/u/22828003?v=4",
+      "url": "https://github.com/istvan-kreisz",
+      "contributions": 1,
+      "first": "2026-12-15",
+      "last": "2026-12-15",
+      "recent": [
+        {
+          "title": "Add Country Caravan to Geography & Maps",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/202",
+          "merged": "2026-12-15"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
       "login": "Liamarcx",
       "avatar": "https://avatars.githubusercontent.com/u/282429665?v=4",
       "url": "https://github.com/Liamarcx",
@@ -2408,6 +2425,17 @@
       "userId": 16596152,
       "added": [
         "Triptych"
+      ]
+    },
+    "203": {
+      "number": 203,
+      "title": "Add Country Caravan to Geography & Maps",
+      "merged": "2026-12-15",
+      "login": "istvan-kreisz",
+      "issue": 202,
+      "userId": 22828003,
+      "added": [
+        "Country Caravan"
       ]
     },
     "208": {

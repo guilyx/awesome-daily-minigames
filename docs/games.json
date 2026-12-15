@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 358,
+    "games": 359,
     "categories": 18,
     "reddit": 21
   },
@@ -1635,6 +1635,15 @@
       "category": "geography",
       "platform": "web",
       "description": "Pin five historical events on a world map and guess the year of each one.",
+      "tags": []
+    },
+    {
+      "id": "country-caravan",
+      "name": "Country Caravan",
+      "url": "https://tenminute.games/country-caravan",
+      "category": "geography",
+      "platform": "web",
+      "description": "Hop across land borders from a starting country to build the chain with the most people, land or GDP in a set number of hops.",
       "tags": []
     },
     {
