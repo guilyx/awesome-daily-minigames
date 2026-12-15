@@ -1608,6 +1608,12 @@
   platform: web
   description: Answer five daily prompts in 30 seconds each, where rarer correct answers score higher.
 
+- name: Enginillion
+  url: https://enginillion.org/
+  category: trivia
+  platform: web
+  description: Answer seven daily engineering prompts against a 25-second timer, where rarer correct answers score more and descend deeper into a pixel lab.
+
 - name: Factle
   url: https://frontofficesports.com/trivia/factle
   category: trivia
