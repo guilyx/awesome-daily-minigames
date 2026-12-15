@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 368,
+    "games": 369,
     "categories": 18,
     "reddit": 21
   },
@@ -2699,6 +2699,15 @@
       "tags": [
         "unlimited"
       ]
+    },
+    {
+      "id": "oh-my-stars",
+      "name": "Oh My Stars",
+      "url": "https://astroblurbs.work/games/ohmystars",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Guess a featured celebrity's Sun, Moon and Rising signs in a daily astrology puzzle.",
+      "tags": []
     },
     {
       "id": "on-the-record",

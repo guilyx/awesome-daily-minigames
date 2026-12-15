@@ -1385,6 +1385,23 @@
     },
     {
       "rank": 23,
+      "login": "SephQ",
+      "avatar": "https://avatars.githubusercontent.com/u/76797796?v=4",
+      "url": "https://github.com/SephQ",
+      "contributions": 1,
+      "first": "2026-12-15",
+      "last": "2026-12-15",
+      "recent": [
+        {
+          "title": "Add Oh My Stars to Trivia & Knowledge",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/224",
+          "merged": "2026-12-15"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 23,
       "login": "taOsemc",
       "avatar": "https://avatars.githubusercontent.com/u/32459602?v=4",
       "url": "https://github.com/taOsemc",
@@ -2629,6 +2646,17 @@
       "userId": 356303860,
       "added": [
         "Emoji Guessing Game"
+      ]
+    },
+    "225": {
+      "number": 225,
+      "title": "Add Oh My Stars to Trivia & Knowledge",
+      "merged": "2026-12-15",
+      "login": "SephQ",
+      "issue": 224,
+      "userId": 76797796,
+      "added": [
+        "Oh My Stars"
       ]
     },
     "226": {
