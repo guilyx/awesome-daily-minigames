@@ -1275,6 +1275,23 @@
     },
     {
       "rank": 20,
+      "login": "maorkehati11",
+      "avatar": "https://avatars.githubusercontent.com/u/249434926?v=4",
+      "url": "https://github.com/maorkehati11",
+      "contributions": 1,
+      "first": "2026-12-15",
+      "last": "2026-12-15",
+      "recent": [
+        {
+          "title": "Add Witlet to Multi-Game Hubs",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/191",
+          "merged": "2026-12-15"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
       "login": "taOsemc",
       "avatar": "https://avatars.githubusercontent.com/u/32459602?v=4",
       "url": "https://github.com/taOsemc",
@@ -2350,6 +2367,17 @@
       "userId": 229592927,
       "added": [
         "Hungerillion"
+      ]
+    },
+    "193": {
+      "number": 193,
+      "title": "Add Witlet to Multi-Game Hubs",
+      "merged": "2026-12-15",
+      "login": "maorkehati11",
+      "issue": 191,
+      "userId": 249434926,
+      "added": [
+        "Witlet"
       ]
     },
     "195": {
