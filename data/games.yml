@@ -807,6 +807,12 @@
   platform: web
   description: Give a robot vacuum a short row of moves that it repeats until every crumb in the room is gone; a bump skips a move.
 
+- name: Enclose Horse
+  url: https://enclosehorse.org/
+  category: logic
+  platform: web
+  description: Place a limited number of fences so the horse cannot reach the edge, enclosing as much meadow as you can.
+
 - name: features
   url: https://features.games/
   category: logic
