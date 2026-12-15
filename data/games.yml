@@ -1387,6 +1387,12 @@
   platform: web
   description: Answer seven timed Hunger Games prompts, scoring more for less obvious valid characters, places and events.
 
+- name: Krillion Marvel
+  url: https://krillionmarvel.org/
+  category: movies-tv
+  platform: web
+  description: Answer seven timed MCU trivia prompts a day, scoring more for correct answers that fewer players give.
+
 - name: Letterboxdle
   url: https://letterboxdle.net/
   category: movies-tv
