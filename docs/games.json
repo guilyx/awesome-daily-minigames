@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 367,
+    "games": 368,
     "categories": 18,
     "reddit": 21
   },
@@ -2188,6 +2188,15 @@
       "category": "movies-tv",
       "platform": "web",
       "description": "Answer seven timed Hunger Games prompts, scoring more for less obvious valid characters, places and events.",
+      "tags": []
+    },
+    {
+      "id": "krillion-marvel",
+      "name": "Krillion Marvel",
+      "url": "https://krillionmarvel.org/",
+      "category": "movies-tv",
+      "platform": "web",
+      "description": "Answer seven timed MCU trivia prompts a day, scoring more for correct answers that fewer players give.",
       "tags": []
     },
     {

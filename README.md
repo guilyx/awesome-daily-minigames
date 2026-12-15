@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **367 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **368 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -314,6 +314,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Gachanime](https://gachanime.gg/en/personnage-mystere) - Guess the anime character of the day in eight tries; each guess compares seven clues such as anime, genres, role and rarity.
 - [Gaps](https://gaps.wtf/) - Fill in the blanked-out words of a famous film quote.
 - [Hungerillion](https://hungerillion.net/) - Answer seven timed Hunger Games prompts, scoring more for less obvious valid characters, places and events.
+- [Krillion Marvel](https://krillionmarvel.org/) - Answer seven timed MCU trivia prompts a day, scoring more for correct answers that fewer players give.
 - [Letterboxdle](https://letterboxdle.net/) - Identify a film from its Letterboxd reviews, poster and stats.
 - [Movie Grid](https://moviegrid.io/) - Immaculate Grid for cinema — nine cells, nine films, each matching two constraints.
 - [Moviedle](https://moviedle.xyz/) - An entire film compressed into one second, then two, then four, until you recognise it.
