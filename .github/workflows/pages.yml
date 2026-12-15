@@ -30,6 +30,9 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  # Read-only, for the contributor ladder: merged pull requests and the issues behind them.
+  pull-requests: read
+  issues: read
 
 # Never let two deploys race; queue instead of cancelling so the last push wins.
 concurrency:
@@ -57,6 +60,15 @@ jobs:
       # from here. `generate.yml` owns putting it back into the repository.
       - name: Build site data
         run: npm run build
+
+      # Same idea for the contributor ladder: deploy it including the pull
+      # request that was just merged. Workspace only; if GitHub cannot be
+      # reached it keeps the committed docs/contributors.json, so it never
+      # fails a deploy.
+      - name: Refresh contributor ladder
+        run: npm run contributors
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
 
       - uses: actions/configure-pages@v5
         with:
