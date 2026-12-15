@@ -1,0 +1,2583 @@
+{
+  "repository": "guilyx/awesome-daily-minigames",
+  "updated": "2026-12-15",
+  "maintainers": [
+    "guilyx"
+  ],
+  "contributors": [
+    {
+      "rank": 1,
+      "login": "Gr4nnus",
+      "avatar": "https://avatars.githubusercontent.com/u/39413166?v=4",
+      "url": "https://github.com/Gr4nnus",
+      "contributions": 4,
+      "first": "2026-10-08",
+      "last": "2026-12-08",
+      "recent": [
+        {
+          "title": "Add Dad's Garden Hose to Logic",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/208",
+          "merged": "2026-12-08"
+        },
+        {
+          "title": "Add Grandma's Knitting, The Kid's Treasure Map, Fibs' Laser Chase and Dusty's Rounds",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/95",
+          "merged": "2026-11-23"
+        },
+        {
+          "title": "Add Rex's Fetch and Lacey's Web",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/77",
+          "merged": "2026-10-27"
+        }
+      ],
+      "entries": 8
+    },
+    {
+      "rank": 2,
+      "login": "jrotenstein",
+      "avatar": "https://avatars.githubusercontent.com/u/5842760?v=4",
+      "url": "https://github.com/jrotenstein",
+      "contributions": 1,
+      "first": "2026-10-13",
+      "last": "2026-10-13",
+      "recent": [
+        {
+          "title": "Add Triplet, Campsite, Sunset and Shinro Garden from daily-game.page",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/63",
+          "merged": "2026-10-13"
+        }
+      ],
+      "entries": 4
+    },
+    {
+      "rank": 3,
+      "login": "aneeshakc88",
+      "avatar": "https://avatars.githubusercontent.com/u/216345084?v=4",
+      "url": "https://github.com/aneeshakc88",
+      "contributions": 3,
+      "first": "2026-08-19",
+      "last": "2026-08-19",
+      "recent": [
+        {
+          "title": "Update README with new game links",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/8",
+          "merged": "2026-08-19"
+        },
+        {
+          "title": "Add new trivia and visual games to games.yml",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/10",
+          "merged": "2026-08-19"
+        },
+        {
+          "title": "Add new trivia and visual games to games.json",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/11",
+          "merged": "2026-08-19"
+        }
+      ],
+      "entries": 3
+    },
+    {
+      "rank": 3,
+      "login": "646826",
+      "avatar": "https://avatars.githubusercontent.com/u/1565611?v=4",
+      "url": "https://github.com/646826",
+      "contributions": 3,
+      "first": "2026-09-19",
+      "last": "2026-09-23",
+      "recent": [
+        {
+          "title": "Add Ink Side Down to Logic & Deduction",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/32",
+          "merged": "2026-09-23"
+        },
+        {
+          "title": "Add Blind Corners to Logic & Deduction",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/33",
+          "merged": "2026-09-23"
+        },
+        {
+          "title": "Add One Step Late to Logic & Deduction",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/31",
+          "merged": "2026-09-19"
+        }
+      ],
+      "entries": 3
+    },
+    {
+      "rank": 3,
+      "login": "morckster",
+      "avatar": "https://avatars.githubusercontent.com/u/10408091?v=4",
+      "url": "https://github.com/morckster",
+      "contributions": 3,
+      "first": "2026-10-29",
+      "last": "2026-11-20",
+      "recent": [
+        {
+          "title": "Add Little Plot to Logic & Deduction",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/138",
+          "merged": "2026-11-20"
+        },
+        {
+          "title": "Add Word Seesaw to Crosswords & Clue Grids",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/137",
+          "merged": "2026-11-20"
+        },
+        {
+          "title": "Add Spaceillion to Trivia & Knowledge",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/81",
+          "merged": "2026-10-29"
+        }
+      ],
+      "entries": 3
+    },
+    {
+      "rank": 3,
+      "login": "soler-yang",
+      "avatar": "https://avatars.githubusercontent.com/u/57783308?v=4",
+      "url": "https://github.com/soler-yang",
+      "contributions": 3,
+      "first": "2026-12-14",
+      "last": "2026-12-15",
+      "recent": [
+        {
+          "title": "Add Puzzle Fern to Multi-Game Hubs",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/164",
+          "merged": "2026-12-15"
+        },
+        {
+          "title": "Add Play Size Comparison to Visual & Estimation",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/151",
+          "merged": "2026-12-14"
+        },
+        {
+          "title": "Add Guess the Animal Game to Science & Nature",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/154",
+          "merged": "2026-12-14"
+        }
+      ],
+      "entries": 3
+    },
+    {
+      "rank": 7,
+      "login": "griffinley",
+      "avatar": "https://avatars.githubusercontent.com/u/270459263?v=4",
+      "url": "https://github.com/griffinley",
+      "contributions": 2,
+      "first": "2026-10-29",
+      "last": "2026-10-29",
+      "recent": [
+        {
+          "title": "Add How Far Off to Visual & Estimation",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/82",
+          "merged": "2026-10-29"
+        },
+        {
+          "title": "Add Daily train puzzle to Logic & Deduction",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/80",
+          "merged": "2026-10-29"
+        }
+      ],
+      "entries": 2
+    },
+    {
+      "rank": 7,
+      "login": "christopherjm",
+      "avatar": "https://avatars.githubusercontent.com/u/5201338?v=4",
+      "url": "https://github.com/christopherjm",
+      "contributions": 2,
+      "first": "2026-11-02",
+      "last": "2026-11-02",
+      "recent": [
+        {
+          "title": "Add Simple Games Today to Multi-Game Hubs",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/97",
+          "merged": "2026-11-02"
+        },
+        {
+          "title": "Add Emoji Flicks to Movies & TV",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/98",
+          "merged": "2026-11-02"
+        }
+      ],
+      "entries": 2
+    },
+    {
+      "rank": 7,
+      "login": "colinhanson",
+      "avatar": "https://avatars.githubusercontent.com/u/4389155?v=4",
+      "url": "https://github.com/colinhanson",
+      "contributions": 2,
+      "first": "2026-11-11",
+      "last": "2026-11-20",
+      "recent": [
+        {
+          "title": "Add Wordclips to Letter Grids & Word Building",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/128",
+          "merged": "2026-11-20"
+        },
+        {
+          "title": "Add Wordpaths to Letter Grids & Word Building",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/112",
+          "merged": "2026-11-11"
+        }
+      ],
+      "entries": 2
+    },
+    {
+      "rank": 7,
+      "login": "cdg18703860154-lang",
+      "avatar": "https://avatars.githubusercontent.com/u/229592927?v=4",
+      "url": "https://github.com/cdg18703860154-lang",
+      "contributions": 2,
+      "first": "2026-11-20",
+      "last": "2026-12-15",
+      "recent": [
+        {
+          "title": "Add Hungerillion to Movies & TV",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/178",
+          "merged": "2026-12-15"
+        },
+        {
+          "title": "Add Kegillion to Trivia & Knowledge",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/147",
+          "merged": "2026-11-20"
+        }
+      ],
+      "entries": 2
+    },
+    {
+      "rank": 7,
+      "login": "iyuyoung",
+      "avatar": "https://avatars.githubusercontent.com/u/8666861?v=4",
+      "url": "https://github.com/iyuyoung",
+      "contributions": 2,
+      "first": "2026-11-20",
+      "last": "2026-12-14",
+      "recent": [
+        {
+          "title": "Add WordSearchClub Daily to Letter Grids",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/210",
+          "merged": "2026-12-14"
+        },
+        {
+          "title": "Add Bigger vs to Visual & Estimation",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/134",
+          "merged": "2026-11-20"
+        }
+      ],
+      "entries": 2
+    },
+    {
+      "rank": 7,
+      "login": "Mrxtyyp",
+      "avatar": "https://avatars.githubusercontent.com/u/30004228?v=4",
+      "url": "https://github.com/Mrxtyyp",
+      "contributions": 2,
+      "first": "2026-11-20",
+      "last": "2026-12-14",
+      "recent": [
+        {
+          "title": "Add Deep Cut to Trivia & Knowledge",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/171",
+          "merged": "2026-12-14"
+        },
+        {
+          "title": "Add Cardle to visual",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/132",
+          "merged": "2026-11-20"
+        }
+      ],
+      "entries": 2
+    },
+    {
+      "rank": 7,
+      "login": "guyuedumingx",
+      "avatar": "https://avatars.githubusercontent.com/u/36192889?v=4",
+      "url": "https://github.com/guyuedumingx",
+      "contributions": 2,
+      "first": "2026-12-14",
+      "last": "2026-12-14",
+      "recent": [
+        {
+          "title": "Add Middle Word",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/176",
+          "merged": "2026-12-14"
+        },
+        {
+          "title": "Add Farflung Play to Geography & Maps",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/179",
+          "merged": "2026-12-14"
+        }
+      ],
+      "entries": 2
+    },
+    {
+      "rank": 7,
+      "login": "sunrain113",
+      "avatar": "https://avatars.githubusercontent.com/u/44554219?v=4",
+      "url": "https://github.com/sunrain113",
+      "contributions": 2,
+      "first": "2026-12-14",
+      "last": "2026-12-14",
+      "recent": [
+        {
+          "title": "Add Minellion Games to Video Games",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/195",
+          "merged": "2026-12-14"
+        },
+        {
+          "title": "Add MiniGameDaily to Multi-Game Hubs",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/196",
+          "merged": "2026-12-14"
+        }
+      ],
+      "entries": 2
+    },
+    {
+      "rank": 7,
+      "login": "DougLee",
+      "avatar": "https://avatars.githubusercontent.com/u/2282371?v=4",
+      "url": "https://github.com/DougLee",
+      "contributions": 2,
+      "first": "2026-12-15",
+      "last": "2026-12-15",
+      "recent": [
+        {
+          "title": "Add Minecraft Krillion to Video Games",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/168",
+          "merged": "2026-12-15"
+        },
+        {
+          "title": "Add NBA Krillion to Sports",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/173",
+          "merged": "2026-12-15"
+        }
+      ],
+      "entries": 2
+    },
+    {
+      "rank": 16,
+      "login": "stumblday",
+      "avatar": "https://avatars.githubusercontent.com/u/273835961?v=4",
+      "url": "https://github.com/stumblday",
+      "contributions": 1,
+      "first": "2026-10-18",
+      "last": "2026-10-18",
+      "recent": [
+        {
+          "title": "Add Goblin Maze and Alembic to Logic & Deduction",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/67",
+          "merged": "2026-10-18"
+        }
+      ],
+      "entries": 2
+    },
+    {
+      "rank": 16,
+      "login": "AVPaganini",
+      "avatar": "https://avatars.githubusercontent.com/u/4935036?v=4",
+      "url": "https://github.com/AVPaganini",
+      "contributions": 1,
+      "first": "2026-10-20",
+      "last": "2026-10-20",
+      "recent": [
+        {
+          "title": "Add NYNR and Seekade games to games.yml",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/69",
+          "merged": "2026-10-20"
+        }
+      ],
+      "entries": 2
+    },
+    {
+      "rank": 16,
+      "login": "ranfomshi",
+      "avatar": "https://avatars.githubusercontent.com/u/66889344?v=4",
+      "url": "https://github.com/ranfomshi",
+      "contributions": 1,
+      "first": "2026-10-27",
+      "last": "2026-10-27",
+      "recent": [
+        {
+          "title": "Add Word Bridge and Rulebreaker daily puzzles",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/72",
+          "merged": "2026-10-27"
+        }
+      ],
+      "entries": 2
+    },
+    {
+      "rank": 16,
+      "login": "placidosteinfeld",
+      "avatar": "https://avatars.githubusercontent.com/u/355245306?v=4",
+      "url": "https://github.com/placidosteinfeld",
+      "contributions": 1,
+      "first": "2026-12-14",
+      "last": "2026-12-14",
+      "recent": [
+        {
+          "title": "Add Fartherle and Regionle daily puzzles",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/226",
+          "merged": "2026-12-14"
+        }
+      ],
+      "entries": 2
+    },
+    {
+      "rank": 20,
+      "login": "fakturk",
+      "avatar": "https://avatars.githubusercontent.com/u/126132?v=4",
+      "url": "https://github.com/fakturk",
+      "contributions": 1,
+      "first": "2026-08-19",
+      "last": "2026-08-19",
+      "recent": [
+        {
+          "title": "Add World Flag Games",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/7",
+          "merged": "2026-08-19"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "BrettsRepo",
+      "avatar": "https://avatars.githubusercontent.com/u/119713380?v=4",
+      "url": "https://github.com/BrettsRepo",
+      "contributions": 1,
+      "first": "2026-08-23",
+      "last": "2026-08-23",
+      "recent": [
+        {
+          "title": "Add Final Fit Block Game",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/15",
+          "merged": "2026-08-23"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "chang2lele",
+      "avatar": "https://avatars.githubusercontent.com/u/176356753?v=4",
+      "url": "https://github.com/chang2lele",
+      "contributions": 1,
+      "first": "2026-08-24",
+      "last": "2026-08-24",
+      "recent": [
+        {
+          "title": "Add WordleLike to Word Guessing category",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/14",
+          "merged": "2026-08-24"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "AmigaMeow",
+      "avatar": "https://avatars.githubusercontent.com/u/240840432?v=4",
+      "url": "https://github.com/AmigaMeow",
+      "contributions": 1,
+      "first": "2026-09-02",
+      "last": "2026-09-02",
+      "recent": [
+        {
+          "title": "Add Balance Grid to Logic games",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/24",
+          "merged": "2026-09-02"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "Blendletan",
+      "avatar": "https://avatars.githubusercontent.com/u/149725846?v=4",
+      "url": "https://github.com/Blendletan",
+      "contributions": 1,
+      "first": "2026-09-19",
+      "last": "2026-09-19",
+      "recent": [
+        {
+          "title": "Add WordWeb to  word-connections category",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/30",
+          "merged": "2026-09-19"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "llyons151",
+      "avatar": "https://avatars.githubusercontent.com/u/137818217?v=4",
+      "url": "https://github.com/llyons151",
+      "contributions": 1,
+      "first": "2026-09-19",
+      "last": "2026-09-19",
+      "recent": [
+        {
+          "title": "Add LoLdoku daily League of Legends puzzles",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/29",
+          "merged": "2026-09-19"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "jasonaccola-bit",
+      "avatar": "https://avatars.githubusercontent.com/u/332723853?v=4",
+      "url": "https://github.com/jasonaccola-bit",
+      "contributions": 1,
+      "first": "2026-09-23",
+      "last": "2026-09-23",
+      "recent": [
+        {
+          "title": "Add: Scrimp",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/37",
+          "merged": "2026-09-23"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "BadDeveloper2022",
+      "avatar": "https://avatars.githubusercontent.com/u/7404699?v=4",
+      "url": "https://github.com/BadDeveloper2022",
+      "contributions": 1,
+      "first": "2026-09-27",
+      "last": "2026-09-27",
+      "recent": [
+        {
+          "title": "Add Grid Puzzles and Grid Puzzles Zip entries",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/38",
+          "merged": "2026-09-27"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "abdulbabilhatch-bit",
+      "avatar": "https://avatars.githubusercontent.com/u/287498468?v=4",
+      "url": "https://github.com/abdulbabilhatch-bit",
+      "contributions": 1,
+      "first": "2026-10-08",
+      "last": "2026-10-08",
+      "recent": [
+        {
+          "title": "Add Numgrove",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/45",
+          "merged": "2026-10-08"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "AnthonyJPerez",
+      "avatar": "https://avatars.githubusercontent.com/u/1078868?v=4",
+      "url": "https://github.com/AnthonyJPerez",
+      "contributions": 1,
+      "first": "2026-10-08",
+      "last": "2026-10-08",
+      "recent": [
+        {
+          "title": "Add: Elided",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/48",
+          "merged": "2026-10-08"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "AriaNova613",
+      "avatar": "https://avatars.githubusercontent.com/u/34560572?v=4",
+      "url": "https://github.com/AriaNova613",
+      "contributions": 1,
+      "first": "2026-10-13",
+      "last": "2026-10-13",
+      "recent": [
+        {
+          "title": "Add Double Cross to Crosswords",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/64",
+          "merged": "2026-10-13"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "stakechatz-commits",
+      "avatar": "https://avatars.githubusercontent.com/u/232485519?v=4",
+      "url": "https://github.com/stakechatz-commits",
+      "contributions": 1,
+      "first": "2026-10-18",
+      "last": "2026-10-18",
+      "recent": [
+        {
+          "title": "Add Bulkle to Numbers & Math",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/66",
+          "merged": "2026-10-18"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "davidzlchen",
+      "avatar": "https://avatars.githubusercontent.com/u/8892448?v=4",
+      "url": "https://github.com/davidzlchen",
+      "contributions": 1,
+      "first": "2026-10-20",
+      "last": "2026-10-20",
+      "recent": [
+        {
+          "title": "Add Think in Odds to Numbers & Math",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/70",
+          "merged": "2026-10-20"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "laybatsvictor-cyber",
+      "avatar": "https://avatars.githubusercontent.com/u/248347551?v=4",
+      "url": "https://github.com/laybatsvictor-cyber",
+      "contributions": 1,
+      "first": "2026-10-27",
+      "last": "2026-10-27",
+      "recent": [
+        {
+          "title": "Add WikiCards Trivia to Trivia & Knowledge",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/79",
+          "merged": "2026-10-27"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "vowelkit",
+      "avatar": "https://avatars.githubusercontent.com/u/342215536?v=4",
+      "url": "https://github.com/vowelkit",
+      "contributions": 1,
+      "first": "2026-10-27",
+      "last": "2026-10-27",
+      "recent": [
+        {
+          "title": "Add Vowelkit to word guessing",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/73",
+          "merged": "2026-10-27"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "gbouslov",
+      "avatar": "https://avatars.githubusercontent.com/u/42881994?v=4",
+      "url": "https://github.com/gbouslov",
+      "contributions": 1,
+      "first": "2026-10-29",
+      "last": "2026-10-29",
+      "recent": [
+        {
+          "title": "Add EraGuessr to History & Time",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/88",
+          "merged": "2026-10-29"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "hugueslourmieres",
+      "avatar": "https://avatars.githubusercontent.com/u/248859329?v=4",
+      "url": "https://github.com/hugueslourmieres",
+      "contributions": 1,
+      "first": "2026-10-29",
+      "last": "2026-10-29",
+      "recent": [
+        {
+          "title": "Add Play Color Guesser to Visual & Estimation",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/83",
+          "merged": "2026-10-29"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "nikomakss",
+      "avatar": "https://avatars.githubusercontent.com/u/256476453?v=4",
+      "url": "https://github.com/nikomakss",
+      "contributions": 1,
+      "first": "2026-10-29",
+      "last": "2026-10-29",
+      "recent": [
+        {
+          "title": "Add Prompt Duel",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/86",
+          "merged": "2026-10-29"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "wangxiaoerlele-bit",
+      "avatar": "https://avatars.githubusercontent.com/u/233086216?v=4",
+      "url": "https://github.com/wangxiaoerlele-bit",
+      "contributions": 1,
+      "first": "2026-10-29",
+      "last": "2026-10-29",
+      "recent": [
+        {
+          "title": "Add Uncommon Trivia to Trivia & Knowledge",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/84",
+          "merged": "2026-10-29"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "beehints",
+      "avatar": "https://avatars.githubusercontent.com/u/345643840?v=4",
+      "url": "https://github.com/beehints",
+      "contributions": 1,
+      "first": "2026-11-02",
+      "last": "2026-11-02",
+      "recent": [
+        {
+          "title": "Add BeeHints Daily to Letter Grids & Word Building",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/87",
+          "merged": "2026-11-02"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "taquanx1",
+      "avatar": "https://avatars.githubusercontent.com/u/6468843?v=4",
+      "url": "https://github.com/taquanx1",
+      "contributions": 1,
+      "first": "2026-11-02",
+      "last": "2026-11-02",
+      "recent": [
+        {
+          "title": "Add guessNow to history category",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/93",
+          "merged": "2026-11-02"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "dakibwa",
+      "avatar": "https://avatars.githubusercontent.com/u/236251054?v=4",
+      "url": "https://github.com/dakibwa",
+      "contributions": 1,
+      "first": "2026-11-11",
+      "last": "2026-11-11",
+      "recent": [
+        {
+          "title": "Add features to Logic & Deduction",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/108",
+          "merged": "2026-11-11"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "DevokSoftware",
+      "avatar": "https://avatars.githubusercontent.com/u/99224848?v=4",
+      "url": "https://github.com/DevokSoftware",
+      "contributions": 1,
+      "first": "2026-11-11",
+      "last": "2026-11-11",
+      "recent": [
+        {
+          "title": "Add Ballometry to Sports",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/104",
+          "merged": "2026-11-11"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "nqzai",
+      "avatar": "https://avatars.githubusercontent.com/u/271276272?v=4",
+      "url": "https://github.com/nqzai",
+      "contributions": 1,
+      "first": "2026-11-11",
+      "last": "2026-11-11",
+      "recent": [
+        {
+          "title": "Add Krillion Space to Trivia & Knowledge",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/103",
+          "merged": "2026-11-11"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "Bogdan1001",
+      "avatar": "https://avatars.githubusercontent.com/u/65122085?v=4",
+      "url": "https://github.com/Bogdan1001",
+      "contributions": 1,
+      "first": "2026-11-20",
+      "last": "2026-11-20",
+      "recent": [
+        {
+          "title": "Add Couscous (daily secret-word riddle)",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/107",
+          "merged": "2026-11-20"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "coolerman123456",
+      "avatar": "https://avatars.githubusercontent.com/u/349901282?v=4",
+      "url": "https://github.com/coolerman123456",
+      "contributions": 1,
+      "first": "2026-11-20",
+      "last": "2026-11-20",
+      "recent": [
+        {
+          "title": "Add Dle Games (dlegames.io) to Related Lists & Directories",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/101",
+          "merged": "2026-11-20"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "dongan-beta",
+      "avatar": "https://avatars.githubusercontent.com/u/18433256?v=4",
+      "url": "https://github.com/dongan-beta",
+      "contributions": 1,
+      "first": "2026-11-20",
+      "last": "2026-11-20",
+      "recent": [
+        {
+          "title": "Add Noillirk (Puffer Party edition) to Trivia",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/139",
+          "merged": "2026-11-20"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "Gemtsar",
+      "avatar": "https://avatars.githubusercontent.com/u/251852091?v=4",
+      "url": "https://github.com/Gemtsar",
+      "contributions": 1,
+      "first": "2026-11-20",
+      "last": "2026-11-20",
+      "recent": [
+        {
+          "title": "Add Pokequizz to Multi-Game Hubs",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/136",
+          "merged": "2026-11-20"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "genomcnew",
+      "avatar": "https://avatars.githubusercontent.com/u/100722397?v=4",
+      "url": "https://github.com/genomcnew",
+      "contributions": 1,
+      "first": "2026-11-20",
+      "last": "2026-11-20",
+      "recent": [
+        {
+          "title": "Add Decrypticle to Word Guessing",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/117",
+          "merged": "2026-11-20"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "Georgefwarren",
+      "avatar": "https://avatars.githubusercontent.com/u/349357974?v=4",
+      "url": "https://github.com/Georgefwarren",
+      "contributions": 1,
+      "first": "2026-11-20",
+      "last": "2026-11-20",
+      "recent": [
+        {
+          "title": "Add Chartered to geography games",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/140",
+          "merged": "2026-11-20"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "liuzhen264",
+      "avatar": "https://avatars.githubusercontent.com/u/99340884?v=4",
+      "url": "https://github.com/liuzhen264",
+      "contributions": 1,
+      "first": "2026-11-20",
+      "last": "2026-11-20",
+      "recent": [
+        {
+          "title": "Add GuessCrowd to Trivia & Knowledge",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/146",
+          "merged": "2026-11-20"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "NevinG",
+      "avatar": "https://avatars.githubusercontent.com/u/43938314?v=4",
+      "url": "https://github.com/NevinG",
+      "contributions": 1,
+      "first": "2026-11-20",
+      "last": "2026-11-20",
+      "recent": [
+        {
+          "title": "Add DrawShapes to Visual & Estimation",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/131",
+          "merged": "2026-11-20"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "ozdemirburak",
+      "avatar": "https://avatars.githubusercontent.com/u/5355510?v=4",
+      "url": "https://github.com/ozdemirburak",
+      "contributions": 1,
+      "first": "2026-11-20",
+      "last": "2026-11-20",
+      "recent": [
+        {
+          "title": "Add Wherecast to Geography",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/111",
+          "merged": "2026-11-20"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "qiyuozhe007",
+      "avatar": "https://avatars.githubusercontent.com/u/173033685?v=4",
+      "url": "https://github.com/qiyuozhe007",
+      "contributions": 1,
+      "first": "2026-11-20",
+      "last": "2026-11-20",
+      "recent": [
+        {
+          "title": "Add Originle to Geography & Maps",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/119",
+          "merged": "2026-11-20"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "Ryan-Chiang",
+      "avatar": "https://avatars.githubusercontent.com/u/10285449?v=4",
+      "url": "https://github.com/Ryan-Chiang",
+      "contributions": 1,
+      "first": "2026-11-20",
+      "last": "2026-11-20",
+      "recent": [
+        {
+          "title": "Add Ten Blitz to Numbers & Math",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/124",
+          "merged": "2026-11-20"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "spencamp",
+      "avatar": "https://avatars.githubusercontent.com/u/166778013?v=4",
+      "url": "https://github.com/spencamp",
+      "contributions": 1,
+      "first": "2026-11-20",
+      "last": "2026-11-20",
+      "recent": [
+        {
+          "title": "Add BLJdle to Video Games",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/127",
+          "merged": "2026-11-20"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "xairallen",
+      "avatar": "https://avatars.githubusercontent.com/u/176659184?v=4",
+      "url": "https://github.com/xairallen",
+      "contributions": 1,
+      "first": "2026-11-20",
+      "last": "2026-11-20",
+      "recent": [
+        {
+          "title": "Add pictle",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/120",
+          "merged": "2026-11-20"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "zhenok",
+      "avatar": "https://avatars.githubusercontent.com/u/41678809?v=4",
+      "url": "https://github.com/zhenok",
+      "contributions": 1,
+      "first": "2026-11-20",
+      "last": "2026-11-20",
+      "recent": [
+        {
+          "title": "Add Mapcade to Geography & Maps",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/122",
+          "merged": "2026-11-20"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "bobkingdom",
+      "avatar": "https://avatars.githubusercontent.com/u/858715?v=4",
+      "url": "https://github.com/bobkingdom",
+      "contributions": 1,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "recent": [
+        {
+          "title": "Add Football Krillion",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/149",
+          "merged": "2026-11-23"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "hongweihao",
+      "avatar": "https://avatars.githubusercontent.com/u/26875907?v=4",
+      "url": "https://github.com/hongweihao",
+      "contributions": 1,
+      "first": "2026-11-23",
+      "last": "2026-11-23",
+      "recent": [
+        {
+          "title": "Add Brain Break Lab’s Riddle of the Day",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/158",
+          "merged": "2026-11-23"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "vxxqv",
+      "avatar": "https://avatars.githubusercontent.com/u/293550521?v=4",
+      "url": "https://github.com/vxxqv",
+      "contributions": 1,
+      "first": "2026-12-02",
+      "last": "2026-12-02",
+      "recent": [
+        {
+          "title": "Add Rational Route to Numbers & Math",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/177",
+          "merged": "2026-12-02"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "ddy4633",
+      "avatar": "https://avatars.githubusercontent.com/u/31069404?v=4",
+      "url": "https://github.com/ddy4633",
+      "contributions": 1,
+      "first": "2026-12-14",
+      "last": "2026-12-14",
+      "recent": [
+        {
+          "title": "Add Rare Answer Games to Trivia & Knowledge",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/172",
+          "merged": "2026-12-14"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "mattyjackie",
+      "avatar": "https://avatars.githubusercontent.com/u/333580588?v=4",
+      "url": "https://github.com/mattyjackie",
+      "contributions": 1,
+      "first": "2026-12-14",
+      "last": "2026-12-14",
+      "recent": [
+        {
+          "title": "Add Mini Golf to daily arcade games",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/165",
+          "merged": "2026-12-14"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "RobertPakko",
+      "avatar": "https://avatars.githubusercontent.com/u/16596152?v=4",
+      "url": "https://github.com/RobertPakko",
+      "contributions": 1,
+      "first": "2026-12-14",
+      "last": "2026-12-14",
+      "recent": [
+        {
+          "title": "Add Triptych",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/200",
+          "merged": "2026-12-14"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "roxprojects043-crypto",
+      "avatar": "https://avatars.githubusercontent.com/u/356303860?v=4",
+      "url": "https://github.com/roxprojects043-crypto",
+      "contributions": 1,
+      "first": "2026-12-14",
+      "last": "2026-12-14",
+      "recent": [
+        {
+          "title": "Add Emoji Guessing Game",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/223",
+          "merged": "2026-12-14"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "tysonmrichards",
+      "avatar": "https://avatars.githubusercontent.com/u/203050337?v=4",
+      "url": "https://github.com/tysonmrichards",
+      "contributions": 1,
+      "first": "2026-12-14",
+      "last": "2026-12-14",
+      "recent": [
+        {
+          "title": "Add TimeTurtle to History & Time",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/209",
+          "merged": "2026-12-14"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "AndrewRober",
+      "avatar": "https://avatars.githubusercontent.com/u/54873972?v=4",
+      "url": "https://github.com/AndrewRober",
+      "contributions": 1,
+      "first": "2026-12-15",
+      "last": "2026-12-15",
+      "recent": [
+        {
+          "title": "Add Guess the Gap to Trivia & Knowledge",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/180",
+          "merged": "2026-12-15"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "cheng-big",
+      "avatar": "https://avatars.githubusercontent.com/u/16620817?v=4",
+      "url": "https://github.com/cheng-big",
+      "contributions": 1,
+      "first": "2026-12-15",
+      "last": "2026-12-15",
+      "recent": [
+        {
+          "title": "Add Age of the Day",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/166",
+          "merged": "2026-12-15"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "DyaZix",
+      "avatar": "https://avatars.githubusercontent.com/u/54207384?v=4",
+      "url": "https://github.com/DyaZix",
+      "contributions": 1,
+      "first": "2026-12-15",
+      "last": "2026-12-15",
+      "recent": [
+        {
+          "title": "Add Gachanime to Movies & TV",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/162",
+          "merged": "2026-12-15"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "eliasrh",
+      "avatar": "https://avatars.githubusercontent.com/u/22649190?v=4",
+      "url": "https://github.com/eliasrh",
+      "contributions": 1,
+      "first": "2026-12-15",
+      "last": "2026-12-15",
+      "recent": [
+        {
+          "title": "Add Afterchime Daily to Logic & Deduction",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/236",
+          "merged": "2026-12-15"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "istvan-kreisz",
+      "avatar": "https://avatars.githubusercontent.com/u/22828003?v=4",
+      "url": "https://github.com/istvan-kreisz",
+      "contributions": 1,
+      "first": "2026-12-15",
+      "last": "2026-12-15",
+      "recent": [
+        {
+          "title": "Add Country Caravan to Geography & Maps",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/202",
+          "merged": "2026-12-15"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "Liamarcx",
+      "avatar": "https://avatars.githubusercontent.com/u/282429665?v=4",
+      "url": "https://github.com/Liamarcx",
+      "contributions": 1,
+      "first": "2026-12-15",
+      "last": "2026-12-15",
+      "recent": [
+        {
+          "title": "Add Krillion auf Deutsch to daily trivia",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/227",
+          "merged": "2026-12-15"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "maorkehati11",
+      "avatar": "https://avatars.githubusercontent.com/u/249434926?v=4",
+      "url": "https://github.com/maorkehati11",
+      "contributions": 1,
+      "first": "2026-12-15",
+      "last": "2026-12-15",
+      "recent": [
+        {
+          "title": "Add Witlet to Multi-Game Hubs",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/191",
+          "merged": "2026-12-15"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "taOsemc",
+      "avatar": "https://avatars.githubusercontent.com/u/32459602?v=4",
+      "url": "https://github.com/taOsemc",
+      "contributions": 1,
+      "first": "2026-12-15",
+      "last": "2026-12-15",
+      "recent": [
+        {
+          "title": "Add Tenpai Daily Riichi Puzzle to Board & Card Games",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/159",
+          "merged": "2026-12-15"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "trungpro5398",
+      "avatar": "https://avatars.githubusercontent.com/u/30364616?v=4",
+      "url": "https://github.com/trungpro5398",
+      "contributions": 1,
+      "first": "2026-12-15",
+      "last": "2026-12-15",
+      "recent": [
+        {
+          "title": "Add Died Here: The Shifting Hall to Arcade & Skill",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/229",
+          "merged": "2026-12-15"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 20,
+      "login": "webgamelove",
+      "avatar": "https://avatars.githubusercontent.com/u/362049723?v=4",
+      "url": "https://github.com/webgamelove",
+      "contributions": 1,
+      "first": "2026-12-15",
+      "last": "2026-12-15",
+      "recent": [
+        {
+          "title": "Add Rulemiss to Logic & Deduction",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/170",
+          "merged": "2026-12-15"
+        }
+      ],
+      "entries": 1
+    }
+  ],
+  "pulls": {
+    "1": {
+      "number": 1,
+      "title": "Build the awesome-daily-minigames list, tooling and GitHub Pages site",
+      "merged": "2026-08-10",
+      "login": null
+    },
+    "3": {
+      "number": 3,
+      "title": "Fix the dead links the first link-check run found",
+      "merged": "2026-08-10",
+      "login": null
+    },
+    "5": {
+      "number": 5,
+      "title": "Stop the link checker filing a duplicate issue every week",
+      "merged": "2026-08-10",
+      "login": null
+    },
+    "6": {
+      "number": 6,
+      "title": "Add the GitHub Pages deploy workflow",
+      "merged": "2026-08-18",
+      "login": null
+    },
+    "7": {
+      "number": 7,
+      "title": "Add World Flag Games",
+      "merged": "2026-08-19",
+      "login": "fakturk",
+      "userId": 126132,
+      "added": [
+        "World Flag Games"
+      ]
+    },
+    "8": {
+      "number": 8,
+      "title": "Update README with new game links",
+      "merged": "2026-08-19",
+      "login": "aneeshakc88",
+      "userId": 216345084,
+      "added": [
+        "Colorecall",
+        "ColorGuessr",
+        "FoodieGame"
+      ]
+    },
+    "9": {
+      "number": 9,
+      "title": "Add Pigment Pour Daily",
+      "merged": "2026-08-19",
+      "login": null
+    },
+    "10": {
+      "number": 10,
+      "title": "Add new trivia and visual games to games.yml",
+      "merged": "2026-08-19",
+      "login": "aneeshakc88",
+      "userId": 216345084,
+      "added": [
+        "Colorecall",
+        "ColorGuessr",
+        "FoodieGame"
+      ]
+    },
+    "11": {
+      "number": 11,
+      "title": "Add new trivia and visual games to games.json",
+      "merged": "2026-08-19",
+      "login": "aneeshakc88",
+      "userId": 216345084,
+      "added": [
+        "Colorecall",
+        "ColorGuessr",
+        "FoodieGame"
+      ]
+    },
+    "12": {
+      "number": 12,
+      "title": "3 Games from PRs ",
+      "merged": "2026-08-19",
+      "login": null
+    },
+    "13": {
+      "number": 13,
+      "title": "Surface how to contribute at the top, not just the bottom",
+      "merged": "2026-08-19",
+      "login": null
+    },
+    "14": {
+      "number": 14,
+      "title": "Add WordleLike to Word Guessing category",
+      "merged": "2026-08-24",
+      "login": "chang2lele",
+      "userId": 176356753,
+      "added": [
+        "WordleLike"
+      ]
+    },
+    "15": {
+      "number": 15,
+      "title": "Add Final Fit Block Game",
+      "merged": "2026-08-23",
+      "login": "BrettsRepo",
+      "userId": 119713380,
+      "added": [
+        "Final Fit Block Game"
+      ]
+    },
+    "18": {
+      "number": 18,
+      "title": "Add Play Higher Lower",
+      "merged": "2026-08-23",
+      "login": null
+    },
+    "19": {
+      "number": 19,
+      "title": "Add Scores",
+      "merged": "2026-08-24",
+      "login": null
+    },
+    "21": {
+      "number": 21,
+      "title": "Generate README and site data in CI, not in contributor PRs",
+      "merged": "2026-08-24",
+      "login": null
+    },
+    "24": {
+      "number": 24,
+      "title": "Add Balance Grid to Logic games",
+      "merged": "2026-09-02",
+      "login": "AmigaMeow",
+      "userId": 240840432,
+      "added": [
+        "Balance Grid"
+      ]
+    },
+    "25": {
+      "number": 25,
+      "title": "Add 'Le Mot' game to games.yml",
+      "merged": "2026-09-02",
+      "login": null
+    },
+    "26": {
+      "number": 26,
+      "title": "Add 'Numle' game ",
+      "merged": "2026-09-02",
+      "login": null
+    },
+    "27": {
+      "number": 27,
+      "title": "Run npm run sort in CI instead of failing PRs over ordering",
+      "merged": "2026-09-02",
+      "login": null
+    },
+    "29": {
+      "number": 29,
+      "title": "Add LoLdoku daily League of Legends puzzles",
+      "merged": "2026-09-19",
+      "login": "llyons151",
+      "userId": 137818217,
+      "added": [
+        "LoLdoku"
+      ]
+    },
+    "30": {
+      "number": 30,
+      "title": "Add WordWeb to  word-connections category",
+      "merged": "2026-09-19",
+      "login": "Blendletan",
+      "userId": 149725846,
+      "added": [
+        "WordWeb"
+      ]
+    },
+    "31": {
+      "number": 31,
+      "title": "Add One Step Late to Logic & Deduction",
+      "merged": "2026-09-19",
+      "login": "646826",
+      "userId": 1565611,
+      "added": [
+        "One Step Late"
+      ]
+    },
+    "32": {
+      "number": 32,
+      "title": "Add Ink Side Down to Logic & Deduction",
+      "merged": "2026-09-23",
+      "login": "646826",
+      "userId": 1565611,
+      "added": [
+        "Ink Side Down"
+      ]
+    },
+    "33": {
+      "number": 33,
+      "title": "Add Blind Corners to Logic & Deduction",
+      "merged": "2026-09-23",
+      "login": "646826",
+      "userId": 1565611,
+      "added": [
+        "Blind Corners"
+      ]
+    },
+    "37": {
+      "number": 37,
+      "title": "Add: Scrimp",
+      "merged": "2026-09-23",
+      "login": "jasonaccola-bit",
+      "userId": 332723853,
+      "added": [
+        "Scrimp"
+      ]
+    },
+    "38": {
+      "number": 38,
+      "title": "Add Grid Puzzles and Grid Puzzles Zip entries",
+      "merged": "2026-09-27",
+      "login": "BadDeveloper2022",
+      "userId": 7404699,
+      "added": [
+        "Grid Puzzles"
+      ]
+    },
+    "44": {
+      "number": 44,
+      "title": "Add Lie of Sight to Logic & Deduction",
+      "merged": "2026-10-08",
+      "login": "Gr4nnus",
+      "userId": 39413166,
+      "added": [
+        "Lie of Sight"
+      ]
+    },
+    "45": {
+      "number": 45,
+      "title": "Add Numgrove",
+      "merged": "2026-10-08",
+      "login": "abdulbabilhatch-bit",
+      "userId": 287498468,
+      "added": [
+        "Numgrove"
+      ]
+    },
+    "48": {
+      "number": 48,
+      "title": "Add: Elided",
+      "merged": "2026-10-08",
+      "login": "AnthonyJPerez",
+      "userId": 1078868,
+      "added": [
+        "Elided"
+      ]
+    },
+    "51": {
+      "number": 51,
+      "title": "Add ArrowGame to Logic & Deduction",
+      "merged": "2026-10-08",
+      "login": null
+    },
+    "52": {
+      "number": 52,
+      "title": "Add SizeGuess to Visual & Estimation",
+      "merged": "2026-10-10",
+      "login": null
+    },
+    "53": {
+      "number": 53,
+      "title": "Add Nanizo to Trivia & Knowledge",
+      "merged": "2026-10-13",
+      "login": null
+    },
+    "54": {
+      "number": 54,
+      "title": "Add Wordchute to Letter Grids & Word Building",
+      "merged": "2026-10-13",
+      "login": null
+    },
+    "55": {
+      "number": 55,
+      "title": "Add ClueRoll to Word Association & Connections",
+      "merged": "2026-10-13",
+      "login": null
+    },
+    "56": {
+      "number": 56,
+      "title": "Add Shople to Trivia & Knowledge",
+      "merged": "2026-10-10",
+      "login": null
+    },
+    "57": {
+      "number": 57,
+      "title": "Add How expensive? to Visual & Estimation",
+      "merged": "2026-10-13",
+      "login": null
+    },
+    "58": {
+      "number": 58,
+      "title": "Add Sound of Sliver to Music & Audio",
+      "merged": "2026-10-13",
+      "login": null
+    },
+    "59": {
+      "number": 59,
+      "title": "Add Meccha Chameleon to Visual & Estimation",
+      "merged": "2026-10-14",
+      "login": null
+    },
+    "60": {
+      "number": 60,
+      "title": "Add Kinship to Word Association & Connections",
+      "merged": "2026-10-13",
+      "login": null
+    },
+    "61": {
+      "number": 61,
+      "title": "Add Ballpark to Visual & Estimation",
+      "merged": "2026-10-13",
+      "login": null
+    },
+    "62": {
+      "number": 62,
+      "title": "Add WitLocked Daily Lock to Logic & Deduction",
+      "merged": "2026-10-13",
+      "login": null
+    },
+    "63": {
+      "number": 63,
+      "title": "Add Triplet, Campsite, Sunset and Shinro Garden from daily-game.page",
+      "merged": "2026-10-13",
+      "login": "jrotenstein",
+      "userId": 5842760,
+      "added": [
+        "Campsite",
+        "Shinro Garden",
+        "Sunset",
+        "Triplet"
+      ]
+    },
+    "64": {
+      "number": 64,
+      "title": "Add Double Cross to Crosswords",
+      "merged": "2026-10-13",
+      "login": "AriaNova613",
+      "userId": 34560572,
+      "added": [
+        "Double Cross"
+      ]
+    },
+    "66": {
+      "number": 66,
+      "title": "Add Bulkle to Numbers & Math",
+      "merged": "2026-10-18",
+      "login": "stakechatz-commits",
+      "userId": 232485519,
+      "added": [
+        "Bulkle"
+      ]
+    },
+    "67": {
+      "number": 67,
+      "title": "Add Goblin Maze and Alembic to Logic & Deduction",
+      "merged": "2026-10-18",
+      "login": "stumblday",
+      "userId": 273835961,
+      "added": [
+        "Alembic",
+        "Goblin Maze"
+      ]
+    },
+    "69": {
+      "number": 69,
+      "title": "Add NYNR and Seekade games to games.yml",
+      "merged": "2026-10-20",
+      "login": "AVPaganini",
+      "userId": 4935036,
+      "added": [
+        "NYNR",
+        "Seekade"
+      ]
+    },
+    "70": {
+      "number": 70,
+      "title": "Add Think in Odds to Numbers & Math",
+      "merged": "2026-10-20",
+      "login": "davidzlchen",
+      "userId": 8892448,
+      "added": [
+        "Think in Odds"
+      ]
+    },
+    "72": {
+      "number": 72,
+      "title": "Add Word Bridge and Rulebreaker daily puzzles",
+      "merged": "2026-10-27",
+      "login": "ranfomshi",
+      "userId": 66889344,
+      "added": [
+        "Rulebreaker",
+        "Word Bridge"
+      ]
+    },
+    "73": {
+      "number": 73,
+      "title": "Add Vowelkit to word guessing",
+      "merged": "2026-10-27",
+      "login": "vowelkit",
+      "userId": 342215536,
+      "added": [
+        "Vowelkit"
+      ]
+    },
+    "75": {
+      "number": 75,
+      "title": "Add Floored to Trivia & Knowledge",
+      "merged": "2026-10-22",
+      "login": null
+    },
+    "76": {
+      "number": 76,
+      "title": "Add BrainiLab Daily to Multi-Game Hubs",
+      "merged": "2026-10-22",
+      "login": null
+    },
+    "77": {
+      "number": 77,
+      "title": "Add Rex's Fetch and Lacey's Web",
+      "merged": "2026-10-27",
+      "login": "Gr4nnus",
+      "userId": 39413166,
+      "added": [
+        "Lacey's Web",
+        "Rex's Fetch"
+      ]
+    },
+    "79": {
+      "number": 79,
+      "title": "Add WikiCards Trivia to Trivia & Knowledge",
+      "merged": "2026-10-27",
+      "login": "laybatsvictor-cyber",
+      "userId": 248347551,
+      "added": [
+        "WikiCards Trivia"
+      ]
+    },
+    "83": {
+      "number": 83,
+      "title": "Add Play Color Guesser to Visual & Estimation",
+      "merged": "2026-10-29",
+      "login": "hugueslourmieres",
+      "userId": 248859329,
+      "added": [
+        "Play Color Guesser"
+      ]
+    },
+    "86": {
+      "number": 86,
+      "title": "Add Prompt Duel",
+      "merged": "2026-10-29",
+      "login": "nikomakss",
+      "userId": 256476453,
+      "added": [
+        "Prompt Duel"
+      ]
+    },
+    "88": {
+      "number": 88,
+      "title": "Add EraGuessr to History & Time",
+      "merged": "2026-10-29",
+      "login": "gbouslov",
+      "userId": 42881994,
+      "added": [
+        "EraGuessr"
+      ]
+    },
+    "89": {
+      "number": 89,
+      "title": "Add Uncommon Trivia to Trivia & Knowledge",
+      "merged": "2026-10-29",
+      "login": "wangxiaoerlele-bit",
+      "issue": 84,
+      "userId": 233086216,
+      "added": [
+        "Uncommon Trivia"
+      ]
+    },
+    "90": {
+      "number": 90,
+      "title": "Add How Far Off to Visual & Estimation",
+      "merged": "2026-10-29",
+      "login": "griffinley",
+      "issue": 82,
+      "userId": 270459263,
+      "added": [
+        "How Far Off"
+      ]
+    },
+    "91": {
+      "number": 91,
+      "title": "Add Spaceillion to Trivia & Knowledge",
+      "merged": "2026-10-29",
+      "login": "morckster",
+      "issue": 81,
+      "userId": 10408091,
+      "added": [
+        "Spaceillion"
+      ]
+    },
+    "92": {
+      "number": 92,
+      "title": "Add Daily train puzzle to Logic & Deduction",
+      "merged": "2026-10-29",
+      "login": "griffinley",
+      "issue": 80,
+      "userId": 270459263,
+      "added": [
+        "Daily train puzzle"
+      ]
+    },
+    "93": {
+      "number": 93,
+      "title": "Add guessNow to history category",
+      "merged": "2026-11-02",
+      "login": "taquanx1",
+      "userId": 6468843,
+      "added": [
+        "guessNow"
+      ]
+    },
+    "94": {
+      "number": 94,
+      "title": "Point workflows and docs at main instead of master",
+      "merged": "2026-10-30",
+      "login": null
+    },
+    "95": {
+      "number": 95,
+      "title": "Add Grandma's Knitting, The Kid's Treasure Map, Fibs' Laser Chase and Dusty's Rounds",
+      "merged": "2026-11-23",
+      "login": "Gr4nnus",
+      "userId": 39413166,
+      "added": [
+        "Dusty's Rounds",
+        "Fibs' Laser Chase",
+        "Grandma's Knitting",
+        "The Kid's Treasure Map"
+      ]
+    },
+    "96": {
+      "number": 96,
+      "title": "Add BeeHints Daily to Letter Grids & Word Building",
+      "merged": "2026-11-02",
+      "login": "beehints",
+      "issue": 87,
+      "userId": 345643840,
+      "added": [
+        "BeeHints Daily"
+      ]
+    },
+    "99": {
+      "number": 99,
+      "title": "Add Simple Games Today to Multi-Game Hubs",
+      "merged": "2026-11-02",
+      "login": "christopherjm",
+      "issue": 97,
+      "userId": 5201338,
+      "added": [
+        "Simple Games Today"
+      ]
+    },
+    "100": {
+      "number": 100,
+      "title": "Add Emoji Flicks to Movies & TV",
+      "merged": "2026-11-02",
+      "login": "christopherjm",
+      "issue": 98,
+      "userId": 5201338,
+      "added": [
+        "Emoji Flicks"
+      ]
+    },
+    "101": {
+      "number": 101,
+      "title": "Add Dle Games (dlegames.io) to Related Lists & Directories",
+      "merged": "2026-11-20",
+      "login": "coolerman123456",
+      "userId": 349901282,
+      "added": [
+        "Dle Games"
+      ]
+    },
+    "105": {
+      "number": 105,
+      "title": "Add Ballometry to Sports",
+      "merged": "2026-11-11",
+      "login": "DevokSoftware",
+      "issue": 104,
+      "userId": 99224848,
+      "added": [
+        "Ballometry"
+      ]
+    },
+    "106": {
+      "number": 106,
+      "title": "Add Krillion Space to Trivia & Knowledge",
+      "merged": "2026-11-11",
+      "login": "nqzai",
+      "issue": 103,
+      "userId": 271276272,
+      "added": [
+        "Krillion Space"
+      ]
+    },
+    "107": {
+      "number": 107,
+      "title": "Add Couscous (daily secret-word riddle)",
+      "merged": "2026-11-20",
+      "login": "Bogdan1001",
+      "userId": 65122085,
+      "added": [
+        "Couscous"
+      ]
+    },
+    "110": {
+      "number": 110,
+      "title": "Add features to Logic & Deduction",
+      "merged": "2026-11-11",
+      "login": "dakibwa",
+      "issue": 108,
+      "userId": 236251054,
+      "added": [
+        "features"
+      ]
+    },
+    "111": {
+      "number": 111,
+      "title": "Add Wherecast to Geography",
+      "merged": "2026-11-20",
+      "login": "ozdemirburak",
+      "userId": 5355510,
+      "added": [
+        "Wherecast"
+      ]
+    },
+    "113": {
+      "number": 113,
+      "title": "Add Wordpaths to Letter Grids & Word Building",
+      "merged": "2026-11-11",
+      "login": "colinhanson",
+      "issue": 112,
+      "userId": 4389155,
+      "added": [
+        "Wordpaths"
+      ]
+    },
+    "116": {
+      "number": 116,
+      "title": "Add Clocked to Trivia & Knowledge",
+      "merged": "2026-11-20",
+      "login": null,
+      "issue": 115
+    },
+    "118": {
+      "number": 118,
+      "title": "Add Decrypticle to Word Guessing",
+      "merged": "2026-11-20",
+      "login": "genomcnew",
+      "issue": 117,
+      "userId": 100722397,
+      "added": [
+        "Decrypticle"
+      ]
+    },
+    "120": {
+      "number": 120,
+      "title": "Add pictle",
+      "merged": "2026-11-20",
+      "login": "xairallen",
+      "userId": 176659184,
+      "added": [
+        "pictle"
+      ]
+    },
+    "121": {
+      "number": 121,
+      "title": "Add Originle to Geography & Maps",
+      "merged": "2026-11-20",
+      "login": "qiyuozhe007",
+      "issue": 119,
+      "userId": 173033685,
+      "added": [
+        "Originle"
+      ]
+    },
+    "123": {
+      "number": 123,
+      "title": "Add Mapcade to Geography & Maps",
+      "merged": "2026-11-20",
+      "login": "zhenok",
+      "issue": 122,
+      "userId": 41678809,
+      "added": [
+        "Mapcade"
+      ]
+    },
+    "126": {
+      "number": 126,
+      "title": "Add Ten Blitz to Numbers & Math",
+      "merged": "2026-11-20",
+      "login": "Ryan-Chiang",
+      "issue": 124,
+      "userId": 10285449,
+      "added": [
+        "Ten Blitz"
+      ]
+    },
+    "129": {
+      "number": 129,
+      "title": "Add Wordclips to Letter Grids & Word Building",
+      "merged": "2026-11-20",
+      "login": "colinhanson",
+      "issue": 128,
+      "userId": 4389155,
+      "added": [
+        "Wordclips"
+      ]
+    },
+    "130": {
+      "number": 130,
+      "title": "Add BLJdle to Video Games",
+      "merged": "2026-11-20",
+      "login": "spencamp",
+      "issue": 127,
+      "userId": 166778013,
+      "added": [
+        "BLJdle"
+      ]
+    },
+    "132": {
+      "number": 132,
+      "title": "Add Cardle to visual",
+      "merged": "2026-11-20",
+      "login": "Mrxtyyp",
+      "userId": 30004228,
+      "added": [
+        "Cardle"
+      ]
+    },
+    "136": {
+      "number": 136,
+      "title": "Add Pokequizz to Multi-Game Hubs",
+      "merged": "2026-11-20",
+      "login": "Gemtsar",
+      "userId": 251852091,
+      "added": [
+        "Pokequizz"
+      ]
+    },
+    "139": {
+      "number": 139,
+      "title": "Add Noillirk (Puffer Party edition) to Trivia",
+      "merged": "2026-11-20",
+      "login": "dongan-beta",
+      "userId": 18433256,
+      "added": [
+        "Noillirk (Puffer Party edition)"
+      ]
+    },
+    "140": {
+      "number": 140,
+      "title": "Add Chartered to geography games",
+      "merged": "2026-11-20",
+      "login": "Georgefwarren",
+      "userId": 349357974,
+      "added": [
+        "Chartered"
+      ]
+    },
+    "141": {
+      "number": 141,
+      "title": "Add Little Plot to Logic & Deduction",
+      "merged": "2026-11-20",
+      "login": "morckster",
+      "issue": 138,
+      "userId": 10408091,
+      "added": [
+        "Little Plot"
+      ]
+    },
+    "142": {
+      "number": 142,
+      "title": "Add Word Seesaw to Crosswords & Clue Grids",
+      "merged": "2026-11-20",
+      "login": "morckster",
+      "issue": 137,
+      "userId": 10408091,
+      "added": [
+        "Word Seesaw"
+      ]
+    },
+    "143": {
+      "number": 143,
+      "title": "Add Bigger vs to Visual & Estimation",
+      "merged": "2026-11-20",
+      "login": "iyuyoung",
+      "issue": 134,
+      "userId": 8666861,
+      "added": [
+        "Bigger vs"
+      ]
+    },
+    "144": {
+      "number": 144,
+      "title": "Add DrawShapes to Visual & Estimation",
+      "merged": "2026-11-20",
+      "login": "NevinG",
+      "issue": 131,
+      "userId": 43938314,
+      "added": [
+        "DrawShapes"
+      ]
+    },
+    "146": {
+      "number": 146,
+      "title": "Add GuessCrowd to Trivia & Knowledge",
+      "merged": "2026-11-20",
+      "login": "liuzhen264",
+      "userId": 99340884,
+      "added": [
+        "GuessCrowd"
+      ]
+    },
+    "148": {
+      "number": 148,
+      "title": "Add Kegillion to Trivia & Knowledge",
+      "merged": "2026-11-20",
+      "login": "cdg18703860154-lang",
+      "issue": 147,
+      "userId": 229592927,
+      "added": [
+        "Kegillion"
+      ]
+    },
+    "149": {
+      "number": 149,
+      "title": "Add Football Krillion",
+      "merged": "2026-11-23",
+      "login": "bobkingdom",
+      "userId": 858715,
+      "added": [
+        "Football Krillion"
+      ]
+    },
+    "153": {
+      "number": 153,
+      "title": "Add Play Size Comparison to Visual & Estimation",
+      "merged": "2026-12-14",
+      "login": "soler-yang",
+      "issue": 151,
+      "userId": 57783308,
+      "added": [
+        "Play Size Comparison"
+      ]
+    },
+    "155": {
+      "number": 155,
+      "title": "Add Guess the Animal Game to Science & Nature",
+      "merged": "2026-12-14",
+      "login": "soler-yang",
+      "issue": 154,
+      "userId": 57783308,
+      "added": [
+        "Guess the Animal Game"
+      ]
+    },
+    "158": {
+      "number": 158,
+      "title": "Add Brain Break Lab’s Riddle of the Day",
+      "merged": "2026-11-23",
+      "login": "hongweihao",
+      "userId": 26875907,
+      "added": [
+        "Riddle of the Day"
+      ]
+    },
+    "161": {
+      "number": 161,
+      "title": "Add Tenpai Daily Riichi Puzzle to Board & Card Games",
+      "merged": "2026-12-15",
+      "login": "taOsemc",
+      "issue": 159,
+      "userId": 32459602,
+      "added": [
+        "Tenpai Daily Riichi Puzzle"
+      ]
+    },
+    "163": {
+      "number": 163,
+      "title": "Add Gachanime to Movies & TV",
+      "merged": "2026-12-15",
+      "login": "DyaZix",
+      "issue": 162,
+      "userId": 54207384,
+      "added": [
+        "Gachanime"
+      ]
+    },
+    "165": {
+      "number": 165,
+      "title": "Add Mini Golf to daily arcade games",
+      "merged": "2026-12-14",
+      "login": "mattyjackie",
+      "userId": 333580588,
+      "added": [
+        "Mini Golf"
+      ]
+    },
+    "166": {
+      "number": 166,
+      "title": "Add Age of the Day",
+      "merged": "2026-12-15",
+      "login": "cheng-big",
+      "userId": 16620817,
+      "added": [
+        "Age of the Day"
+      ]
+    },
+    "167": {
+      "number": 167,
+      "title": "Add Puzzle Fern to Multi-Game Hubs",
+      "merged": "2026-12-15",
+      "login": "soler-yang",
+      "issue": 164,
+      "userId": 57783308,
+      "added": [
+        "Puzzle Fern"
+      ]
+    },
+    "169": {
+      "number": 169,
+      "title": "Add Minecraft Krillion to Video Games",
+      "merged": "2026-12-15",
+      "login": "DougLee",
+      "issue": 168,
+      "userId": 2282371,
+      "added": [
+        "Minecraft Krillion"
+      ]
+    },
+    "171": {
+      "number": 171,
+      "title": "Add Deep Cut to Trivia & Knowledge",
+      "merged": "2026-12-14",
+      "login": "Mrxtyyp",
+      "userId": 30004228,
+      "added": [
+        "Deep Cut"
+      ]
+    },
+    "172": {
+      "number": 172,
+      "title": "Add Rare Answer Games to Trivia & Knowledge",
+      "merged": "2026-12-14",
+      "login": "ddy4633",
+      "userId": 31069404,
+      "added": [
+        "Rare Answer Games"
+      ]
+    },
+    "174": {
+      "number": 174,
+      "title": "Add NBA Krillion to Sports",
+      "merged": "2026-12-15",
+      "login": "DougLee",
+      "issue": 173,
+      "userId": 2282371,
+      "added": [
+        "NBA Krillion"
+      ]
+    },
+    "175": {
+      "number": 175,
+      "title": "Add Rulemiss to Logic & Deduction",
+      "merged": "2026-12-15",
+      "login": "webgamelove",
+      "issue": 170,
+      "userId": 362049723,
+      "added": [
+        "Rulemiss"
+      ]
+    },
+    "176": {
+      "number": 176,
+      "title": "Add Middle Word",
+      "merged": "2026-12-14",
+      "login": "guyuedumingx",
+      "userId": 36192889,
+      "added": [
+        "Middle Word"
+      ]
+    },
+    "177": {
+      "number": 177,
+      "title": "Add Rational Route to Numbers & Math",
+      "merged": "2026-12-02",
+      "login": "vxxqv",
+      "userId": 293550521,
+      "added": [
+        "Rational Route"
+      ]
+    },
+    "179": {
+      "number": 179,
+      "title": "Add Farflung Play to Geography & Maps",
+      "merged": "2026-12-14",
+      "login": "guyuedumingx",
+      "userId": 36192889,
+      "added": [
+        "Farflung Play"
+      ]
+    },
+    "181": {
+      "number": 181,
+      "title": "Add Guess the Gap to Trivia & Knowledge",
+      "merged": "2026-12-15",
+      "login": "AndrewRober",
+      "issue": 180,
+      "userId": 54873972,
+      "added": [
+        "Guess the Gap"
+      ]
+    },
+    "182": {
+      "number": 182,
+      "title": "Add Hungerillion to Movies & TV",
+      "merged": "2026-12-15",
+      "login": "cdg18703860154-lang",
+      "issue": 178,
+      "userId": 229592927,
+      "added": [
+        "Hungerillion"
+      ]
+    },
+    "193": {
+      "number": 193,
+      "title": "Add Witlet to Multi-Game Hubs",
+      "merged": "2026-12-15",
+      "login": "maorkehati11",
+      "issue": 191,
+      "userId": 249434926,
+      "added": [
+        "Witlet"
+      ]
+    },
+    "195": {
+      "number": 195,
+      "title": "Add Minellion Games to Video Games",
+      "merged": "2026-12-14",
+      "login": "sunrain113",
+      "userId": 44554219,
+      "added": [
+        "Minellion Games"
+      ]
+    },
+    "196": {
+      "number": 196,
+      "title": "Add MiniGameDaily to Multi-Game Hubs",
+      "merged": "2026-12-14",
+      "login": "sunrain113",
+      "userId": 44554219,
+      "added": [
+        "MiniGameDaily"
+      ]
+    },
+    "200": {
+      "number": 200,
+      "title": "Add Triptych",
+      "merged": "2026-12-14",
+      "login": "RobertPakko",
+      "userId": 16596152,
+      "added": [
+        "Triptych"
+      ]
+    },
+    "203": {
+      "number": 203,
+      "title": "Add Country Caravan to Geography & Maps",
+      "merged": "2026-12-15",
+      "login": "istvan-kreisz",
+      "issue": 202,
+      "userId": 22828003,
+      "added": [
+        "Country Caravan"
+      ]
+    },
+    "208": {
+      "number": 208,
+      "title": "Add Dad's Garden Hose to Logic",
+      "merged": "2026-12-08",
+      "login": "Gr4nnus",
+      "userId": 39413166,
+      "added": [
+        "Dad's Garden Hose"
+      ]
+    },
+    "209": {
+      "number": 209,
+      "title": "Add TimeTurtle to History & Time",
+      "merged": "2026-12-14",
+      "login": "tysonmrichards",
+      "userId": 203050337,
+      "added": [
+        "TimeTurtle"
+      ]
+    },
+    "210": {
+      "number": 210,
+      "title": "Add WordSearchClub Daily to Letter Grids",
+      "merged": "2026-12-14",
+      "login": "iyuyoung",
+      "userId": 8666861,
+      "added": [
+        "WordSearchClub Daily"
+      ]
+    },
+    "223": {
+      "number": 223,
+      "title": "Add Emoji Guessing Game",
+      "merged": "2026-12-14",
+      "login": "roxprojects043-crypto",
+      "userId": 356303860,
+      "added": [
+        "Emoji Guessing Game"
+      ]
+    },
+    "226": {
+      "number": 226,
+      "title": "Add Fartherle and Regionle daily puzzles",
+      "merged": "2026-12-14",
+      "login": "placidosteinfeld",
+      "userId": 355245306,
+      "added": [
+        "Fartherle",
+        "Regionle"
+      ]
+    },
+    "227": {
+      "number": 227,
+      "title": "Add Krillion auf Deutsch to daily trivia",
+      "merged": "2026-12-15",
+      "login": "Liamarcx",
+      "userId": 282429665,
+      "added": [
+        "Krillion auf Deutsch"
+      ]
+    },
+    "230": {
+      "number": 230,
+      "title": "Add Died Here: The Shifting Hall to Arcade & Skill",
+      "merged": "2026-12-15",
+      "login": "trungpro5398",
+      "issue": 229,
+      "userId": 30364616,
+      "added": [
+        "Died Here: The Shifting Hall"
+      ]
+    },
+    "232": {
+      "number": 232,
+      "title": "Revert \"Add Farflung Play to Geography & Maps\"",
+      "merged": "2026-12-14",
+      "login": null
+    },
+    "233": {
+      "number": 233,
+      "title": "Add a contributor ladder to the site",
+      "merged": "2026-12-14",
+      "login": null
+    },
+    "234": {
+      "number": 234,
+      "title": "Run the thank-you bot without actions",
+      "merged": "2026-12-14",
+      "login": null
+    },
+    "235": {
+      "number": 235,
+      "title": "Run the thank-you bot on push instead of pull_request_target",
+      "merged": "2026-12-14",
+      "login": null
+    },
+    "237": {
+      "number": 237,
+      "title": "Add Afterchime Daily to Logic & Deduction",
+      "merged": "2026-12-15",
+      "login": "eliasrh",
+      "issue": 236,
+      "userId": 22649190,
+      "added": [
+        "Afterchime Daily"
+      ]
+    }
+  }
+}
