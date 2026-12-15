@@ -1278,6 +1278,23 @@
     },
     {
       "rank": 22,
+      "login": "blugri",
+      "avatar": "https://avatars.githubusercontent.com/u/4221924?v=4",
+      "url": "https://github.com/blugri",
+      "contributions": 1,
+      "first": "2026-12-15",
+      "last": "2026-12-15",
+      "recent": [
+        {
+          "title": "Add Daily Numberlink to Logic & Deduction",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/218",
+          "merged": "2026-12-15"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 22,
       "login": "cheng-big",
       "avatar": "https://avatars.githubusercontent.com/u/16620817?v=4",
       "url": "https://github.com/cheng-big",
@@ -2564,6 +2581,17 @@
       "userId": 362049723,
       "added": [
         "Batter Hurry!"
+      ]
+    },
+    "219": {
+      "number": 219,
+      "title": "Add Daily Numberlink to Logic & Deduction",
+      "merged": "2026-12-15",
+      "login": "blugri",
+      "issue": 218,
+      "userId": 4221924,
+      "added": [
+        "Daily Numberlink"
       ]
     },
     "223": {

@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 365,
+    "games": 366,
     "categories": 18,
     "reddit": 21
   },
@@ -1287,6 +1287,15 @@
       "category": "logic",
       "platform": "web",
       "description": "Light up every square of a grid without letting two bulbs see each other.",
+      "tags": []
+    },
+    {
+      "id": "daily-numberlink",
+      "name": "Daily Numberlink",
+      "url": "https://coffeehourgames.com/daily-numberlink/",
+      "category": "logic",
+      "platform": "web",
+      "description": "Connect each pair of matching numbers with non-crossing paths that together fill every square of the grid.",
       "tags": []
     },
     {
