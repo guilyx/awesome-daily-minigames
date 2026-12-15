@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 364,
+    "games": 365,
     "categories": 18,
     "reddit": 21
   },
@@ -2511,6 +2511,15 @@
       "category": "trivia",
       "platform": "web",
       "description": "Ten shared nostalgia questions estimate your age every day, with a result card, streak and friend challenge link.",
+      "tags": []
+    },
+    {
+      "id": "batter-hurry",
+      "name": "Batter Hurry!",
+      "url": "https://webgamesdaily.com/batter-hurry",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Answer five daily trivia questions by typing, where faster answers save more pancakes from burning.",
       "tags": []
     },
     {

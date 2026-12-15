@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **364 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **365 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -363,6 +363,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 
 - [FoodieGame](https://www.foodiegame.org/) - Test your tastebuds! Discover world cuisines and pinpoint where every dish comes from.
 - [Age of the Day](https://ageoftheday.com/) - Ten shared nostalgia questions estimate your age every day, with a result card, streak and friend challenge link.
+- [Batter Hurry!](https://webgamesdaily.com/batter-hurry) - Answer five daily trivia questions by typing, where faster answers save more pancakes from burning.
 - [Clocked](https://playclocked.com/) - Twenty general-knowledge questions against a five-minute clock; type answers in any order and they slot into place.
 - [Daily Dozen Trivia](https://dailydozentrivia.com/) - Twelve questions a day across a fixed set of categories, with a streak to protect.
 - [Deep Cut](https://gameslikewordle.org/games-like-krillion) - Answer five daily prompts in 30 seconds each, where rarer correct answers score higher.

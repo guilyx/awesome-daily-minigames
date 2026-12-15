@@ -185,7 +185,34 @@
       "entries": 3
     },
     {
-      "rank": 8,
+      "rank": 3,
+      "login": "webgamelove",
+      "avatar": "https://avatars.githubusercontent.com/u/362049723?v=4",
+      "url": "https://github.com/webgamelove",
+      "contributions": 3,
+      "first": "2026-12-15",
+      "last": "2026-12-15",
+      "recent": [
+        {
+          "title": "Add Rulemiss to Logic & Deduction",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/170",
+          "merged": "2026-12-15"
+        },
+        {
+          "title": "Add Enginillion to Trivia & Knowledge",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/183",
+          "merged": "2026-12-15"
+        },
+        {
+          "title": "Add Batter Hurry! to Trivia & Knowledge",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/213",
+          "merged": "2026-12-15"
+        }
+      ],
+      "entries": 3
+    },
+    {
+      "rank": 9,
       "login": "griffinley",
       "avatar": "https://avatars.githubusercontent.com/u/270459263?v=4",
       "url": "https://github.com/griffinley",
@@ -207,7 +234,7 @@
       "entries": 2
     },
     {
-      "rank": 8,
+      "rank": 9,
       "login": "christopherjm",
       "avatar": "https://avatars.githubusercontent.com/u/5201338?v=4",
       "url": "https://github.com/christopherjm",
@@ -229,7 +256,7 @@
       "entries": 2
     },
     {
-      "rank": 8,
+      "rank": 9,
       "login": "colinhanson",
       "avatar": "https://avatars.githubusercontent.com/u/4389155?v=4",
       "url": "https://github.com/colinhanson",
@@ -251,7 +278,7 @@
       "entries": 2
     },
     {
-      "rank": 8,
+      "rank": 9,
       "login": "iyuyoung",
       "avatar": "https://avatars.githubusercontent.com/u/8666861?v=4",
       "url": "https://github.com/iyuyoung",
@@ -273,7 +300,7 @@
       "entries": 2
     },
     {
-      "rank": 8,
+      "rank": 9,
       "login": "Mrxtyyp",
       "avatar": "https://avatars.githubusercontent.com/u/30004228?v=4",
       "url": "https://github.com/Mrxtyyp",
@@ -295,7 +322,7 @@
       "entries": 2
     },
     {
-      "rank": 8,
+      "rank": 9,
       "login": "guyuedumingx",
       "avatar": "https://avatars.githubusercontent.com/u/36192889?v=4",
       "url": "https://github.com/guyuedumingx",
@@ -317,7 +344,7 @@
       "entries": 2
     },
     {
-      "rank": 8,
+      "rank": 9,
       "login": "sunrain113",
       "avatar": "https://avatars.githubusercontent.com/u/44554219?v=4",
       "url": "https://github.com/sunrain113",
@@ -339,7 +366,7 @@
       "entries": 2
     },
     {
-      "rank": 8,
+      "rank": 9,
       "login": "DougLee",
       "avatar": "https://avatars.githubusercontent.com/u/2282371?v=4",
       "url": "https://github.com/DougLee",
@@ -361,7 +388,7 @@
       "entries": 2
     },
     {
-      "rank": 8,
+      "rank": 9,
       "login": "istvan-kreisz",
       "avatar": "https://avatars.githubusercontent.com/u/22828003?v=4",
       "url": "https://github.com/istvan-kreisz",
@@ -377,28 +404,6 @@
         {
           "title": "Add Even Distance to Geography & Maps",
           "url": "https://github.com/guilyx/awesome-daily-minigames/issues/201",
-          "merged": "2026-12-15"
-        }
-      ],
-      "entries": 2
-    },
-    {
-      "rank": 8,
-      "login": "webgamelove",
-      "avatar": "https://avatars.githubusercontent.com/u/362049723?v=4",
-      "url": "https://github.com/webgamelove",
-      "contributions": 2,
-      "first": "2026-12-15",
-      "last": "2026-12-15",
-      "recent": [
-        {
-          "title": "Add Rulemiss to Logic & Deduction",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/170",
-          "merged": "2026-12-15"
-        },
-        {
-          "title": "Add Enginillion to Trivia & Knowledge",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/183",
           "merged": "2026-12-15"
         }
       ],
@@ -2548,6 +2553,17 @@
       "userId": 8666861,
       "added": [
         "WordSearchClub Daily"
+      ]
+    },
+    "214": {
+      "number": 214,
+      "title": "Add Batter Hurry! to Trivia & Knowledge",
+      "merged": "2026-12-15",
+      "login": "webgamelove",
+      "issue": 213,
+      "userId": 362049723,
+      "added": [
+        "Batter Hurry!"
       ]
     },
     "223": {
