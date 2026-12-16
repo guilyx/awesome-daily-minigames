@@ -868,7 +868,8 @@
   platform: web
   description: Deduce where each picture belongs on a daily logic grid, with every puzzle solvable by pure deduction and no guessing ever needed.
   tags: [multiplayer]
- - name: Ink Side Down
+
+- name: Ink Side Down
   url: https://arkai.win/games/ink-side-down/
   category: logic
   platform: web
