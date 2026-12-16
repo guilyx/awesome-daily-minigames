@@ -866,10 +866,9 @@
   url: https://hencegame.com
   category: logic
   platform: web
-  description: A free daily logic grid puzzle with playful pictures as your clues, always solvable by pure deduction with no guessing ever needed.
+  description: Deduce where each picture belongs on a daily logic grid, with every puzzle solvable by pure deduction and no guessing ever needed.
   tags: [multiplayer]
-          
-  - name: Ink Side Down
+ - name: Ink Side Down
   url: https://arkai.win/games/ink-side-down/
   category: logic
   platform: web
