@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 369,
+    "games": 370,
     "categories": 18,
     "reddit": 21
   },
@@ -3107,6 +3107,15 @@
       "category": "science-nature",
       "platform": "web",
       "description": "Deduce the day's chemical compound from its formula and properties.",
+      "tags": []
+    },
+    {
+      "id": "cosmorandom",
+      "name": "CosmoRandom",
+      "url": "https://cosmorandom.space/daily/",
+      "category": "science-nature",
+      "platform": "web",
+      "description": "Guess the day's mystery celestial body in six guesses from progressive scientific clues.",
       "tags": []
     },
     {

@@ -1,6 +1,6 @@
 {
   "repository": "guilyx/awesome-daily-minigames",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "maintainers": [
     "guilyx"
   ],
@@ -1433,6 +1433,23 @@
         }
       ],
       "entries": 1
+    },
+    {
+      "rank": 23,
+      "login": "muhammad-shoaban",
+      "avatar": "https://avatars.githubusercontent.com/u/170719090?v=4",
+      "url": "https://github.com/muhammad-shoaban",
+      "contributions": 1,
+      "first": "2026-12-16",
+      "last": "2026-12-16",
+      "recent": [
+        {
+          "title": "Add CosmoRandom to Science & Nature",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/239",
+          "merged": "2026-12-16"
+        }
+      ],
+      "entries": 1
     }
   ],
   "pulls": {
@@ -2724,6 +2741,16 @@
       "userId": 22649190,
       "added": [
         "Afterchime Daily"
+      ]
+    },
+    "239": {
+      "number": 239,
+      "title": "Add CosmoRandom to Science & Nature",
+      "merged": "2026-12-16",
+      "login": "muhammad-shoaban",
+      "userId": 170719090,
+      "added": [
+        "CosmoRandom"
       ]
     }
   }
