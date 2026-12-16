@@ -1890,8 +1890,8 @@
   category: science-nature
   platform: web
   description: Guess the day's mystery celestial body in six guesses from progressive scientific clues.
-        
-  - name: Elemingle
+
+- name: Elemingle
   url: https://elemingle.com/
   category: science-nature
   platform: web
