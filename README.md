@@ -428,6 +428,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Scrandle](https://scrandle.com/) - Two foods head to head, and you have to call which one packs more calories.
 - [SizeGuess](https://sizeguess.com/) - Resize real-world objects against a known reference over five daily rounds, then see the true measurement and how close you got.
 - [Spot the Differences](https://www.spot-differences.com/) - A new pair of near-identical images every day.
+- [Toon Tone](https://toontone.io/) - Guess the exact colour of a daily cartoon, anime or superhero character from memory, dialling it in with HSB sliders.
 - [Triptych](https://triptychgame.app/) - Five daily rounds of three artworks each; name the art movement they share, and the artist for a bonus star.
 
 ## 🔬 Science & Nature
