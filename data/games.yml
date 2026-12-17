@@ -1884,6 +1884,12 @@
   platform: web
   description: Study five shapes for three seconds each, then redraw each one from memory as a single continuous line.
 
+- name: Feli's Trail
+  url: https://echoes-of-velora.kitchen-build.workers.dev/en/trail/
+  category: visual
+  platform: web
+  description: Memorise a paw print's spot on a 1926 rooftop, then find the same spot in a picture of that roof two centuries later.
+
 - name: Guess The House
   url: https://guessthe.house/
   category: visual
