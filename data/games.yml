@@ -1958,6 +1958,7 @@
   category: visual
   platform: web
   description: Estimate seven real-world numbers a day with one timed guess each, scored by how close you land.
+  tags: [unlimited]
 
 - name: Scrandle
   url: https://scrandle.com/
