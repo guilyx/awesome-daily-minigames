@@ -862,6 +862,12 @@
   platform: web
   description: "A nonogram knitted in yarn: fill runs of squares to match each row and column's numbers until the picture appears."
 
+- name: Gumivoo
+  url: https://dlecentral.com/play/gumivoo
+  category: logic
+  platform: web
+  description: Cut a jelly polyomino into two pieces and reassemble them into a perfect square without rotating across three daily rounds.
+
 - name: Ink Side Down
   url: https://arkai.win/games/ink-side-down/
   category: logic
@@ -1417,6 +1423,12 @@
   platform: web
   description: Guess the film from a drip-feed of plot keywords, cheapest clues first.
 
+- name: Spoilers Ahead
+  url: https://dlecentral.com/play/spoilers-ahead
+  category: movies-tv
+  platform: web
+  description: Reveal hidden words from a famous movie plot step by step and identify the film within six guesses.
+
 # ---------------------------------------------------------------------- sports
 - name: Immaculate Grid
   url: https://www.sports-reference.com/immaculate-grid/
@@ -1437,6 +1449,12 @@
   platform: web
   description: The Athletic's sports-only take on Connections.
   tags: [nyt]
+
+- name: CourtCut Daily
+  url: https://dlecentral.com/play/courtcut-daily
+  category: sports
+  platform: web
+  description: Pick four basketball legends to keep and cut four from a daily themed eight-player room to hit the GM target.
 
 - name: Daily Walkoff
   url: https://www.dailywalkoff.com/
