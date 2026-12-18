@@ -1463,6 +1463,12 @@
   platform: web
   description: The grid applied to world football, powered by FBref data.
 
+- name: Longshot Game
+  url: https://longshotgame.net/
+  category: sports
+  platform: web
+  description: Answer five daily multiple-choice questions spanning football, basketball, baseball, tennis and more, with harder questions worth more points.
+
 - name: MLB Pickle
   url: https://www.mlbpickle.com/
   category: sports
