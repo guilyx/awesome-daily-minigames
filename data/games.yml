@@ -1884,6 +1884,12 @@
   platform: web
   description: Study five shapes for three seconds each, then redraw each one from memory as a single continuous line.
 
+- name: Fermi Game
+  url: https://fermigame.fun/
+  category: visual
+  platform: web
+  description: Estimate the order of magnitude of a daily real-world quantity on a log-scale dial; closer exponents score higher.
+
 - name: Guess The House
   url: https://guessthe.house/
   category: visual
