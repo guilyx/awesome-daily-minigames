@@ -1274,6 +1274,13 @@
   description: A community-run continuation of Heardle after Spotify shut the original down.
   tags: [audio]
 
+- name: Kpopillion
+  url: https://kpopillion.io/
+  category: music
+  platform: web
+  description: A free daily K-pop rarity quiz. Name groups, idols and songs; rarer answers score more.
+  tags: [unlimited]
+
 - name: Lyricle
   url: https://www.lyricle.app/
   category: music
