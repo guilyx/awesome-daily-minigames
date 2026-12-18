@@ -713,6 +713,12 @@
   platform: web
   description: Tune and reorder cipher transformations until the daily encrypted phrase becomes readable.
 
+- name: 3Pick2
+  url: https://3pick2.com
+  category: logic
+  platform: web
+  description: A daily "pick 2, drop 1" dilemma where you keep two of three options, each hiding a catch, then get a sarcastic roast and a plot twist.
+
 - name: Afterchime Daily
   url: https://afterchime.com/daily
   category: logic
