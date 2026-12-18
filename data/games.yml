@@ -1280,6 +1280,13 @@
   platform: web
   description: Guess the song from its lyrics, revealed a line at a time.
 
+- name: Melodillion
+  url: https://melodillion.io/
+  category: music
+  platform: web
+  description: Name an answer to seven music prompts in 25 seconds each; any correct answer counts, but rarer picks score more.
+  tags: [unlimited]
+
 - name: MeloGuessr
   url: https://meloguessr.com/
   category: music
