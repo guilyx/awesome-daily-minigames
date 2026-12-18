@@ -1712,6 +1712,12 @@
   platform: web
   description: Answer a daily space-themed trivia challenge whose choices shape a galaxy shared by every player.
 
+- name: Milepost
+  url: https://dharmeshtal85-blip.github.io/milepost-game/
+  category: trivia
+  platform: web
+  description: Seven 25-second daily prompts where rarer valid answers drive you farther across America.
+
 - name: Nanizo
   url: https://nanizo.com/en/daily/
   category: trivia
