@@ -424,6 +424,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - 💰 [How expensive?](https://howexpensive.roughly.is/) - Guess what an item cost in a given country and year, then see the official historical price and how far off you were.
 - [How Far Off](https://griffinley.com/margaret-brown/how-far-off.html) - Guess a low-to-high range for one number about a US city in three tries; narrower ranges that still hold the answer score higher.
 - [Meccha Chameleon](https://kmufti.com/chameleon/) - Find a blank 3D figure camouflaged somewhere in the daily photo, scored on how fast and in how few clicks you spot it.
+- [Paint Swirl Game](https://paintswirlgames.com/) - Pour five paints, swirl them together and match three new target colours every day; a free daily colour-mixing puzzle that runs in any browser.
 - [Picsey](https://picsey.io/) - Identify an image from a handful of colour-sampled pixels.
 - [Play Color Guesser](https://playcolorguesser.com/) - A logo, flag, Pokémon or football crest appears in grey; pick its exact colour from memory within 20 seconds.
 - [Play Higher Lower](https://playhigherlower.com/daily) - Guess which of two real-world numbers is bigger, from box office grosses to country populations, across a shared daily board.
