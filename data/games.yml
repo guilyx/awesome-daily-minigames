@@ -713,12 +713,6 @@
   platform: web
   description: Tune and reorder cipher transformations until the daily encrypted phrase becomes readable.
 
-- name: 3Pick2
-  url: https://3pick2.com
-  category: logic
-  platform: web
-  description: A daily "pick 2, drop 1" dilemma where you keep two of three options, each hiding a catch, then get a sarcastic roast and a plot twist.
-
 - name: Afterchime Daily
   url: https://afterchime.com/daily
   category: logic
@@ -1619,6 +1613,12 @@
   category: trivia
   platform: web
   description: Test your tastebuds! Discover world cuisines and pinpoint where every dish comes from.
+
+- name: 3Pick2
+  url: https://3pick2.com/
+  category: trivia
+  platform: web
+  description: Keep two of three daily options, each hiding a catch, then compare your picks with friends.
 
 - name: Age of the Day
   url: https://ageoftheday.com/
