@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 370,
+    "games": 374,
     "categories": 18,
     "reddit": 21
   },
@@ -1400,6 +1400,17 @@
       "tags": []
     },
     {
+      "id": "hence",
+      "name": "Hence",
+      "url": "https://hencegame.com",
+      "category": "logic",
+      "platform": "web",
+      "description": "Deduce where each picture belongs on a daily logic grid, with every puzzle solvable by pure deduction and no guessing ever needed.",
+      "tags": [
+        "multiplayer"
+      ]
+    },
+    {
       "id": "ink-side-down",
       "name": "Ink Side Down",
       "url": "https://arkai.win/games/ink-side-down/",
@@ -2305,6 +2316,15 @@
       "tags": []
     },
     {
+      "id": "longshot-game",
+      "name": "Longshot Game",
+      "url": "https://longshotgame.net/",
+      "category": "sports",
+      "platform": "web",
+      "description": "Answer five daily multiple-choice questions spanning football, basketball, baseball, tennis and more, with harder questions worth more points.",
+      "tags": []
+    },
+    {
       "id": "mlb-pickle",
       "name": "MLB Pickle",
       "url": "https://www.mlbpickle.com/",
@@ -2494,6 +2514,17 @@
       "platform": "web",
       "description": "Super Smash Bros. character, move and stage guessing modes.",
       "tags": []
+    },
+    {
+      "id": "soulsillion",
+      "name": "Soulsillion",
+      "url": "https://www.soulsillion.com/",
+      "category": "video-games",
+      "platform": "web",
+      "description": "Seven timed FromSoftware trivia prompts a day, where the rarest correct answer from other players scores the most.",
+      "tags": [
+        "unlimited"
+      ]
     },
     {
       "id": "squirdle",
@@ -2936,6 +2967,15 @@
       "category": "visual",
       "platform": "web",
       "description": "Study five shapes for three seconds each, then redraw each one from memory as a single continuous line.",
+      "tags": []
+    },
+    {
+      "id": "fermi-game",
+      "name": "Fermi Game",
+      "url": "https://fermigame.fun/",
+      "category": "visual",
+      "platform": "web",
+      "description": "Estimate the order of magnitude of a daily real-world quantity on a log-scale dial; closer exponents score higher.",
       "tags": []
     },
     {

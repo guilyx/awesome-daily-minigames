@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **370 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **374 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -210,6 +210,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Flipart](https://www.puzzmo.com/play/flip-art) - Rotate irregular pieces until they tile the board exactly.
 - [Goblin Maze](https://goblinarcade.com/play/goblin-maze) - Steer a ball through the day's shared maze to grab the key and reach the exit, scored against the shortest route.
 - [Grandma's Knitting](https://lieofsight.com/knit) - A nonogram knitted in yarn: fill runs of squares to match each row and column's numbers until the picture appears.
+- [Hence](https://hencegame.com) - Deduce where each picture belongs on a daily logic grid, with every puzzle solvable by pure deduction and no guessing ever needed.
 - [Ink Side Down](https://arkai.win/games/ink-side-down/) - Roll a cube across a grid; the side that's inked prints the square it lands face-down on, and ink may only touch the marked squares.
 - [The Kid's Treasure Map](https://lieofsight.com/treasure) - A no-guess minesweeper on a backyard map where each number counts the treasure around it; flag every one.
 - [Lacey's Web](https://lieofsight.com/web) - Spin threads between knots until each knot holds exactly its number and the whole web is one piece.
@@ -331,6 +332,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Football Krillion](https://footballkrillion.net/) - Name players or teams for seven daily World Cup prompts and score more for less obvious correct answers.
 - [HoopGrids](https://www.hoopgrids.com/) - The grid format for the NBA, with a rarity score that rewards obscure picks.
 - [Immaculate Footy](https://www.sports-reference.com/immaculate-footy/) - The grid applied to world football, powered by FBref data.
+- [Longshot Game](https://longshotgame.net/) - Answer five daily multiple-choice questions spanning football, basketball, baseball, tennis and more, with harder questions worth more points.
 - [MLB Pickle](https://www.mlbpickle.com/) - Deduce a mystery baseball player from team, position, age and stat feedback.
 - [NBA Krillion](https://guessnbaplayer.com/play/nba-krillion) - Name NBA players for seven timed daily prompts and score more for less obvious correct answers.
 - [Poeltl](https://poeltl.nbpa.com/) - Eight guesses to find the mystery NBA player, with feedback on team, height, age and number.
@@ -356,6 +358,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Pokedoku](https://pokedoku.com/) - The Immaculate Grid format applied to the National Pokédex.
 - [Seekade](https://seekade.com/) - Word search featuring a new video game theme every day.
 - [Smashdle](https://smashdle.net/) - Super Smash Bros. character, move and stage guessing modes.
+- [Soulsillion](https://www.soulsillion.com/) - Seven timed FromSoftware trivia prompts a day, where the rarest correct answer from other players scores the most.
 - [Squirdle](https://squirdle.fireblend.com/daily.html) - The original Pokémon Wordle, with higher-or-lower feedback on height, weight and generation.
 - [Stardewdle](https://www.stardewdle.com/) - A Stardew Valley daily covering villagers, items and seasons.
 - [Steamdle](https://steamdle.com/) - Identify a Steam game from its user reviews, revealed one at a time.
@@ -414,6 +417,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Costcodle](https://costcodle.com/) - Guess the price of a Costco item in six tries — a surprisingly brutal test of grocery intuition.
 - [Cropple](https://cropple.app/) - Identify a photograph from an extreme crop that widens with every guess.
 - [DrawShapes](https://drawshapes.io/) - Study five shapes for three seconds each, then redraw each one from memory as a single continuous line.
+- [Fermi Game](https://fermigame.fun/) - Estimate the order of magnitude of a daily real-world quantity on a log-scale dial; closer exponents score higher.
 - [Guess The House](https://guessthe.house/) - Estimate what a real listed property sold for.
 - [Guess The Logo](https://guessthelogo.wtf/) - Name the brand from a partially obscured logo.
 - [Hexcodle](https://www.hexcodle.com/) - Guess the hex code of a displayed colour, digit by digit.

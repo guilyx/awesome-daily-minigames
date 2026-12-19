@@ -1,6 +1,6 @@
 {
   "repository": "guilyx/awesome-daily-minigames",
-  "updated": "2026-12-16",
+  "updated": "2026-12-19",
   "maintainers": [
     "guilyx"
   ],
@@ -210,6 +210,28 @@
         }
       ],
       "entries": 3
+    },
+    {
+      "rank": 9,
+      "login": "llyons151",
+      "avatar": "https://avatars.githubusercontent.com/u/137818217?v=4",
+      "url": "https://github.com/llyons151",
+      "contributions": 2,
+      "first": "2026-09-19",
+      "last": "2026-12-19",
+      "recent": [
+        {
+          "title": "Add Soulsillion to Video Games",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/251",
+          "merged": "2026-12-19"
+        },
+        {
+          "title": "Add LoLdoku daily League of Legends puzzles",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/29",
+          "merged": "2026-09-19"
+        }
+      ],
+      "entries": 2
     },
     {
       "rank": 9,
@@ -432,7 +454,29 @@
       "entries": 2
     },
     {
-      "rank": 19,
+      "rank": 9,
+      "login": "miaowazhongzi821-wq",
+      "avatar": "https://avatars.githubusercontent.com/u/246453063?v=4",
+      "url": "https://github.com/miaowazhongzi821-wq",
+      "contributions": 2,
+      "first": "2026-12-19",
+      "last": "2026-12-19",
+      "recent": [
+        {
+          "title": "Add Fermi Game to visual category",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/256",
+          "merged": "2026-12-19"
+        },
+        {
+          "title": "Add Longshot Game to sports category",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/257",
+          "merged": "2026-12-19"
+        }
+      ],
+      "entries": 2
+    },
+    {
+      "rank": 21,
       "login": "stumblday",
       "avatar": "https://avatars.githubusercontent.com/u/273835961?v=4",
       "url": "https://github.com/stumblday",
@@ -449,7 +493,7 @@
       "entries": 2
     },
     {
-      "rank": 19,
+      "rank": 21,
       "login": "AVPaganini",
       "avatar": "https://avatars.githubusercontent.com/u/4935036?v=4",
       "url": "https://github.com/AVPaganini",
@@ -466,7 +510,7 @@
       "entries": 2
     },
     {
-      "rank": 19,
+      "rank": 21,
       "login": "ranfomshi",
       "avatar": "https://avatars.githubusercontent.com/u/66889344?v=4",
       "url": "https://github.com/ranfomshi",
@@ -483,7 +527,7 @@
       "entries": 2
     },
     {
-      "rank": 19,
+      "rank": 21,
       "login": "placidosteinfeld",
       "avatar": "https://avatars.githubusercontent.com/u/355245306?v=4",
       "url": "https://github.com/placidosteinfeld",
@@ -500,7 +544,7 @@
       "entries": 2
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "fakturk",
       "avatar": "https://avatars.githubusercontent.com/u/126132?v=4",
       "url": "https://github.com/fakturk",
@@ -517,7 +561,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "BrettsRepo",
       "avatar": "https://avatars.githubusercontent.com/u/119713380?v=4",
       "url": "https://github.com/BrettsRepo",
@@ -534,7 +578,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "chang2lele",
       "avatar": "https://avatars.githubusercontent.com/u/176356753?v=4",
       "url": "https://github.com/chang2lele",
@@ -551,7 +595,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "AmigaMeow",
       "avatar": "https://avatars.githubusercontent.com/u/240840432?v=4",
       "url": "https://github.com/AmigaMeow",
@@ -568,7 +612,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "Blendletan",
       "avatar": "https://avatars.githubusercontent.com/u/149725846?v=4",
       "url": "https://github.com/Blendletan",
@@ -585,24 +629,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
-      "login": "llyons151",
-      "avatar": "https://avatars.githubusercontent.com/u/137818217?v=4",
-      "url": "https://github.com/llyons151",
-      "contributions": 1,
-      "first": "2026-09-19",
-      "last": "2026-09-19",
-      "recent": [
-        {
-          "title": "Add LoLdoku daily League of Legends puzzles",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/29",
-          "merged": "2026-09-19"
-        }
-      ],
-      "entries": 1
-    },
-    {
-      "rank": 23,
+      "rank": 25,
       "login": "jasonaccola-bit",
       "avatar": "https://avatars.githubusercontent.com/u/332723853?v=4",
       "url": "https://github.com/jasonaccola-bit",
@@ -619,7 +646,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "BadDeveloper2022",
       "avatar": "https://avatars.githubusercontent.com/u/7404699?v=4",
       "url": "https://github.com/BadDeveloper2022",
@@ -636,7 +663,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "abdulbabilhatch-bit",
       "avatar": "https://avatars.githubusercontent.com/u/287498468?v=4",
       "url": "https://github.com/abdulbabilhatch-bit",
@@ -653,7 +680,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "AnthonyJPerez",
       "avatar": "https://avatars.githubusercontent.com/u/1078868?v=4",
       "url": "https://github.com/AnthonyJPerez",
@@ -670,7 +697,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "AriaNova613",
       "avatar": "https://avatars.githubusercontent.com/u/34560572?v=4",
       "url": "https://github.com/AriaNova613",
@@ -687,7 +714,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "stakechatz-commits",
       "avatar": "https://avatars.githubusercontent.com/u/232485519?v=4",
       "url": "https://github.com/stakechatz-commits",
@@ -704,7 +731,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "davidzlchen",
       "avatar": "https://avatars.githubusercontent.com/u/8892448?v=4",
       "url": "https://github.com/davidzlchen",
@@ -721,7 +748,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "laybatsvictor-cyber",
       "avatar": "https://avatars.githubusercontent.com/u/248347551?v=4",
       "url": "https://github.com/laybatsvictor-cyber",
@@ -738,7 +765,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "vowelkit",
       "avatar": "https://avatars.githubusercontent.com/u/342215536?v=4",
       "url": "https://github.com/vowelkit",
@@ -755,7 +782,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "gbouslov",
       "avatar": "https://avatars.githubusercontent.com/u/42881994?v=4",
       "url": "https://github.com/gbouslov",
@@ -772,7 +799,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "hugueslourmieres",
       "avatar": "https://avatars.githubusercontent.com/u/248859329?v=4",
       "url": "https://github.com/hugueslourmieres",
@@ -789,7 +816,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "nikomakss",
       "avatar": "https://avatars.githubusercontent.com/u/256476453?v=4",
       "url": "https://github.com/nikomakss",
@@ -806,7 +833,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "wangxiaoerlele-bit",
       "avatar": "https://avatars.githubusercontent.com/u/233086216?v=4",
       "url": "https://github.com/wangxiaoerlele-bit",
@@ -823,7 +850,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "beehints",
       "avatar": "https://avatars.githubusercontent.com/u/345643840?v=4",
       "url": "https://github.com/beehints",
@@ -840,7 +867,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "taquanx1",
       "avatar": "https://avatars.githubusercontent.com/u/6468843?v=4",
       "url": "https://github.com/taquanx1",
@@ -857,7 +884,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "dakibwa",
       "avatar": "https://avatars.githubusercontent.com/u/236251054?v=4",
       "url": "https://github.com/dakibwa",
@@ -874,7 +901,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "DevokSoftware",
       "avatar": "https://avatars.githubusercontent.com/u/99224848?v=4",
       "url": "https://github.com/DevokSoftware",
@@ -891,7 +918,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "nqzai",
       "avatar": "https://avatars.githubusercontent.com/u/271276272?v=4",
       "url": "https://github.com/nqzai",
@@ -908,7 +935,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "Bogdan1001",
       "avatar": "https://avatars.githubusercontent.com/u/65122085?v=4",
       "url": "https://github.com/Bogdan1001",
@@ -925,7 +952,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "coolerman123456",
       "avatar": "https://avatars.githubusercontent.com/u/349901282?v=4",
       "url": "https://github.com/coolerman123456",
@@ -942,7 +969,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "dongan-beta",
       "avatar": "https://avatars.githubusercontent.com/u/18433256?v=4",
       "url": "https://github.com/dongan-beta",
@@ -959,7 +986,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "Gemtsar",
       "avatar": "https://avatars.githubusercontent.com/u/251852091?v=4",
       "url": "https://github.com/Gemtsar",
@@ -976,7 +1003,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "genomcnew",
       "avatar": "https://avatars.githubusercontent.com/u/100722397?v=4",
       "url": "https://github.com/genomcnew",
@@ -993,7 +1020,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "Georgefwarren",
       "avatar": "https://avatars.githubusercontent.com/u/349357974?v=4",
       "url": "https://github.com/Georgefwarren",
@@ -1010,7 +1037,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "liuzhen264",
       "avatar": "https://avatars.githubusercontent.com/u/99340884?v=4",
       "url": "https://github.com/liuzhen264",
@@ -1027,7 +1054,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "NevinG",
       "avatar": "https://avatars.githubusercontent.com/u/43938314?v=4",
       "url": "https://github.com/NevinG",
@@ -1044,7 +1071,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "ozdemirburak",
       "avatar": "https://avatars.githubusercontent.com/u/5355510?v=4",
       "url": "https://github.com/ozdemirburak",
@@ -1061,7 +1088,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "qiyuozhe007",
       "avatar": "https://avatars.githubusercontent.com/u/173033685?v=4",
       "url": "https://github.com/qiyuozhe007",
@@ -1078,7 +1105,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "Ryan-Chiang",
       "avatar": "https://avatars.githubusercontent.com/u/10285449?v=4",
       "url": "https://github.com/Ryan-Chiang",
@@ -1095,7 +1122,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "spencamp",
       "avatar": "https://avatars.githubusercontent.com/u/166778013?v=4",
       "url": "https://github.com/spencamp",
@@ -1112,7 +1139,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "xairallen",
       "avatar": "https://avatars.githubusercontent.com/u/176659184?v=4",
       "url": "https://github.com/xairallen",
@@ -1129,7 +1156,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "zhenok",
       "avatar": "https://avatars.githubusercontent.com/u/41678809?v=4",
       "url": "https://github.com/zhenok",
@@ -1146,7 +1173,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "bobkingdom",
       "avatar": "https://avatars.githubusercontent.com/u/858715?v=4",
       "url": "https://github.com/bobkingdom",
@@ -1163,7 +1190,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "hongweihao",
       "avatar": "https://avatars.githubusercontent.com/u/26875907?v=4",
       "url": "https://github.com/hongweihao",
@@ -1180,7 +1207,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "vxxqv",
       "avatar": "https://avatars.githubusercontent.com/u/293550521?v=4",
       "url": "https://github.com/vxxqv",
@@ -1197,7 +1224,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "ddy4633",
       "avatar": "https://avatars.githubusercontent.com/u/31069404?v=4",
       "url": "https://github.com/ddy4633",
@@ -1214,7 +1241,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "mattyjackie",
       "avatar": "https://avatars.githubusercontent.com/u/333580588?v=4",
       "url": "https://github.com/mattyjackie",
@@ -1231,7 +1258,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "RobertPakko",
       "avatar": "https://avatars.githubusercontent.com/u/16596152?v=4",
       "url": "https://github.com/RobertPakko",
@@ -1248,7 +1275,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "roxprojects043-crypto",
       "avatar": "https://avatars.githubusercontent.com/u/356303860?v=4",
       "url": "https://github.com/roxprojects043-crypto",
@@ -1265,7 +1292,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "tysonmrichards",
       "avatar": "https://avatars.githubusercontent.com/u/203050337?v=4",
       "url": "https://github.com/tysonmrichards",
@@ -1282,7 +1309,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "AndrewRober",
       "avatar": "https://avatars.githubusercontent.com/u/54873972?v=4",
       "url": "https://github.com/AndrewRober",
@@ -1299,7 +1326,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "cheng-big",
       "avatar": "https://avatars.githubusercontent.com/u/16620817?v=4",
       "url": "https://github.com/cheng-big",
@@ -1316,7 +1343,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "DyaZix",
       "avatar": "https://avatars.githubusercontent.com/u/54207384?v=4",
       "url": "https://github.com/DyaZix",
@@ -1333,7 +1360,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "eliasrh",
       "avatar": "https://avatars.githubusercontent.com/u/22649190?v=4",
       "url": "https://github.com/eliasrh",
@@ -1350,7 +1377,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "Liamarcx",
       "avatar": "https://avatars.githubusercontent.com/u/282429665?v=4",
       "url": "https://github.com/Liamarcx",
@@ -1367,7 +1394,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "maorkehati11",
       "avatar": "https://avatars.githubusercontent.com/u/249434926?v=4",
       "url": "https://github.com/maorkehati11",
@@ -1384,7 +1411,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "SephQ",
       "avatar": "https://avatars.githubusercontent.com/u/76797796?v=4",
       "url": "https://github.com/SephQ",
@@ -1401,7 +1428,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "taOsemc",
       "avatar": "https://avatars.githubusercontent.com/u/32459602?v=4",
       "url": "https://github.com/taOsemc",
@@ -1418,7 +1445,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "trungpro5398",
       "avatar": "https://avatars.githubusercontent.com/u/30364616?v=4",
       "url": "https://github.com/trungpro5398",
@@ -1435,7 +1462,7 @@
       "entries": 1
     },
     {
-      "rank": 23,
+      "rank": 25,
       "login": "muhammad-shoaban",
       "avatar": "https://avatars.githubusercontent.com/u/170719090?v=4",
       "url": "https://github.com/muhammad-shoaban",
@@ -1447,6 +1474,23 @@
           "title": "Add CosmoRandom to Science & Nature",
           "url": "https://github.com/guilyx/awesome-daily-minigames/pull/239",
           "merged": "2026-12-16"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 25,
+      "login": "atguy",
+      "avatar": "https://avatars.githubusercontent.com/u/455960?v=4",
+      "url": "https://github.com/atguy",
+      "contributions": 1,
+      "first": "2026-12-19",
+      "last": "2026-12-19",
+      "recent": [
+        {
+          "title": "Add Hence (daily logic puzzle with picture clues)",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/240",
+          "merged": "2026-12-19"
         }
       ],
       "entries": 1
@@ -2751,6 +2795,46 @@
       "userId": 170719090,
       "added": [
         "CosmoRandom"
+      ]
+    },
+    "240": {
+      "number": 240,
+      "title": "Add Hence (daily logic puzzle with picture clues)",
+      "merged": "2026-12-19",
+      "login": "atguy",
+      "userId": 455960,
+      "added": [
+        "Hence"
+      ]
+    },
+    "251": {
+      "number": 251,
+      "title": "Add Soulsillion to Video Games",
+      "merged": "2026-12-19",
+      "login": "llyons151",
+      "userId": 137818217,
+      "added": [
+        "Soulsillion"
+      ]
+    },
+    "256": {
+      "number": 256,
+      "title": "Add Fermi Game to visual category",
+      "merged": "2026-12-19",
+      "login": "miaowazhongzi821-wq",
+      "userId": 246453063,
+      "added": [
+        "Fermi Game"
+      ]
+    },
+    "257": {
+      "number": 257,
+      "title": "Add Longshot Game to sports category",
+      "merged": "2026-12-19",
+      "login": "miaowazhongzi821-wq",
+      "userId": 246453063,
+      "added": [
+        "Longshot Game"
       ]
     }
   }
