@@ -1552,6 +1552,13 @@
   description: Fill a League of Legends champion grid, identify champions from attribute clues, or guess their silhouettes.
   tags: [unlimited]
 
+- name: Soulsillion
+  url: https://www.soulsillion.com/
+  category: video-games
+  platform: web
+  description: Seven timed FromSoftware trivia prompts a day, where the rarest correct answer from other players scores the most.
+  tags: [unlimited]
+
 - name: Minecraft Krillion
   url: https://minecraftkrillion.net/
   category: video-games
