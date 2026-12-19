@@ -1287,6 +1287,13 @@
   description: GeoGuessr's format applied to sheet music and melodies.
   tags: [audio]
 
+- name: Morse Relay
+  url: https://www.blackravenai.com/apps/circuit-quest/morse/relay/
+  category: music
+  platform: web
+  description: Decode three two-letter Morse signals by ear or by sight; in the final round only the position of the pause changes.
+  tags: [audio]
+
 - name: Perfect Pitch Puzzle
   url: https://www.perfectpitchpuzzle.com/
   category: music
