@@ -2005,6 +2005,13 @@
   description: Five daily rounds of three artworks each; name the art movement they share, and the artist for a bonus star.
 
 # -------------------------------------------------------------- science-nature
+- name: Play Headcount
+  url: https://playheadcount.com/
+  category: visual
+  platform: web
+  description: Inspect five quirky animated rooms each day and estimate the exact crowd count, with an unlimited practice mode.
+  tags: [unlimited]
+
 - name: Metazooa
   url: https://metazooa.com/
   category: science-nature
