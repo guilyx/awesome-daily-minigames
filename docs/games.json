@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 374,
+    "games": 375,
     "categories": 18,
     "reddit": 21
   },
@@ -1482,6 +1482,15 @@
       "category": "logic",
       "platform": "web",
       "description": "A fresh nonogram every day, where the numbers along the edges reveal a picture.",
+      "tags": []
+    },
+    {
+      "id": "one-cloud",
+      "name": "One Cloud",
+      "url": "https://michnnd.github.io/one-cloud/",
+      "category": "logic",
+      "platform": "web",
+      "description": "Place three rainclouds on a hilly island so the runoff puts out nine fires without flooding the homes.",
       "tags": []
     },
     {

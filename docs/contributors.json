@@ -1,6 +1,6 @@
 {
   "repository": "guilyx/awesome-daily-minigames",
-  "updated": "2026-12-19",
+  "updated": "2026-12-22",
   "maintainers": [
     "guilyx"
   ],
@@ -1494,6 +1494,23 @@
         }
       ],
       "entries": 1
+    },
+    {
+      "rank": 25,
+      "login": "michnnd",
+      "avatar": "https://avatars.githubusercontent.com/u/203169960?v=4",
+      "url": "https://github.com/michnnd",
+      "contributions": 1,
+      "first": "2026-12-22",
+      "last": "2026-12-22",
+      "recent": [
+        {
+          "title": "Add One Cloud to Logic & Deduction",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/276",
+          "merged": "2026-12-22"
+        }
+      ],
+      "entries": 1
     }
   ],
   "pulls": {
@@ -2835,6 +2852,16 @@
       "userId": 246453063,
       "added": [
         "Longshot Game"
+      ]
+    },
+    "276": {
+      "number": 276,
+      "title": "Add One Cloud to Logic & Deduction",
+      "merged": "2026-12-22",
+      "login": "michnnd",
+      "userId": 203169960,
+      "added": [
+        "One Cloud"
       ]
     }
   }
