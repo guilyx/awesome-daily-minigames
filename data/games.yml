@@ -918,6 +918,12 @@
   platform: web
   description: A fresh nonogram every day, where the numbers along the edges reveal a picture.
 
+- name: One Cloud
+  url: https://michnnd.github.io/one-cloud/
+  category: logic
+  platform: web
+  description: Place three rainclouds on a hilly island so the runoff puts out nine fires without flooding the homes.
+
 - name: One Step Late
   url: https://arkai.win/games/one-step-late/
   category: logic
