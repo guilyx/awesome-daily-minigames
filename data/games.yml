@@ -713,6 +713,12 @@
   platform: web
   description: Tune and reorder cipher transformations until the daily encrypted phrase becomes readable.
 
+- name: A Snip of Light Daily
+  url: https://a88132100.github.io/RowReceipt/snip-light/daily/
+  category: logic
+  platform: web
+  description: Follow a sequence of folds on a six-by-six paper sheet, cutting groups of diamonds so the right pairs line up for each later fold.
+
 - name: Afterchime Daily
   url: https://afterchime.com/daily
   category: logic
