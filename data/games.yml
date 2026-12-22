@@ -900,6 +900,12 @@
   platform: web
   description: Place twelve buildings on a shared 5x5 board, scoring points by planning around terrain and neighbouring buildings.
 
+- name: Make Room
+  url: https://rigged.today/make-room
+  category: logic
+  platform: web
+  description: Return one blocking item from a ballroom floor plan so enough connected squares open up to fit every guest, across three daily rooms.
+
 - name: Murdle
   url: https://murdle.com/
   category: logic
