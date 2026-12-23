@@ -1287,6 +1287,13 @@
   description: A community-run continuation of Heardle after Spotify shut the original down.
   tags: [audio]
 
+- name: Key Signature Game
+  url: https://copysprig.com/key-signature-game/
+  category: music
+  platform: web
+  description: Read eight notes on a treble staff and use each key signature to decide whether the circled note is flat, natural or sharp.
+  tags: [unlimited, audio]
+
 - name: Lyricle
   url: https://www.lyricle.app/
   category: music
