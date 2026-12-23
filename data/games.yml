@@ -1358,6 +1358,13 @@
   platform: web
   description: A suite of film puzzles including the excellent Cine2Nerdle tile-swapping grid.
 
+- name: Dramillion
+  url: https://dramillion.io/
+  category: movies-tv
+  platform: web
+  description: Name K-dramas, actors, OSTs and K-films for seven timed daily prompts, where rarer correct answers score more.
+  tags: [unlimited]
+
 - name: Emoji Flicks
   url: https://simplegamestoday.com/emoji-flicks/
   category: movies-tv
