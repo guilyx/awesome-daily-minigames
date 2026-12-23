@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 375,
+    "games": 376,
     "categories": 18,
     "reddit": 21
   },
@@ -2294,6 +2294,17 @@
       "platform": "web",
       "description": "A baseball trivia daily built around famous at-bats and box scores.",
       "tags": []
+    },
+    {
+      "id": "draftblind",
+      "name": "DraftBlind",
+      "url": "https://draftblind.com/",
+      "category": "sports",
+      "platform": "web",
+      "description": "Draft six hidden-era athletes one by one into five slots and a bench, then compare your simulated season against all 720 lineup permutations.",
+      "tags": [
+        "unlimited"
+      ]
     },
     {
       "id": "football-krillion",

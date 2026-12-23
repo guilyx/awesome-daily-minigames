@@ -1,6 +1,6 @@
 {
   "repository": "guilyx/awesome-daily-minigames",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "maintainers": [
     "guilyx"
   ],
@@ -186,6 +186,33 @@
     },
     {
       "rank": 4,
+      "login": "sunrain113",
+      "avatar": "https://avatars.githubusercontent.com/u/44554219?v=4",
+      "url": "https://github.com/sunrain113",
+      "contributions": 3,
+      "first": "2026-12-14",
+      "last": "2026-12-23",
+      "recent": [
+        {
+          "title": "Add DraftBlind to Sports",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/281",
+          "merged": "2026-12-23"
+        },
+        {
+          "title": "Add Minellion Games to Video Games",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/195",
+          "merged": "2026-12-14"
+        },
+        {
+          "title": "Add MiniGameDaily to Multi-Game Hubs",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/196",
+          "merged": "2026-12-14"
+        }
+      ],
+      "entries": 3
+    },
+    {
+      "rank": 4,
       "login": "webgamelove",
       "avatar": "https://avatars.githubusercontent.com/u/362049723?v=4",
       "url": "https://github.com/webgamelove",
@@ -212,7 +239,7 @@
       "entries": 3
     },
     {
-      "rank": 9,
+      "rank": 10,
       "login": "llyons151",
       "avatar": "https://avatars.githubusercontent.com/u/137818217?v=4",
       "url": "https://github.com/llyons151",
@@ -234,7 +261,7 @@
       "entries": 2
     },
     {
-      "rank": 9,
+      "rank": 10,
       "login": "griffinley",
       "avatar": "https://avatars.githubusercontent.com/u/270459263?v=4",
       "url": "https://github.com/griffinley",
@@ -256,7 +283,7 @@
       "entries": 2
     },
     {
-      "rank": 9,
+      "rank": 10,
       "login": "christopherjm",
       "avatar": "https://avatars.githubusercontent.com/u/5201338?v=4",
       "url": "https://github.com/christopherjm",
@@ -278,7 +305,7 @@
       "entries": 2
     },
     {
-      "rank": 9,
+      "rank": 10,
       "login": "colinhanson",
       "avatar": "https://avatars.githubusercontent.com/u/4389155?v=4",
       "url": "https://github.com/colinhanson",
@@ -300,7 +327,7 @@
       "entries": 2
     },
     {
-      "rank": 9,
+      "rank": 10,
       "login": "iyuyoung",
       "avatar": "https://avatars.githubusercontent.com/u/8666861?v=4",
       "url": "https://github.com/iyuyoung",
@@ -322,7 +349,7 @@
       "entries": 2
     },
     {
-      "rank": 9,
+      "rank": 10,
       "login": "Mrxtyyp",
       "avatar": "https://avatars.githubusercontent.com/u/30004228?v=4",
       "url": "https://github.com/Mrxtyyp",
@@ -344,7 +371,7 @@
       "entries": 2
     },
     {
-      "rank": 9,
+      "rank": 10,
       "login": "guyuedumingx",
       "avatar": "https://avatars.githubusercontent.com/u/36192889?v=4",
       "url": "https://github.com/guyuedumingx",
@@ -366,29 +393,7 @@
       "entries": 2
     },
     {
-      "rank": 9,
-      "login": "sunrain113",
-      "avatar": "https://avatars.githubusercontent.com/u/44554219?v=4",
-      "url": "https://github.com/sunrain113",
-      "contributions": 2,
-      "first": "2026-12-14",
-      "last": "2026-12-14",
-      "recent": [
-        {
-          "title": "Add Minellion Games to Video Games",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/195",
-          "merged": "2026-12-14"
-        },
-        {
-          "title": "Add MiniGameDaily to Multi-Game Hubs",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/196",
-          "merged": "2026-12-14"
-        }
-      ],
-      "entries": 2
-    },
-    {
-      "rank": 9,
+      "rank": 10,
       "login": "blugri",
       "avatar": "https://avatars.githubusercontent.com/u/4221924?v=4",
       "url": "https://github.com/blugri",
@@ -410,7 +415,7 @@
       "entries": 2
     },
     {
-      "rank": 9,
+      "rank": 10,
       "login": "DougLee",
       "avatar": "https://avatars.githubusercontent.com/u/2282371?v=4",
       "url": "https://github.com/DougLee",
@@ -432,7 +437,7 @@
       "entries": 2
     },
     {
-      "rank": 9,
+      "rank": 10,
       "login": "istvan-kreisz",
       "avatar": "https://avatars.githubusercontent.com/u/22828003?v=4",
       "url": "https://github.com/istvan-kreisz",
@@ -454,7 +459,7 @@
       "entries": 2
     },
     {
-      "rank": 9,
+      "rank": 10,
       "login": "miaowazhongzi821-wq",
       "avatar": "https://avatars.githubusercontent.com/u/246453063?v=4",
       "url": "https://github.com/miaowazhongzi821-wq",
@@ -2862,6 +2867,16 @@
       "userId": 203169960,
       "added": [
         "One Cloud"
+      ]
+    },
+    "281": {
+      "number": 281,
+      "title": "Add DraftBlind to Sports",
+      "merged": "2026-12-23",
+      "login": "sunrain113",
+      "userId": 44554219,
+      "added": [
+        "DraftBlind"
       ]
     }
   }
