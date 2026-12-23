@@ -1502,6 +1502,12 @@
   description: Name NBA players for seven timed daily prompts and score more for less obvious correct answers.
   tags: [unlimited]
 
+- name: Tipoff
+  url: https://playtipoff.com/
+  category: sports
+  platform: web
+  description: Three real sports photos a day; guess who is pictured, pin where it was taken on a map and pick the year.
+
 - name: Poeltl
   url: https://poeltl.nbpa.com/
   category: sports
