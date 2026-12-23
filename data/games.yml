@@ -1659,6 +1659,13 @@
   platform: web
   description: Answer five daily trivia questions by typing, where faster answers save more pancakes from burning.
 
+- name: Bookillion
+  url: https://bookillion.io/
+  category: trivia
+  platform: web
+  description: Name books, authors, characters, and fantasy or romance series across seven timed daily prompts, where rarer correct answers score more.
+  tags: [unlimited]
+
 - name: Clocked
   url: https://playclocked.com/
   category: trivia
