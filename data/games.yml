@@ -2361,3 +2361,10 @@
   category: hubs
   platform: web
   description: Five shared daily puzzles covering word swaps, word connections, semantic clue hunting, chess-style challenges and illustrated logic.
+
+- name: Gummy Snap
+  url: https://blockpuzzletorture.space/gummy-snap
+  category: logic
+  platform: web
+  description: Fill the shared daily box by splitting and rejoining gummy pieces so they fit without gaps.
+  tags: [paywalled]
