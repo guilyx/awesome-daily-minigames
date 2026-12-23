@@ -739,6 +739,12 @@
   platform: web
   description: Fill a daily 6x6 grid with three Light and three Dark cells per line, no triples and no duplicate lines; each puzzle has exactly one solution.
 
+- name: Bento Ferry · Daily Box
+  url: https://chirpdeck.pages.dev/bento-ferry/
+  category: logic
+  platform: web
+  description: Drop four fixed, unrotatable shapes into a 4×4 lunchbox to fill every square, with every drop counted toward a perfect four.
+
 - name: Binarygrid
   url: https://www.reddit.com/r/Binarygrid/
   category: logic
