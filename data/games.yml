@@ -2218,6 +2218,13 @@
   description: Pick the discard from a real riichi mahjong position, then compare your choice with the engine's.
 
 # ------------------------------------------------------------------------ hubs
+- name: GuessiLoop
+  url: https://guessiloop.com/
+  category: hubs
+  platform: web
+  description: Free no-login arcade hub combining daily 1,000-point challenges and unlimited practice modes for rare-answer trivia, perception, and word games.
+  tags: [unlimited]
+
 - name: Puzzmo
   url: https://www.puzzmo.com/
   category: hubs
