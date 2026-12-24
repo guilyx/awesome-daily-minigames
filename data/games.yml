@@ -771,6 +771,12 @@
   platform: web
   description: Pitch a tent beside every tree to match the counts.
 
+- name: Chimp Test
+  url: https://gameseachday.com/chimp-test
+  category: logic
+  platform: web
+  description: Memorise where numbered tiles sit on a grid, then tap them in order once the numbers vanish.
+
 - name: Clues by Sam
   url: https://cluesbysam.com/
   category: logic
