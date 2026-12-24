@@ -1659,6 +1659,12 @@
   platform: web
   description: Answer five daily trivia questions by typing, where faster answers save more pancakes from burning.
 
+- name: Chainlet
+  url: https://chainlet.online
+  category: trivia
+  platform: web
+  description: Answer five daily category prompts in a chain, where each answer must start with the last letter of the previous one and rarer answers score higher.
+
 - name: Clocked
   url: https://playclocked.com/
   category: trivia
