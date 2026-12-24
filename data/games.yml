@@ -1327,6 +1327,11 @@
   description: Deduce the mystery artist from genre, popularity, debut year and country clues.
 
 # ------------------------------------------------------------------- movies-tv
+- name: RandomMovie Daily
+  url: https://randommovie.app/daily
+  category: movies-tv
+  platform: web
+  description: Guess the daily movie from progressive clues and release details.
 - name: Framed
   url: https://framed.wtf/
   category: movies-tv
