@@ -1641,6 +1641,11 @@
   description: Identify a Steam game from its user reviews, revealed one at a time.
 
 # ---------------------------------------------------------------------- trivia
+- name: Smartest Country Games
+  url: https://smartestcountrygames.com/daily-challenge
+  category: trivia
+  platform: web
+  description: Play a daily 1v1 world trivia challenge across 196 countries covering geography, flags, science, and history.
 - name: FoodieGame
   url: https://www.foodiegame.org/
   category: trivia
