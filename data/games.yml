@@ -2005,6 +2005,12 @@
   description: Resize real-world objects against a known reference over five daily rounds, then see the true measurement and how close you got.
   tags: [unlimited]
 
+- name: Slicepar
+  url: https://gameseachday.com/slicepar
+  category: visual
+  platform: web
+  description: Cut everyday shapes with straight lines to split them as evenly as you can, with the percentages hidden until you let go.
+
 - name: Spot the Differences
   url: https://www.spot-differences.com/
   category: visual
