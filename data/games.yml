@@ -1013,6 +1013,12 @@
   description: Easy, medium and hard grids refreshed every day, free to play.
   tags: [nyt, classic]
 
+- name: Sundial Strait
+  url: https://lz020316.github.io/sundial-strait/#daily
+  category: logic
+  platform: web
+  description: Sail a ferry along every route exactly once, crossing by day or night as each route's gate demands, and finish at the lighthouse.
+
 - name: Sunset
   url: https://sunset.daily-game.page/
   category: logic
