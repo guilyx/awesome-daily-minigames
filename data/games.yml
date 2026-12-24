@@ -1814,6 +1814,13 @@
   description: Seven trivia prompts at 25 seconds each, where rarer correct answers launch your pixel rocket farther into space.
   tags: [paywalled]
 
+- name: Squingo
+  url: https://playdlegames.com/play/squingo
+  category: trivia
+  platform: web
+  description: Answer nine category prompts on a 3x3 board to complete daily word and trivia Bingo lines.
+  tags: [unlimited]
+
 - name: Thrice
   url: https://thrice.geekswhodrink.com/
   category: trivia
