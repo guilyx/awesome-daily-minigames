@@ -771,12 +771,6 @@
   platform: web
   description: Pitch a tent beside every tree to match the counts.
 
-- name: Chimp Test
-  url: https://gameseachday.com/chimp-test
-  category: logic
-  platform: web
-  description: Five daily working-memory rounds on a 40-cell grid, scaling from classic hidden numbers to red decoys, a 3.5-second flash round, and a 9-tile boss.
-
 - name: Clues by Sam
   url: https://cluesbysam.com/
   category: logic
@@ -2002,7 +1996,7 @@
   url: https://gameseachday.com/slicepar
   category: visual
   platform: web
-  description: Cut five daily silhouettes with straight lines to hit 50:50, 1/3:2/3, and a two-cut three-way Boss split, with percentages hidden until release.
+  description: Cut everyday shapes with straight lines to split them as evenly as you can, with the percentages hidden until you let go.
 
 - name: Spot the Differences
   url: https://www.spot-differences.com/
