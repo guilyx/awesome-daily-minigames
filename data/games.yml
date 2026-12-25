@@ -97,6 +97,12 @@
   description: Wordle, but in french.
   tags: [unlimited]
 
+- name: Letters into Quotes
+  url: https://quotewise.io/games/letters/
+  category: word-guessing
+  platform: web
+  description: Guess letters to reveal a hidden quote with its author as the hint, where vowels cost two guesses and consonants one.
+
 - name: Lirdle
   url: https://lirdle.com/
   category: word-guessing
