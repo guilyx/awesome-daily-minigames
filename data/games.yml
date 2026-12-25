@@ -2312,6 +2312,12 @@
   description: Wordle, Connections, Strands and the Mini are free; the full crossword and archive are not.
   tags: [nyt, paywalled]
 
+- name: PlayDailyNow
+  url: https://playdailynow.com/
+  category: hubs
+  platform: web
+  description: Ten original daily puzzles, from rarest-answer trivia and brand colour matching to a physics balancing game, with a 21-day archive.
+
 - name: Pokequizz
   url: https://pokequizz.com/en/
   category: hubs
