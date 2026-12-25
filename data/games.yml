@@ -416,6 +416,12 @@
   platform: web
   description: A single cryptic clue per day with progressive hints that teach you the mechanics.
 
+- name: Vennett Daily Cryptic
+  url: https://vennett.app/en/criptico
+  category: crosswords
+  platform: web
+  description: One cryptic clue a day on money and markets, with separate hints for the definition, indicator, fodder and letters.
+
 - name: PocketGrids
   url: https://www.reddit.com/r/PocketGrids/
   category: crosswords
