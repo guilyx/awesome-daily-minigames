@@ -1992,6 +1992,13 @@
   platform: web
   description: Describe the day's AI-generated picture in 60 seconds; an image model paints your words and an AI judge scores the match from 0 to 100.
 
+- name: Roam
+  url: https://www.roamknight.com/
+  category: visual
+  platform: web
+  description: Estimate seven real-world numbers a day with one timed guess each, scored by how close you land.
+  tags: [unlimited]
+
 - name: Scrandle
   url: https://scrandle.com/
   category: visual
