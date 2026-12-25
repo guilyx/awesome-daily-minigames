@@ -272,6 +272,12 @@
   platform: web
   description: Four clues share one hidden word; every guess is ranked by how close it sits to the word at their centre.
 
+- name: Linklit
+  url: https://linklit.site/
+  category: word-connections
+  platform: web
+  description: Fill in the five missing words between two given ends so every neighbouring pair forms a compound word or common phrase.
+
 - name: Pedantle
   url: https://pedantle.certitudes.org/
   category: word-connections
