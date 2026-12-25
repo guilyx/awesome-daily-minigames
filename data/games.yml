@@ -1641,6 +1641,11 @@
   description: Identify a Steam game from its user reviews, revealed one at a time.
 
 # ---------------------------------------------------------------------- trivia
+- name: Otterhop — The Daily Skip
+  url: https://otterhopgame.com/
+  category: trivia
+  platform: web
+  description: Type the longest valid answer in 7 timed daily rounds to skip your stone across the river, with forgiving fuzzy spelling and 5 topic packs.
 - name: FoodieGame
   url: https://www.foodiegame.org/
   category: trivia
