@@ -1720,6 +1720,12 @@
   platform: web
   description: Predict the most popular answer to each of five daily survey questions and see where your guesses rank.
 
+- name: Japanese Tea Label Quiz
+  url: https://www.prefecturestea.com/japanese-tea-label-quiz
+  category: trivia
+  platform: web
+  description: Decode five real Japanese tea tin labels each day, reading kanji for prefectures, cultivars, harvest flushes, and Reiwa dates.
+
 - name: Jeopardy! J6
   url: https://www.jeopardy.com/play/j6
   category: trivia
