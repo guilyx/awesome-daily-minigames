@@ -2361,3 +2361,10 @@
   category: hubs
   platform: web
   description: Five shared daily puzzles covering word swaps, word connections, semantic clue hunting, chess-style challenges and illustrated logic.
+
+- name: WordJump
+  url: https://wordjump.fun/
+  category: word-connections
+  platform: web
+  description: A free daily word ladder: change one letter at a time to climb from a start word to a target word.
+  tags: [unlimited]
