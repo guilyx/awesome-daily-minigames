@@ -2116,6 +2116,13 @@
   platform: web
   description: A physics-golf daily that lives up to its name.
 
+- name: Mergesaw
+  url: https://mergesaw.com/
+  category: arcade
+  platform: web
+  description: Swap tiles to rebuild the daily picture against the clock, moving correctly joined pieces as a single group.
+  tags: [paywalled]
+
 - name: Mini Golf
   url: https://golf.dayplaygames.com/
   category: arcade
