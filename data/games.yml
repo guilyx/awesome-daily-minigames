@@ -1444,6 +1444,13 @@
   platform: web
   description: Sketch the hidden part of five real sports stat charts, then see how close your line came to the actual data.
 
+- name: Blitzillion
+  url: https://blitzillion.io/
+  category: sports
+  platform: web
+  description: Name a valid NFL player, quarterback, or team for seven 25-second prompts, where rarer answers score up to 100 points.
+  tags: [unlimited]
+
 - name: Connections Sports Edition
   url: https://www.nytimes.com/athletic/connections-sports-edition
   category: sports
