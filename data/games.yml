@@ -1025,6 +1025,12 @@
   platform: web
   description: Balance suns and moons across a grid under equality and difference constraints.
 
+- name: Tile Zen
+  url: https://tiles.deepfundai.com/
+  category: logic
+  platform: web
+  description: Clear layered tiles into a seven-slot tray in matching triples, with a new solvable pagoda layout each UTC day.
+
 - name: WitLocked Daily Lock
   url: https://witlocked.com/puzzles/daily-lock
   category: logic
