@@ -211,6 +211,13 @@
   description: A free hub of five daily word games — classic Wordle, six-letter Word Hurdle, Mini Crossword, Word Search and Anagram Solver.
 
 # ------------------------------------------------------------ word-connections
+- name: ODDLINK
+  url: https://www.oddlink.me/
+  category: word-connections
+  platform: web
+  description: See two pictures and type one word that links them in 30 seconds; the rarer your link, the more points it scores.
+  tags: [paywalled]
+
 - name: Word Bridge
   url: https://bludle.com/wordbridge/
   category: word-connections
