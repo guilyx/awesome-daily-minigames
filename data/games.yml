@@ -1665,6 +1665,13 @@
   platform: web
   description: Twenty general-knowledge questions against a five-minute clock; type answers in any order and they slot into place.
 
+- name: CrowdGuess
+  url: https://minigamedaily.com/
+  category: trivia
+  platform: web
+  description: Guess the most common answer to five daily survey prompts, with one double-or-nothing bet per day and a two-player mind-meld round.
+  tags: [unlimited]
+
 - name: Daily Dozen Trivia
   url: https://dailydozentrivia.com/
   category: trivia
@@ -2279,13 +2286,6 @@
   category: hubs
   platform: web
   description: Quordle, Blossom and friends, hosted by the dictionary itself.
-
-- name: MiniGameDaily
-  url: https://minigamedaily.com/
-  category: hubs
-  platform: web
-  description: Free daily browser puzzle hub with 25-second rarity-scoring trivia drills, daily consensus surveys, and an interactive 197-country world map game.
-  tags: [unlimited]
 
 - name: Netflix Puzzled
   url: https://www.netflix.com/tudum/puzzled
