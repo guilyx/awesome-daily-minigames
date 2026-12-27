@@ -2180,6 +2180,12 @@
   platform: web
   description: A single-player chess roguelike where capturing a piece turns you into it.
 
+- name: Kamea Daily Master
+  url: https://retroarcade.ai/kamea/puzzles
+  category: board-card
+  platform: web
+  description: Force a win in three turns by jumping or sliding pieces whose moves change with the colour of the tile they land on.
+
 - name: Lichess Daily Puzzle
   url: https://lichess.org/training/daily
   category: board-card
