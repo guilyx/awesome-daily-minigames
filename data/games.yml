@@ -1770,6 +1770,12 @@
   platform: web
   description: The Washington Post's daily news quiz.
 
+- name: Pagedle
+  url: https://pagedle.app
+  category: trivia
+  platform: web
+  description: Read a passage from a classic book and flip through an animated open book to guess the title or pinpoint the exact page.
+
 - name: Quorbit
   url: https://iquorbit.com/
   category: trivia
