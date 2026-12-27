@@ -2361,3 +2361,10 @@
   category: hubs
   platform: web
   description: Five shared daily puzzles covering word swaps, word connections, semantic clue hunting, chess-style challenges and illustrated logic.
+
+- name: Keillion Game
+  url: https://keilliongame.com/
+  category: trivia
+  platform: web
+  description: Answer seven timed open-ended prompts across a 210-category vault where rarer valid answers dive deeper toward 7,000 meters.
+  tags: [unlimited]
