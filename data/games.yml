@@ -1708,6 +1708,12 @@
   description: Complete the search query the way the rest of the internet did.
   tags: [classic]
 
+- name: Guess the Food
+  url: https://guessthefoodgame.com/daily-challenge/
+  category: trivia
+  platform: web
+  description: Name five dishes from real food photos, spending points on origin, ingredient or name clues when you get stuck.
+
 - name: Guess the Gap
   url: https://famemetric.com/en/gap
   category: trivia
