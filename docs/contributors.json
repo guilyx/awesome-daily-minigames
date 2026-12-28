@@ -4547,6 +4547,12 @@
       "added": [
         "Kibuma"
       ]
+    },
+    "336": {
+      "number": 336,
+      "title": "Tag @rangonomics when a contributor card is shared on X",
+      "merged": "2026-12-28",
+      "login": null
     }
   }
 }
