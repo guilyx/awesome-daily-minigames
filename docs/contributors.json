@@ -1563,6 +1563,23 @@
     },
     {
       "rank": 27,
+      "login": "carrabre",
+      "avatar": "https://avatars.githubusercontent.com/u/40183833?v=4",
+      "url": "https://github.com/carrabre",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Japanese Tea Label Quiz to Trivia & Knowledge",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/265",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 27,
       "login": "kurolabdev",
       "avatar": "https://avatars.githubusercontent.com/u/360036221?v=4",
       "url": "https://github.com/kurolabdev",
@@ -2996,6 +3013,16 @@
       "userId": 7296192,
       "added": [
         "Blitzillion"
+      ]
+    },
+    "265": {
+      "number": 265,
+      "title": "Add Japanese Tea Label Quiz to Trivia & Knowledge",
+      "merged": "2026-12-28",
+      "login": "carrabre",
+      "userId": 40183833,
+      "added": [
+        "Japanese Tea Label Quiz"
       ]
     },
     "276": {
