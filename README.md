@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **439 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **440 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -318,6 +318,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Morse Relay](https://www.blackravenai.com/apps/circuit-quest/morse/relay/) - Decode three two-letter Morse signals by ear or by sight; in the final round only the position of the pause changes.
 - [Perfect Pitch Puzzle](https://www.perfectpitchpuzzle.com/) - An ear-training daily that turns interval recognition into a scored puzzle.
 - [Relatle](https://relatle.io/) - Travel from one artist to another through related-artist links in as few hops as possible.
+- [SongSlice](https://sillybakery.com/songslice/) - Name five hit songs from clips that start at a tenth of a second, choosing when to hear more; shorter catches earn rarer vinyl cards.
 - [Sound of Sliver](https://soundofsliver.com/) - Name ten tunes on a daily theme, each from a 300ms slice; a wrong pick buys a longer listen for fewer points.
 - [Spotle](https://spotle.io/) - Deduce the mystery artist from genre, popularity, debut year and country clues.
 

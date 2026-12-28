@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 439,
+    "games": 440,
     "categories": 18,
     "reddit": 21
   },
@@ -2285,6 +2285,17 @@
       "platform": "web",
       "description": "Travel from one artist to another through related-artist links in as few hops as possible.",
       "tags": []
+    },
+    {
+      "id": "songslice",
+      "name": "SongSlice",
+      "url": "https://sillybakery.com/songslice/",
+      "category": "music",
+      "platform": "web",
+      "description": "Name five hit songs from clips that start at a tenth of a second, choosing when to hear more; shorter catches earn rarer vinyl cards.",
+      "tags": [
+        "audio"
+      ]
     },
     {
       "id": "sound-of-sliver",
