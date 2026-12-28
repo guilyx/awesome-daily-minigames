@@ -1698,6 +1698,12 @@
   platform: web
   description: Connections for The Binding of Isaac's enormous item pool.
 
+- name: KrillDive – Guess the Game
+  url: https://krilldive.com/guess-the-game
+  category: video-games
+  platform: web
+  description: Name five browser or arcade games from clues about how they play, picking from four titles with 25 seconds per clue.
+
 - name: LoLdle
   url: https://loldle.net/
   category: video-games
