@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **411 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **412 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -196,6 +196,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Alembic](https://goblinarcade.com/play/alembic) - Combine Fire, Water, Earth and Air to reach the day's target element in as few brews as possible, with par for Gold.
 - [ArrowGame](https://arrowgame.app/) - Tap arrows off the board only once their exit path is clear, with a shared daily Boss puzzle alongside a 1,000-level campaign.
 - [Balance Grid](https://playbalancegrid.com/daily/) - Fill a daily 6x6 grid with three Light and three Dark cells per line, no triples and no duplicate lines; each puzzle has exactly one solution.
+- [Bento Ferry · Daily Box](https://chirpdeck.pages.dev/bento-ferry/) - Drop four fixed, unrotatable shapes into a 4×4 lunchbox to fill every square, with every drop counted toward a perfect four.
 - 🟠 [Binarygrid](https://www.reddit.com/r/Binarygrid/) - Binairo-style number logic — fill the grid with two symbols under balance and adjacency rules.
 - [Blind Corners](https://arkai.win/games/blind-corners/) - Fire a beam of light into a hidden grid of mirrors and mark where they must be, judged only by where each beam comes back out.
 - [Block Puzzle](https://www.blockpuzzletorture.store/) - Daily block puzzle: fit fixed-orientation blocks into a shared 4×4 board, cutting oversized pieces with scissors.

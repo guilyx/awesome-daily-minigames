@@ -1848,6 +1848,23 @@
     },
     {
       "rank": 31,
+      "login": "Mot699",
+      "avatar": "https://avatars.githubusercontent.com/u/292764952?v=4",
+      "url": "https://github.com/Mot699",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Bento Ferry · Daily Box to Logic & Deduction",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/272",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 31,
       "login": "osidorkin",
       "avatar": "https://avatars.githubusercontent.com/u/1208732?v=4",
       "url": "https://github.com/osidorkin",
@@ -3533,6 +3550,17 @@
       "userId": 44554219,
       "added": [
         "DraftBlind"
+      ]
+    },
+    "283": {
+      "number": 283,
+      "title": "Add Bento Ferry · Daily Box to Logic & Deduction",
+      "merged": "2026-12-28",
+      "login": "Mot699",
+      "issue": 272,
+      "userId": 292764952,
+      "added": [
+        "Bento Ferry · Daily Box"
       ]
     },
     "284": {
