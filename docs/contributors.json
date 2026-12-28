@@ -34,6 +34,33 @@
     },
     {
       "rank": 2,
+      "login": "Alexlovereading",
+      "avatar": "https://avatars.githubusercontent.com/u/85749996?v=4",
+      "url": "https://github.com/Alexlovereading",
+      "contributions": 5,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Gumivoo, Spoilers Ahead, and CourtCut Daily",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/252",
+          "merged": "2026-12-28"
+        },
+        {
+          "title": "Add Squingo to trivia",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/270",
+          "merged": "2026-12-28"
+        },
+        {
+          "title": "Add RandomMovie Daily",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/296",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 7
+    },
+    {
+      "rank": 3,
       "login": "greenham13",
       "avatar": "https://avatars.githubusercontent.com/u/7296192?v=4",
       "url": "https://github.com/greenham13",
@@ -60,7 +87,7 @@
       "entries": 5
     },
     {
-      "rank": 3,
+      "rank": 4,
       "login": "cdg18703860154-lang",
       "avatar": "https://avatars.githubusercontent.com/u/229592927?v=4",
       "url": "https://github.com/cdg18703860154-lang",
@@ -87,7 +114,34 @@
       "entries": 4
     },
     {
-      "rank": 3,
+      "rank": 4,
+      "login": "soler-yang",
+      "avatar": "https://avatars.githubusercontent.com/u/57783308?v=4",
+      "url": "https://github.com/soler-yang",
+      "contributions": 4,
+      "first": "2026-12-14",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Play Color by Number to Visual & Estimation",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/190",
+          "merged": "2026-12-28"
+        },
+        {
+          "title": "Add Puzzle Fern to Multi-Game Hubs",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/164",
+          "merged": "2026-12-15"
+        },
+        {
+          "title": "Add Play Size Comparison to Visual & Estimation",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/151",
+          "merged": "2026-12-14"
+        }
+      ],
+      "entries": 4
+    },
+    {
+      "rank": 4,
       "login": "sunrain113",
       "avatar": "https://avatars.githubusercontent.com/u/44554219?v=4",
       "url": "https://github.com/sunrain113",
@@ -114,7 +168,61 @@
       "entries": 4
     },
     {
-      "rank": 5,
+      "rank": 4,
+      "login": "webgamelove",
+      "avatar": "https://avatars.githubusercontent.com/u/362049723?v=4",
+      "url": "https://github.com/webgamelove",
+      "contributions": 4,
+      "first": "2026-12-15",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Krillion UFC to Sports",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/198",
+          "merged": "2026-12-28"
+        },
+        {
+          "title": "Add Rulemiss to Logic & Deduction",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/170",
+          "merged": "2026-12-15"
+        },
+        {
+          "title": "Add Enginillion to Trivia & Knowledge",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/183",
+          "merged": "2026-12-15"
+        }
+      ],
+      "entries": 4
+    },
+    {
+      "rank": 8,
+      "login": "placidosteinfeld",
+      "avatar": "https://avatars.githubusercontent.com/u/355245306?v=4",
+      "url": "https://github.com/placidosteinfeld",
+      "contributions": 3,
+      "first": "2026-12-14",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Slicepar (visual)",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/274",
+          "merged": "2026-12-28"
+        },
+        {
+          "title": "Add Chimp Test (logic)",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/294",
+          "merged": "2026-12-28"
+        },
+        {
+          "title": "Add Fartherle and Regionle daily puzzles",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/226",
+          "merged": "2026-12-14"
+        }
+      ],
+      "entries": 4
+    },
+    {
+      "rank": 9,
       "login": "jrotenstein",
       "avatar": "https://avatars.githubusercontent.com/u/5842760?v=4",
       "url": "https://github.com/jrotenstein",
@@ -131,7 +239,7 @@
       "entries": 4
     },
     {
-      "rank": 6,
+      "rank": 10,
       "login": "aneeshakc88",
       "avatar": "https://avatars.githubusercontent.com/u/216345084?v=4",
       "url": "https://github.com/aneeshakc88",
@@ -158,7 +266,7 @@
       "entries": 3
     },
     {
-      "rank": 6,
+      "rank": 10,
       "login": "646826",
       "avatar": "https://avatars.githubusercontent.com/u/1565611?v=4",
       "url": "https://github.com/646826",
@@ -185,7 +293,7 @@
       "entries": 3
     },
     {
-      "rank": 6,
+      "rank": 10,
       "login": "llyons151",
       "avatar": "https://avatars.githubusercontent.com/u/137818217?v=4",
       "url": "https://github.com/llyons151",
@@ -212,7 +320,7 @@
       "entries": 3
     },
     {
-      "rank": 6,
+      "rank": 10,
       "login": "morckster",
       "avatar": "https://avatars.githubusercontent.com/u/10408091?v=4",
       "url": "https://github.com/morckster",
@@ -239,83 +347,34 @@
       "entries": 3
     },
     {
-      "rank": 6,
-      "login": "soler-yang",
-      "avatar": "https://avatars.githubusercontent.com/u/57783308?v=4",
-      "url": "https://github.com/soler-yang",
+      "rank": 10,
+      "login": "Mrxtyyp",
+      "avatar": "https://avatars.githubusercontent.com/u/30004228?v=4",
+      "url": "https://github.com/Mrxtyyp",
       "contributions": 3,
-      "first": "2026-12-14",
-      "last": "2026-12-15",
-      "recent": [
-        {
-          "title": "Add Puzzle Fern to Multi-Game Hubs",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/164",
-          "merged": "2026-12-15"
-        },
-        {
-          "title": "Add Play Size Comparison to Visual & Estimation",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/151",
-          "merged": "2026-12-14"
-        },
-        {
-          "title": "Add Guess the Animal Game to Science & Nature",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/154",
-          "merged": "2026-12-14"
-        }
-      ],
-      "entries": 3
-    },
-    {
-      "rank": 6,
-      "login": "webgamelove",
-      "avatar": "https://avatars.githubusercontent.com/u/362049723?v=4",
-      "url": "https://github.com/webgamelove",
-      "contributions": 3,
-      "first": "2026-12-15",
-      "last": "2026-12-15",
-      "recent": [
-        {
-          "title": "Add Rulemiss to Logic & Deduction",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/170",
-          "merged": "2026-12-15"
-        },
-        {
-          "title": "Add Enginillion to Trivia & Knowledge",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/183",
-          "merged": "2026-12-15"
-        },
-        {
-          "title": "Add Batter Hurry! to Trivia & Knowledge",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/213",
-          "merged": "2026-12-15"
-        }
-      ],
-      "entries": 3
-    },
-    {
-      "rank": 12,
-      "login": "placidosteinfeld",
-      "avatar": "https://avatars.githubusercontent.com/u/355245306?v=4",
-      "url": "https://github.com/placidosteinfeld",
-      "contributions": 2,
-      "first": "2026-12-14",
+      "first": "2026-11-20",
       "last": "2026-12-28",
       "recent": [
         {
-          "title": "Add Chimp Test (logic)",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/294",
+          "title": "Add Games Like Wordle to Related Lists & Directories",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/133",
           "merged": "2026-12-28"
         },
         {
-          "title": "Add Fartherle and Regionle daily puzzles",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/226",
+          "title": "Add Deep Cut to Trivia & Knowledge",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/171",
           "merged": "2026-12-14"
+        },
+        {
+          "title": "Add Cardle to visual",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/132",
+          "merged": "2026-11-20"
         }
       ],
       "entries": 3
     },
     {
-      "rank": 12,
+      "rank": 15,
       "login": "FinnBots",
       "avatar": "https://avatars.githubusercontent.com/u/279437293?v=4",
       "url": "https://github.com/FinnBots",
@@ -337,7 +396,7 @@
       "entries": 3
     },
     {
-      "rank": 14,
+      "rank": 16,
       "login": "griffinley",
       "avatar": "https://avatars.githubusercontent.com/u/270459263?v=4",
       "url": "https://github.com/griffinley",
@@ -359,7 +418,7 @@
       "entries": 2
     },
     {
-      "rank": 14,
+      "rank": 16,
       "login": "christopherjm",
       "avatar": "https://avatars.githubusercontent.com/u/5201338?v=4",
       "url": "https://github.com/christopherjm",
@@ -381,7 +440,7 @@
       "entries": 2
     },
     {
-      "rank": 14,
+      "rank": 16,
       "login": "colinhanson",
       "avatar": "https://avatars.githubusercontent.com/u/4389155?v=4",
       "url": "https://github.com/colinhanson",
@@ -403,7 +462,7 @@
       "entries": 2
     },
     {
-      "rank": 14,
+      "rank": 16,
       "login": "iyuyoung",
       "avatar": "https://avatars.githubusercontent.com/u/8666861?v=4",
       "url": "https://github.com/iyuyoung",
@@ -425,7 +484,7 @@
       "entries": 2
     },
     {
-      "rank": 14,
+      "rank": 16,
       "login": "liuzhen264",
       "avatar": "https://avatars.githubusercontent.com/u/99340884?v=4",
       "url": "https://github.com/liuzhen264",
@@ -447,29 +506,7 @@
       "entries": 2
     },
     {
-      "rank": 14,
-      "login": "Mrxtyyp",
-      "avatar": "https://avatars.githubusercontent.com/u/30004228?v=4",
-      "url": "https://github.com/Mrxtyyp",
-      "contributions": 2,
-      "first": "2026-11-20",
-      "last": "2026-12-14",
-      "recent": [
-        {
-          "title": "Add Deep Cut to Trivia & Knowledge",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/171",
-          "merged": "2026-12-14"
-        },
-        {
-          "title": "Add Cardle to visual",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/132",
-          "merged": "2026-11-20"
-        }
-      ],
-      "entries": 2
-    },
-    {
-      "rank": 14,
+      "rank": 16,
       "login": "guyuedumingx",
       "avatar": "https://avatars.githubusercontent.com/u/36192889?v=4",
       "url": "https://github.com/guyuedumingx",
@@ -491,7 +528,7 @@
       "entries": 2
     },
     {
-      "rank": 14,
+      "rank": 16,
       "login": "blugri",
       "avatar": "https://avatars.githubusercontent.com/u/4221924?v=4",
       "url": "https://github.com/blugri",
@@ -513,7 +550,7 @@
       "entries": 2
     },
     {
-      "rank": 14,
+      "rank": 16,
       "login": "DougLee",
       "avatar": "https://avatars.githubusercontent.com/u/2282371?v=4",
       "url": "https://github.com/DougLee",
@@ -535,7 +572,7 @@
       "entries": 2
     },
     {
-      "rank": 14,
+      "rank": 16,
       "login": "istvan-kreisz",
       "avatar": "https://avatars.githubusercontent.com/u/22828003?v=4",
       "url": "https://github.com/istvan-kreisz",
@@ -557,7 +594,7 @@
       "entries": 2
     },
     {
-      "rank": 14,
+      "rank": 16,
       "login": "miaowazhongzi821-wq",
       "avatar": "https://avatars.githubusercontent.com/u/246453063?v=4",
       "url": "https://github.com/miaowazhongzi821-wq",
@@ -579,7 +616,7 @@
       "entries": 2
     },
     {
-      "rank": 14,
+      "rank": 16,
       "login": "15564412316-blip",
       "avatar": "https://avatars.githubusercontent.com/u/248394341?v=4",
       "url": "https://github.com/15564412316-blip",
@@ -601,29 +638,29 @@
       "entries": 2
     },
     {
-      "rank": 14,
-      "login": "Alexlovereading",
-      "avatar": "https://avatars.githubusercontent.com/u/85749996?v=4",
-      "url": "https://github.com/Alexlovereading",
+      "rank": 16,
+      "login": "Lex9987",
+      "avatar": "https://avatars.githubusercontent.com/u/20014646?v=4",
+      "url": "https://github.com/Lex9987",
       "contributions": 2,
       "first": "2026-12-28",
       "last": "2026-12-28",
       "recent": [
         {
-          "title": "Add RandomMovie Daily",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/296",
+          "title": "Add Paint Swirl Game (daily colour-mixing puzzle)",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/238",
           "merged": "2026-12-28"
         },
         {
-          "title": "Add Smartest Country Games",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/298",
+          "title": "Add Toon Tone (daily cartoon colour-guessing game)",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/242",
           "merged": "2026-12-28"
         }
       ],
       "entries": 2
     },
     {
-      "rank": 27,
+      "rank": 28,
       "login": "stumblday",
       "avatar": "https://avatars.githubusercontent.com/u/273835961?v=4",
       "url": "https://github.com/stumblday",
@@ -640,7 +677,7 @@
       "entries": 2
     },
     {
-      "rank": 27,
+      "rank": 28,
       "login": "AVPaganini",
       "avatar": "https://avatars.githubusercontent.com/u/4935036?v=4",
       "url": "https://github.com/AVPaganini",
@@ -657,7 +694,7 @@
       "entries": 2
     },
     {
-      "rank": 27,
+      "rank": 28,
       "login": "ranfomshi",
       "avatar": "https://avatars.githubusercontent.com/u/66889344?v=4",
       "url": "https://github.com/ranfomshi",
@@ -674,7 +711,7 @@
       "entries": 2
     },
     {
-      "rank": 27,
+      "rank": 28,
       "login": "newblockorg",
       "avatar": "https://avatars.githubusercontent.com/u/41543664?v=4",
       "url": "https://github.com/newblockorg",
@@ -691,7 +728,7 @@
       "entries": 2
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "fakturk",
       "avatar": "https://avatars.githubusercontent.com/u/126132?v=4",
       "url": "https://github.com/fakturk",
@@ -708,7 +745,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "BrettsRepo",
       "avatar": "https://avatars.githubusercontent.com/u/119713380?v=4",
       "url": "https://github.com/BrettsRepo",
@@ -725,7 +762,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "chang2lele",
       "avatar": "https://avatars.githubusercontent.com/u/176356753?v=4",
       "url": "https://github.com/chang2lele",
@@ -742,7 +779,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "AmigaMeow",
       "avatar": "https://avatars.githubusercontent.com/u/240840432?v=4",
       "url": "https://github.com/AmigaMeow",
@@ -759,7 +796,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "Blendletan",
       "avatar": "https://avatars.githubusercontent.com/u/149725846?v=4",
       "url": "https://github.com/Blendletan",
@@ -776,7 +813,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "jasonaccola-bit",
       "avatar": "https://avatars.githubusercontent.com/u/332723853?v=4",
       "url": "https://github.com/jasonaccola-bit",
@@ -793,7 +830,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "BadDeveloper2022",
       "avatar": "https://avatars.githubusercontent.com/u/7404699?v=4",
       "url": "https://github.com/BadDeveloper2022",
@@ -810,7 +847,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "abdulbabilhatch-bit",
       "avatar": "https://avatars.githubusercontent.com/u/287498468?v=4",
       "url": "https://github.com/abdulbabilhatch-bit",
@@ -827,7 +864,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "AnthonyJPerez",
       "avatar": "https://avatars.githubusercontent.com/u/1078868?v=4",
       "url": "https://github.com/AnthonyJPerez",
@@ -844,7 +881,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "AriaNova613",
       "avatar": "https://avatars.githubusercontent.com/u/34560572?v=4",
       "url": "https://github.com/AriaNova613",
@@ -861,7 +898,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "stakechatz-commits",
       "avatar": "https://avatars.githubusercontent.com/u/232485519?v=4",
       "url": "https://github.com/stakechatz-commits",
@@ -878,7 +915,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "davidzlchen",
       "avatar": "https://avatars.githubusercontent.com/u/8892448?v=4",
       "url": "https://github.com/davidzlchen",
@@ -895,7 +932,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "laybatsvictor-cyber",
       "avatar": "https://avatars.githubusercontent.com/u/248347551?v=4",
       "url": "https://github.com/laybatsvictor-cyber",
@@ -912,7 +949,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "vowelkit",
       "avatar": "https://avatars.githubusercontent.com/u/342215536?v=4",
       "url": "https://github.com/vowelkit",
@@ -929,7 +966,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "gbouslov",
       "avatar": "https://avatars.githubusercontent.com/u/42881994?v=4",
       "url": "https://github.com/gbouslov",
@@ -946,7 +983,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "hugueslourmieres",
       "avatar": "https://avatars.githubusercontent.com/u/248859329?v=4",
       "url": "https://github.com/hugueslourmieres",
@@ -963,7 +1000,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "nikomakss",
       "avatar": "https://avatars.githubusercontent.com/u/256476453?v=4",
       "url": "https://github.com/nikomakss",
@@ -980,7 +1017,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "wangxiaoerlele-bit",
       "avatar": "https://avatars.githubusercontent.com/u/233086216?v=4",
       "url": "https://github.com/wangxiaoerlele-bit",
@@ -997,7 +1034,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "beehints",
       "avatar": "https://avatars.githubusercontent.com/u/345643840?v=4",
       "url": "https://github.com/beehints",
@@ -1014,7 +1051,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "taquanx1",
       "avatar": "https://avatars.githubusercontent.com/u/6468843?v=4",
       "url": "https://github.com/taquanx1",
@@ -1031,7 +1068,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "dakibwa",
       "avatar": "https://avatars.githubusercontent.com/u/236251054?v=4",
       "url": "https://github.com/dakibwa",
@@ -1048,7 +1085,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "DevokSoftware",
       "avatar": "https://avatars.githubusercontent.com/u/99224848?v=4",
       "url": "https://github.com/DevokSoftware",
@@ -1065,7 +1102,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "nqzai",
       "avatar": "https://avatars.githubusercontent.com/u/271276272?v=4",
       "url": "https://github.com/nqzai",
@@ -1082,7 +1119,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "Bogdan1001",
       "avatar": "https://avatars.githubusercontent.com/u/65122085?v=4",
       "url": "https://github.com/Bogdan1001",
@@ -1099,7 +1136,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "coolerman123456",
       "avatar": "https://avatars.githubusercontent.com/u/349901282?v=4",
       "url": "https://github.com/coolerman123456",
@@ -1116,7 +1153,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "dongan-beta",
       "avatar": "https://avatars.githubusercontent.com/u/18433256?v=4",
       "url": "https://github.com/dongan-beta",
@@ -1133,7 +1170,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "Gemtsar",
       "avatar": "https://avatars.githubusercontent.com/u/251852091?v=4",
       "url": "https://github.com/Gemtsar",
@@ -1150,7 +1187,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "genomcnew",
       "avatar": "https://avatars.githubusercontent.com/u/100722397?v=4",
       "url": "https://github.com/genomcnew",
@@ -1167,7 +1204,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "Georgefwarren",
       "avatar": "https://avatars.githubusercontent.com/u/349357974?v=4",
       "url": "https://github.com/Georgefwarren",
@@ -1184,7 +1221,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "NevinG",
       "avatar": "https://avatars.githubusercontent.com/u/43938314?v=4",
       "url": "https://github.com/NevinG",
@@ -1201,7 +1238,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "ozdemirburak",
       "avatar": "https://avatars.githubusercontent.com/u/5355510?v=4",
       "url": "https://github.com/ozdemirburak",
@@ -1218,7 +1255,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "qiyuozhe007",
       "avatar": "https://avatars.githubusercontent.com/u/173033685?v=4",
       "url": "https://github.com/qiyuozhe007",
@@ -1235,7 +1272,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "Ryan-Chiang",
       "avatar": "https://avatars.githubusercontent.com/u/10285449?v=4",
       "url": "https://github.com/Ryan-Chiang",
@@ -1252,7 +1289,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "spencamp",
       "avatar": "https://avatars.githubusercontent.com/u/166778013?v=4",
       "url": "https://github.com/spencamp",
@@ -1269,7 +1306,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "xairallen",
       "avatar": "https://avatars.githubusercontent.com/u/176659184?v=4",
       "url": "https://github.com/xairallen",
@@ -1286,7 +1323,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "zhenok",
       "avatar": "https://avatars.githubusercontent.com/u/41678809?v=4",
       "url": "https://github.com/zhenok",
@@ -1303,7 +1340,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "bobkingdom",
       "avatar": "https://avatars.githubusercontent.com/u/858715?v=4",
       "url": "https://github.com/bobkingdom",
@@ -1320,7 +1357,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "hongweihao",
       "avatar": "https://avatars.githubusercontent.com/u/26875907?v=4",
       "url": "https://github.com/hongweihao",
@@ -1337,7 +1374,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "vxxqv",
       "avatar": "https://avatars.githubusercontent.com/u/293550521?v=4",
       "url": "https://github.com/vxxqv",
@@ -1354,7 +1391,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "ddy4633",
       "avatar": "https://avatars.githubusercontent.com/u/31069404?v=4",
       "url": "https://github.com/ddy4633",
@@ -1371,7 +1408,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "mattyjackie",
       "avatar": "https://avatars.githubusercontent.com/u/333580588?v=4",
       "url": "https://github.com/mattyjackie",
@@ -1388,7 +1425,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "RobertPakko",
       "avatar": "https://avatars.githubusercontent.com/u/16596152?v=4",
       "url": "https://github.com/RobertPakko",
@@ -1405,7 +1442,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "roxprojects043-crypto",
       "avatar": "https://avatars.githubusercontent.com/u/356303860?v=4",
       "url": "https://github.com/roxprojects043-crypto",
@@ -1422,7 +1459,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "tysonmrichards",
       "avatar": "https://avatars.githubusercontent.com/u/203050337?v=4",
       "url": "https://github.com/tysonmrichards",
@@ -1439,7 +1476,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "AndrewRober",
       "avatar": "https://avatars.githubusercontent.com/u/54873972?v=4",
       "url": "https://github.com/AndrewRober",
@@ -1456,7 +1493,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "cheng-big",
       "avatar": "https://avatars.githubusercontent.com/u/16620817?v=4",
       "url": "https://github.com/cheng-big",
@@ -1473,7 +1510,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "DyaZix",
       "avatar": "https://avatars.githubusercontent.com/u/54207384?v=4",
       "url": "https://github.com/DyaZix",
@@ -1490,7 +1527,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "eliasrh",
       "avatar": "https://avatars.githubusercontent.com/u/22649190?v=4",
       "url": "https://github.com/eliasrh",
@@ -1507,7 +1544,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "Liamarcx",
       "avatar": "https://avatars.githubusercontent.com/u/282429665?v=4",
       "url": "https://github.com/Liamarcx",
@@ -1524,7 +1561,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "maorkehati11",
       "avatar": "https://avatars.githubusercontent.com/u/249434926?v=4",
       "url": "https://github.com/maorkehati11",
@@ -1541,7 +1578,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "SephQ",
       "avatar": "https://avatars.githubusercontent.com/u/76797796?v=4",
       "url": "https://github.com/SephQ",
@@ -1558,7 +1595,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "taOsemc",
       "avatar": "https://avatars.githubusercontent.com/u/32459602?v=4",
       "url": "https://github.com/taOsemc",
@@ -1575,7 +1612,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "trungpro5398",
       "avatar": "https://avatars.githubusercontent.com/u/30364616?v=4",
       "url": "https://github.com/trungpro5398",
@@ -1592,7 +1629,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "muhammad-shoaban",
       "avatar": "https://avatars.githubusercontent.com/u/170719090?v=4",
       "url": "https://github.com/muhammad-shoaban",
@@ -1609,7 +1646,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "atguy",
       "avatar": "https://avatars.githubusercontent.com/u/455960?v=4",
       "url": "https://github.com/atguy",
@@ -1626,7 +1663,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "michnnd",
       "avatar": "https://avatars.githubusercontent.com/u/203169960?v=4",
       "url": "https://github.com/michnnd",
@@ -1643,7 +1680,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "a88132100",
       "avatar": "https://avatars.githubusercontent.com/u/135247998?v=4",
       "url": "https://github.com/a88132100",
@@ -1660,7 +1697,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "ahsanrbaloch",
       "avatar": "https://avatars.githubusercontent.com/u/72220980?v=4",
       "url": "https://github.com/ahsanrbaloch",
@@ -1677,7 +1714,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "akostas04",
       "avatar": "https://avatars.githubusercontent.com/u/352138714?v=4",
       "url": "https://github.com/akostas04",
@@ -1694,7 +1731,41 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
+      "login": "ariel-hi",
+      "avatar": "https://avatars.githubusercontent.com/u/23412242?v=4",
+      "url": "https://github.com/ariel-hi",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Key Signature Game to Music & Audio",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/285",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 32,
+      "login": "arnefranz-del",
+      "avatar": "https://avatars.githubusercontent.com/u/248936458?v=4",
+      "url": "https://github.com/arnefranz-del",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Feli's Trail to Visual & Estimation",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/244",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 32,
       "login": "BigKelLearns",
       "avatar": "https://avatars.githubusercontent.com/u/45374291?v=4",
       "url": "https://github.com/BigKelLearns",
@@ -1711,7 +1782,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "blackravenai",
       "avatar": "https://avatars.githubusercontent.com/u/251829521?v=4",
       "url": "https://github.com/blackravenai",
@@ -1728,7 +1799,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "bradleymoore1",
       "avatar": "https://avatars.githubusercontent.com/u/290446223?v=4",
       "url": "https://github.com/bradleymoore1",
@@ -1745,7 +1816,24 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
+      "login": "captainChaozi",
+      "avatar": "https://avatars.githubusercontent.com/u/29686717?v=4",
+      "url": "https://github.com/captainChaozi",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Plain Game (daily estimation)",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/78",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 32,
       "login": "carrabre",
       "avatar": "https://avatars.githubusercontent.com/u/40183833?v=4",
       "url": "https://github.com/carrabre",
@@ -1762,7 +1850,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "chunavupdate",
       "avatar": "https://avatars.githubusercontent.com/u/371907640?v=4",
       "url": "https://github.com/chunavupdate",
@@ -1779,7 +1867,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "dharmeshtal85-blip",
       "avatar": "https://avatars.githubusercontent.com/u/329358552?v=4",
       "url": "https://github.com/dharmeshtal85-blip",
@@ -1796,7 +1884,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "diaozxin007",
       "avatar": "https://avatars.githubusercontent.com/u/8286584?v=4",
       "url": "https://github.com/diaozxin007",
@@ -1813,7 +1901,41 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
+      "login": "gzamon",
+      "avatar": "https://avatars.githubusercontent.com/u/128011707?v=4",
+      "url": "https://github.com/gzamon",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add WordJump (daily word ladder)",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/282",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 32,
+      "login": "hugoles",
+      "avatar": "https://avatars.githubusercontent.com/u/67278688?v=4",
+      "url": "https://github.com/hugoles",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Pagedle",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/316",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 32,
       "login": "ip520011",
       "avatar": "https://avatars.githubusercontent.com/u/40999593?v=4",
       "url": "https://github.com/ip520011",
@@ -1830,7 +1952,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "kurolabdev",
       "avatar": "https://avatars.githubusercontent.com/u/360036221?v=4",
       "url": "https://github.com/kurolabdev",
@@ -1847,7 +1969,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "lsustc",
       "avatar": "https://avatars.githubusercontent.com/u/20509834?v=4",
       "url": "https://github.com/lsustc",
@@ -1864,7 +1986,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "LynneLan3",
       "avatar": "https://avatars.githubusercontent.com/u/131343437?v=4",
       "url": "https://github.com/LynneLan3",
@@ -1881,7 +2003,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "Lz020316",
       "avatar": "https://avatars.githubusercontent.com/u/62791515?v=4",
       "url": "https://github.com/Lz020316",
@@ -1898,7 +2020,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "manuelllf",
       "avatar": "https://avatars.githubusercontent.com/u/270022983?v=4",
       "url": "https://github.com/manuelllf",
@@ -1915,7 +2037,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "mgt19888",
       "avatar": "https://avatars.githubusercontent.com/u/48854897?v=4",
       "url": "https://github.com/mgt19888",
@@ -1932,7 +2054,24 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
+      "login": "mirrorhanyu",
+      "avatar": "https://avatars.githubusercontent.com/u/7698256?v=4",
+      "url": "https://github.com/mirrorhanyu",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Silly Bakery to Multi-Game Hubs",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/255",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 32,
       "login": "molimao",
       "avatar": "https://avatars.githubusercontent.com/u/47518904?v=4",
       "url": "https://github.com/molimao",
@@ -1949,7 +2088,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "Mot699",
       "avatar": "https://avatars.githubusercontent.com/u/292764952?v=4",
       "url": "https://github.com/Mot699",
@@ -1966,7 +2105,24 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
+      "login": "omsocll",
+      "avatar": "https://avatars.githubusercontent.com/u/197112026?v=4",
+      "url": "https://github.com/omsocll",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Chainlet",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/295",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 32,
       "login": "osidorkin",
       "avatar": "https://avatars.githubusercontent.com/u/1208732?v=4",
       "url": "https://github.com/osidorkin",
@@ -1983,7 +2139,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "petalemedia",
       "avatar": "https://avatars.githubusercontent.com/u/284402287?v=4",
       "url": "https://github.com/petalemedia",
@@ -2000,7 +2156,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "princehuang",
       "avatar": "https://avatars.githubusercontent.com/u/11406914?v=4",
       "url": "https://github.com/princehuang",
@@ -2017,7 +2173,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "PureDalek",
       "avatar": "https://avatars.githubusercontent.com/u/82937954?v=4",
       "url": "https://github.com/PureDalek",
@@ -2034,7 +2190,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "quotewiseio",
       "avatar": "https://avatars.githubusercontent.com/u/256663063?v=4",
       "url": "https://github.com/quotewiseio",
@@ -2051,7 +2207,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "savithherath-jpg",
       "avatar": "https://avatars.githubusercontent.com/u/291678656?v=4",
       "url": "https://github.com/savithherath-jpg",
@@ -2068,7 +2224,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "sherotree",
       "avatar": "https://avatars.githubusercontent.com/u/30014895?v=4",
       "url": "https://github.com/sherotree",
@@ -2085,7 +2241,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "shz80808-byte",
       "avatar": "https://avatars.githubusercontent.com/u/310126244?v=4",
       "url": "https://github.com/shz80808-byte",
@@ -2102,7 +2258,7 @@
       "entries": 1
     },
     {
-      "rank": 31,
+      "rank": 32,
       "login": "wuxianzhiai",
       "avatar": "https://avatars.githubusercontent.com/u/268595669?v=4",
       "url": "https://github.com/wuxianzhiai",
@@ -2113,6 +2269,40 @@
         {
           "title": "Add 3Pick2 to Logic & Deduction",
           "url": "https://github.com/guilyx/awesome-daily-minigames/pull/254",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 32,
+      "login": "yingjieapple2026-tech",
+      "avatar": "https://avatars.githubusercontent.com/u/353674210?v=4",
+      "url": "https://github.com/yingjieapple2026-tech",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add SameRound to Related Lists & Directories",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/306",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 32,
+      "login": "ZhangjiaxinGZS",
+      "avatar": "https://avatars.githubusercontent.com/u/187551101?v=4",
+      "url": "https://github.com/ZhangjiaxinGZS",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Playmixy to Multi-Game Hubs",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/156",
           "merged": "2026-12-28"
         }
       ],
@@ -2555,6 +2745,16 @@
         "Rex's Fetch"
       ]
     },
+    "78": {
+      "number": 78,
+      "title": "Add Plain Game (daily estimation)",
+      "merged": "2026-12-28",
+      "login": "captainChaozi",
+      "userId": 29686717,
+      "added": [
+        "Plain Game"
+      ]
+    },
     "79": {
       "number": 79,
       "title": "Add WikiCards Trivia to Trivia & Knowledge",
@@ -2868,6 +3068,16 @@
         "Cardle"
       ]
     },
+    "133": {
+      "number": 133,
+      "title": "Add Games Like Wordle to Related Lists & Directories",
+      "merged": "2026-12-28",
+      "login": "Mrxtyyp",
+      "userId": 30004228,
+      "added": [
+        "Games Like Wordle"
+      ]
+    },
     "136": {
       "number": 136,
       "title": "Add Pokequizz to Multi-Game Hubs",
@@ -2993,6 +3203,17 @@
       "userId": 57783308,
       "added": [
         "Guess the Animal Game"
+      ]
+    },
+    "157": {
+      "number": 157,
+      "title": "Add Playmixy to Multi-Game Hubs",
+      "merged": "2026-12-28",
+      "login": "ZhangjiaxinGZS",
+      "issue": 156,
+      "userId": 187551101,
+      "added": [
+        "Playmixy"
       ]
     },
     "158": {
@@ -3174,6 +3395,16 @@
         "Enginillion"
       ]
     },
+    "190": {
+      "number": 190,
+      "title": "Add Play Color by Number to Visual & Estimation",
+      "merged": "2026-12-28",
+      "login": "soler-yang",
+      "userId": 57783308,
+      "added": [
+        "Play Color by Number"
+      ]
+    },
     "192": {
       "number": 192,
       "title": "Add Bridge Stress Test and Star Against the Dark (arcade)",
@@ -3225,6 +3456,17 @@
       "userId": 44554219,
       "added": [
         "MiniGameDaily"
+      ]
+    },
+    "199": {
+      "number": 199,
+      "title": "Add Krillion UFC to Sports",
+      "merged": "2026-12-28",
+      "login": "webgamelove",
+      "issue": 198,
+      "userId": 362049723,
+      "added": [
+        "Krillion UFC"
       ]
     },
     "200": {
@@ -3453,6 +3695,16 @@
         "Afterchime Daily"
       ]
     },
+    "238": {
+      "number": 238,
+      "title": "Add Paint Swirl Game (daily colour-mixing puzzle)",
+      "merged": "2026-12-28",
+      "login": "Lex9987",
+      "userId": 20014646,
+      "added": [
+        "Paint Swirl Game"
+      ]
+    },
     "239": {
       "number": 239,
       "title": "Add CosmoRandom to Science & Nature",
@@ -3473,6 +3725,16 @@
         "Hence"
       ]
     },
+    "242": {
+      "number": 242,
+      "title": "Add Toon Tone (daily cartoon colour-guessing game)",
+      "merged": "2026-12-28",
+      "login": "Lex9987",
+      "userId": 20014646,
+      "added": [
+        "Toon Tone"
+      ]
+    },
     "247": {
       "number": 247,
       "title": "Add Roam to Visual & Estimation",
@@ -3484,6 +3746,17 @@
         "Roam"
       ]
     },
+    "248": {
+      "number": 248,
+      "title": "Add Feli's Trail to Visual & Estimation",
+      "merged": "2026-12-28",
+      "login": "arnefranz-del",
+      "issue": 244,
+      "userId": 248936458,
+      "added": [
+        "Feli's Trail"
+      ]
+    },
     "251": {
       "number": 251,
       "title": "Add Soulsillion to Video Games",
@@ -3492,6 +3765,18 @@
       "userId": 137818217,
       "added": [
         "Soulsillion"
+      ]
+    },
+    "252": {
+      "number": 252,
+      "title": "Add Gumivoo, Spoilers Ahead, and CourtCut Daily",
+      "merged": "2026-12-28",
+      "login": "Alexlovereading",
+      "userId": 85749996,
+      "added": [
+        "CourtCut Daily",
+        "Gumivoo",
+        "Spoilers Ahead"
       ]
     },
     "253": {
@@ -3576,6 +3861,17 @@
         "Morse Relay"
       ]
     },
+    "264": {
+      "number": 264,
+      "title": "Add Silly Bakery to Multi-Game Hubs",
+      "merged": "2026-12-28",
+      "login": "mirrorhanyu",
+      "issue": 255,
+      "userId": 7698256,
+      "added": [
+        "Silly Bakery"
+      ]
+    },
     "265": {
       "number": 265,
       "title": "Add Japanese Tea Label Quiz to Trivia & Knowledge",
@@ -3616,6 +3912,16 @@
         "CrowdGuess"
       ]
     },
+    "270": {
+      "number": 270,
+      "title": "Add Squingo to trivia",
+      "merged": "2026-12-28",
+      "login": "Alexlovereading",
+      "userId": 85749996,
+      "added": [
+        "Squingo"
+      ]
+    },
     "271": {
       "number": 271,
       "title": "Add Play Headcount to visual",
@@ -3624,6 +3930,16 @@
       "userId": 248394341,
       "added": [
         "Play Headcount"
+      ]
+    },
+    "274": {
+      "number": 274,
+      "title": "Add Slicepar (visual)",
+      "merged": "2026-12-28",
+      "login": "placidosteinfeld",
+      "userId": 355245306,
+      "added": [
+        "Slicepar"
       ]
     },
     "276": {
@@ -3688,6 +4004,16 @@
         "DraftBlind"
       ]
     },
+    "282": {
+      "number": 282,
+      "title": "Add WordJump (daily word ladder)",
+      "merged": "2026-12-28",
+      "login": "gzamon",
+      "userId": 128011707,
+      "added": [
+        "WordJump"
+      ]
+    },
     "283": {
       "number": 283,
       "title": "Add Bento Ferry · Daily Box to Logic & Deduction",
@@ -3708,6 +4034,16 @@
       "added": [
         "GOLFBOT",
         "TONBOT"
+      ]
+    },
+    "285": {
+      "number": 285,
+      "title": "Add Key Signature Game to Music & Audio",
+      "merged": "2026-12-28",
+      "login": "ariel-hi",
+      "userId": 23412242,
+      "added": [
+        "Key Signature Game"
       ]
     },
     "286": {
@@ -3791,6 +4127,16 @@
         "Chimp Test"
       ]
     },
+    "295": {
+      "number": 295,
+      "title": "Add Chainlet",
+      "merged": "2026-12-28",
+      "login": "omsocll",
+      "userId": 197112026,
+      "added": [
+        "Chainlet"
+      ]
+    },
     "296": {
       "number": 296,
       "title": "Add RandomMovie Daily",
@@ -3864,6 +4210,26 @@
         "PlayDailyNow"
       ]
     },
+    "306": {
+      "number": 306,
+      "title": "Add SameRound to Related Lists & Directories",
+      "merged": "2026-12-28",
+      "login": "yingjieapple2026-tech",
+      "userId": 353674210,
+      "added": [
+        "SameRound"
+      ]
+    },
+    "307": {
+      "number": 307,
+      "title": "Add Otterhop — The Daily Skip",
+      "merged": "2026-12-28",
+      "login": "Alexlovereading",
+      "userId": 85749996,
+      "added": [
+        "Otterhop — The Daily Skip"
+      ]
+    },
     "309": {
       "number": 309,
       "title": "Add Tile Zen to Logic & Deduction",
@@ -3893,6 +4259,16 @@
       "userId": 284402287,
       "added": [
         "ODDLINK"
+      ]
+    },
+    "316": {
+      "number": 316,
+      "title": "Add Pagedle",
+      "merged": "2026-12-28",
+      "login": "hugoles",
+      "userId": 67278688,
+      "added": [
+        "Pagedle"
       ]
     },
     "317": {
@@ -3947,6 +4323,12 @@
     "324": {
       "number": 324,
       "title": "Split the site deploy into build and deploy jobs",
+      "merged": "2026-12-28",
+      "login": null
+    },
+    "326": {
+      "number": 326,
+      "title": "Merge 18 contributions that needed a fix or a conflict resolved",
       "merged": "2026-12-28",
       "login": null
     }
