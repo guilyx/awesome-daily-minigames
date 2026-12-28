@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 382,
+    "games": 383,
     "categories": 18,
     "reddit": 21
   },
@@ -2296,6 +2296,17 @@
       "platform": "web",
       "description": "Sketch the hidden part of five real sports stat charts, then see how close your line came to the actual data.",
       "tags": []
+    },
+    {
+      "id": "blitzillion",
+      "name": "Blitzillion",
+      "url": "https://blitzillion.io/",
+      "category": "sports",
+      "platform": "web",
+      "description": "Name a valid NFL player, quarterback, or team for seven 25-second prompts, where rarer answers score up to 100 points.",
+      "tags": [
+        "unlimited"
+      ]
     },
     {
       "id": "connections-sports-edition",
