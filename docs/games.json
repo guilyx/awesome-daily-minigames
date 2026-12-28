@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 385,
+    "games": 386,
     "categories": 18,
     "reddit": 21
   },
@@ -1409,6 +1409,17 @@
       "platform": "web",
       "description": "A nonogram knitted in yarn: fill runs of squares to match each row and column's numbers until the picture appears.",
       "tags": []
+    },
+    {
+      "id": "gummy-snap",
+      "name": "Gummy Snap",
+      "url": "https://blockpuzzletorture.space/gummy-snap",
+      "category": "logic",
+      "platform": "web",
+      "description": "Fill the shared daily box by splitting and rejoining gummy pieces so they fit without gaps.",
+      "tags": [
+        "paywalled"
+      ]
     },
     {
       "id": "hence",

@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **385 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **386 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -211,6 +211,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Flipart](https://www.puzzmo.com/play/flip-art) - Rotate irregular pieces until they tile the board exactly.
 - [Goblin Maze](https://goblinarcade.com/play/goblin-maze) - Steer a ball through the day's shared maze to grab the key and reach the exit, scored against the shortest route.
 - [Grandma's Knitting](https://lieofsight.com/knit) - A nonogram knitted in yarn: fill runs of squares to match each row and column's numbers until the picture appears.
+- 💰 [Gummy Snap](https://blockpuzzletorture.space/gummy-snap) - Fill the shared daily box by splitting and rejoining gummy pieces so they fit without gaps.
 - [Hence](https://hencegame.com) - Deduce where each picture belongs on a daily logic grid, with every puzzle solvable by pure deduction and no guessing ever needed.
 - [Ink Side Down](https://arkai.win/games/ink-side-down/) - Roll a cube across a grid; the side that's inked prints the square it lands face-down on, and ink may only touch the marked squares.
 - [The Kid's Treasure Map](https://lieofsight.com/treasure) - A no-guess minesweeper on a backyard map where each number counts the treasure around it; flag every one.
