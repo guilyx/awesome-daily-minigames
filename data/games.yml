@@ -1223,6 +1223,12 @@
   platform: web
   description: Twenty-four geography modes with five shared daily rounds each, from redrawing a missing border to naming country outlines.
 
+- name: Mapdle
+  url: https://mapdle.app/
+  category: geography
+  platform: web
+  description: Pin five historical milestones on an unlabeled world map, scored by country and distance.
+
 - name: Mapster
   url: https://mapster.teuteuf.fr/
   category: geography
