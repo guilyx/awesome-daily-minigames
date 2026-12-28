@@ -14,6 +14,12 @@
 # `npm run sort` will do that for you.
 
 # --------------------------------------------------------------- word-guessing
+- name: Oneglyph
+  url: https://bigkel.tech/oneglyph/play/
+  category: word-guessing
+  platform: web
+  description: Swap one letter in each of three words (four in the final tier) with the same shared new letter to form valid new words.
+
 - name: Wordle
   url: https://www.nytimes.com/games/wordle/index.html
   category: word-guessing
