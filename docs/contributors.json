@@ -1746,6 +1746,23 @@
     },
     {
       "rank": 31,
+      "login": "chunavupdate",
+      "avatar": "https://avatars.githubusercontent.com/u/371907640?v=4",
+      "url": "https://github.com/chunavupdate",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add PlayDailyNow to Multi-Game Hubs",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/299",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 31,
       "login": "dharmeshtal85-blip",
       "avatar": "https://avatars.githubusercontent.com/u/329358552?v=4",
       "url": "https://github.com/dharmeshtal85-blip",
@@ -3766,6 +3783,17 @@
       "userId": 256663063,
       "added": [
         "Letters into Quotes"
+      ]
+    },
+    "305": {
+      "number": 305,
+      "title": "Add PlayDailyNow to Multi-Game Hubs",
+      "merged": "2026-12-28",
+      "login": "chunavupdate",
+      "issue": 299,
+      "userId": 371907640,
+      "added": [
+        "PlayDailyNow"
       ]
     },
     "310": {

@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **415 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **416 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -540,6 +540,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [The New Yorker Puzzles & Games](https://www.newyorker.com/puzzles-and-games-dept) - Crosswords, cryptics and original word games from the magazine.
 - [Nibble Games](https://nibble.games/) - A set of short pencil-and-paper style puzzles refreshed daily.
 - 💰 [NYT Games](https://www.nytimes.com/crosswords) - Wordle, Connections, Strands and the Mini are free; the full crossword and archive are not.
+- [PlayDailyNow](https://playdailynow.com/) - Ten original daily puzzles, from rarest-answer trivia and brand colour matching to a physics balancing game, with a 21-day archive.
 - 💰 [Pokequizz](https://pokequizz.com/en/) - 19 daily Pokémon games, from a Pokédle and a 3 x 3 grid to The Chain and Hidden Power, plus a ranked duel mode and collectible mascots.
 - [Puzzle Fern](https://puzzlefern.com/) - Two dozen logic and word puzzles such as nonograms, sudoku, kakuro and lights out, with daily boards and progress saved in the browser.
 - [Puzzmallow](https://puzzmallow.com/) - Several original daily logic and word puzzles with a clean, ad-free interface.

@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 415,
+    "games": 416,
     "categories": 18,
     "reddit": 21
   },
@@ -3961,6 +3961,15 @@
         "nyt",
         "paywalled"
       ]
+    },
+    {
+      "id": "playdailynow",
+      "name": "PlayDailyNow",
+      "url": "https://playdailynow.com/",
+      "category": "hubs",
+      "platform": "web",
+      "description": "Ten original daily puzzles, from rarest-answer trivia and brand colour matching to a physics balancing game, with a 21-day archive.",
+      "tags": []
     },
     {
       "id": "pokequizz",
