@@ -1675,6 +1675,23 @@
     },
     {
       "rank": 29,
+      "login": "molimao",
+      "avatar": "https://avatars.githubusercontent.com/u/47518904?v=4",
+      "url": "https://github.com/molimao",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add TrioNine to word-connections",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/291",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 29,
       "login": "sherotree",
       "avatar": "https://avatars.githubusercontent.com/u/30014895?v=4",
       "url": "https://github.com/sherotree",
@@ -3239,6 +3256,16 @@
       "userId": 7296192,
       "added": [
         "Dramillion"
+      ]
+    },
+    "291": {
+      "number": 291,
+      "title": "Add TrioNine to word-connections",
+      "merged": "2026-12-28",
+      "login": "molimao",
+      "userId": 47518904,
+      "added": [
+        "TrioNine"
       ]
     },
     "323": {

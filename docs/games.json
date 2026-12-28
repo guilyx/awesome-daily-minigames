@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 393,
+    "games": 394,
     "categories": 18,
     "reddit": 21
   },
@@ -586,6 +586,15 @@
       "category": "word-connections",
       "platform": "web",
       "description": "The Atlantic's stacking word game, where each answer feeds the next.",
+      "tags": []
+    },
+    {
+      "id": "trionine",
+      "name": "TrioNine",
+      "url": "https://trionine.day/",
+      "category": "word-connections",
+      "platform": "web",
+      "description": "Sort nine words into three connected groups of three, with four mistakes allowed on each daily board.",
       "tags": []
     },
     {
