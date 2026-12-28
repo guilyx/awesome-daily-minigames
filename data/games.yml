@@ -366,6 +366,13 @@
   platform: web
   description: Travel between two words in as few semantic hops as possible.
 
+- name: WordJump
+  url: https://wordjump.fun/
+  category: word-connections
+  platform: web
+  description: "A free daily word ladder: change one letter at a time to climb from a start word to a target word."
+  tags: [unlimited]
+
 - name: WordWeb
   url: https://blendletan.github.io/WordWeb/
   category: word-connections
@@ -769,12 +776,6 @@
   description: Light cells that wake their neighbours on set beats so the day's bells ring on time, adding four notes to a weekly song.
   tags: [paywalled]
 
-- name: Alembic
-  url: https://goblinarcade.com/play/alembic
-  category: logic
-  platform: web
-  description: Combine Fire, Water, Earth and Air to reach the day's target element in as few brews as possible, with par for Gold.
-
 - name: ArrowGame
   url: https://arrowgame.app/
   category: logic
@@ -897,7 +898,7 @@
   url: https://features.games/
   category: logic
   platform: web
-  description: Drag dots until no lines cross on eight shared daily untangling boards, with frozen, fused and linked dot twists.
+  description: Drag dots until no lines cross on six shared daily untangling boards, with frozen, fused and linked dot twists.
   tags: [paywalled]
 
 - name: Fibs' Laser Chase
@@ -918,17 +919,17 @@
   platform: web
   description: Rotate irregular pieces until they tile the board exactly.
 
-- name: Goblin Maze
-  url: https://goblinarcade.com/play/goblin-maze
-  category: logic
-  platform: web
-  description: Steer a ball through the day's shared maze to grab the key and reach the exit, scored against the shortest route.
-
 - name: Grandma's Knitting
   url: https://lieofsight.com/knit
   category: logic
   platform: web
   description: "A nonogram knitted in yarn: fill runs of squares to match each row and column's numbers until the picture appears."
+
+- name: Gumivoo
+  url: https://dlecentral.com/play/gumivoo
+  category: logic
+  platform: web
+  description: Cut a jelly polyomino into two pieces and reassemble them into a perfect square without rotating across three daily rounds.
 
 - name: Gummy Snap
   url: https://blockpuzzletorture.space/gummy-snap
@@ -1380,6 +1381,13 @@
   description: A community-run continuation of Heardle after Spotify shut the original down.
   tags: [audio]
 
+- name: Key Signature Game
+  url: https://copysprig.com/key-signature-game/
+  category: music
+  platform: web
+  description: Read eight notes on a treble staff and use each key signature to decide whether the circled note is flat, natural or sharp.
+  tags: [unlimited, audio]
+
 - name: Kpopillion
   url: https://kpopillion.io/
   category: music
@@ -1557,6 +1565,12 @@
   platform: web
   description: Guess the film from a drip-feed of plot keywords, cheapest clues first.
 
+- name: Spoilers Ahead
+  url: https://dlecentral.com/play/spoilers-ahead
+  category: movies-tv
+  platform: web
+  description: Reveal hidden words from a famous movie plot step by step and identify the film within six guesses.
+
 # ---------------------------------------------------------------------- sports
 - name: Immaculate Grid
   url: https://www.sports-reference.com/immaculate-grid/
@@ -1584,6 +1598,12 @@
   platform: web
   description: The Athletic's sports-only take on Connections.
   tags: [nyt]
+
+- name: CourtCut Daily
+  url: https://dlecentral.com/play/courtcut-daily
+  category: sports
+  platform: web
+  description: Pick four basketball legends to keep and cut four from a daily themed eight-player room to hit the GM target.
 
 - name: Daily Walkoff
   url: https://www.dailywalkoff.com/
@@ -1616,6 +1636,13 @@
   category: sports
   platform: web
   description: The grid applied to world football, powered by FBref data.
+
+- name: Krillion UFC
+  url: https://krillionufc.org/
+  category: sports
+  platform: web
+  description: Name an MMA fighter for each of seven daily clues within 30 seconds and score more for rarer correct answers.
+  tags: [unlimited]
 
 - name: Longshot Game
   url: https://longshotgame.net/
@@ -1825,6 +1852,12 @@
   description: Name books, authors, characters, and fantasy or romance series across seven timed daily prompts, where rarer correct answers score more.
   tags: [unlimited]
 
+- name: Chainlet
+  url: https://chainlet.online
+  category: trivia
+  platform: web
+  description: Answer five daily category prompts in a chain, where each answer must start with the last letter of the previous one and rarer answers score higher.
+
 - name: Clocked
   url: https://playclocked.com/
   category: trivia
@@ -1974,6 +2007,18 @@
   platform: web
   description: The Washington Post's daily news quiz.
 
+- name: Otterhop — The Daily Skip
+  url: https://otterhopgame.com/
+  category: trivia
+  platform: web
+  description: Type the longest valid answer in 7 timed daily rounds to skip your stone across the river, with forgiving fuzzy spelling and 5 topic packs.
+
+- name: Pagedle
+  url: https://pagedle.app
+  category: trivia
+  platform: web
+  description: Read a passage from a classic book and flip through an animated open book to guess the title or pinpoint the exact page.
+
 - name: PuzzleBlip
   url: https://puzzleblip.com/krillion/daily-challenge
   category: trivia
@@ -2031,6 +2076,13 @@
   platform: web
   description: Seven trivia prompts at 25 seconds each, where rarer correct answers launch your pixel rocket farther into space.
   tags: [paywalled]
+
+- name: Squingo
+  url: https://playdlegames.com/play/squingo
+  category: trivia
+  platform: web
+  description: Answer nine category prompts on a 3x3 board to complete daily word and trivia Bingo lines.
+  tags: [unlimited]
 
 - name: Thrice
   url: https://thrice.geekswhodrink.com/
@@ -2142,6 +2194,12 @@
   platform: web
   description: Study five shapes for three seconds each, then redraw each one from memory as a single continuous line.
 
+- name: Feli's Trail
+  url: https://echoes-of-velora.kitchen-build.workers.dev/en/trail/
+  category: visual
+  platform: web
+  description: Memorise a paw print's spot on a 1926 rooftop, then find the same spot in a picture of that roof two centuries later.
+
 - name: Fermi Game
   url: https://fermigame.fun/
   category: visual
@@ -2185,11 +2243,29 @@
   platform: web
   description: Find a blank 3D figure camouflaged somewhere in the daily photo, scored on how fast and in how few clicks you spot it.
 
+- name: Paint Swirl Game
+  url: https://paintswirlgames.com/
+  category: visual
+  platform: web
+  description: Pour five paints, swirl them together and match three new target colours every day.
+
 - name: Picsey
   url: https://picsey.io/
   category: visual
   platform: web
   description: Identify an image from a handful of colour-sampled pixels.
+
+- name: Plain Game
+  url: https://plaingame.fun/
+  category: visual
+  platform: web
+  description: Seven daily rounds of naming things close to a target number or estimating everyday facts; an independent edition of Plain.
+
+- name: Play Color by Number
+  url: https://playcolorbynumber.com/
+  category: visual
+  platform: web
+  description: Fill in a shared daily color-by-number plate, drawn in either pixel or smooth vector style.
 
 - name: Play Color Guesser
   url: https://playcolorguesser.com/
@@ -2244,11 +2320,23 @@
   description: Resize real-world objects against a known reference over five daily rounds, then see the true measurement and how close you got.
   tags: [unlimited]
 
+- name: Slicepar
+  url: https://gameseachday.com/slicepar
+  category: visual
+  platform: web
+  description: Cut everyday shapes with straight lines to split them as evenly as you can, with the percentages hidden until you let go.
+
 - name: Spot the Differences
   url: https://www.spot-differences.com/
   category: visual
   platform: web
   description: A new pair of near-identical images every day.
+
+- name: Toon Tone
+  url: https://toontone.io/
+  category: visual
+  platform: web
+  description: Guess the exact colour of a daily cartoon, anime or superhero character from memory, dialling it in with HSB sliders.
 
 - name: Triptych
   url: https://triptychgame.app/
@@ -2588,6 +2676,13 @@
   platform: web
   description: Ten original daily puzzles, from rarest-answer trivia and brand colour matching to a physics balancing game, with a 21-day archive.
 
+- name: Playmixy
+  url: https://playmixy.com/
+  category: hubs
+  platform: web
+  description: Answer daily trivia prompts with rare or popular answers, or pin a country that fits the day's map clue.
+  tags: [unlimited]
+
 - name: Pokequizz
   url: https://pokequizz.com/en/
   category: hubs
@@ -2614,6 +2709,12 @@
   platform: web
   description: A dozen well-crafted dailies with genuinely good design; several are free, the rest are subscriber-only.
   tags: [paywalled]
+
+- name: Silly Bakery
+  url: https://sillybakery.com/
+  category: hubs
+  platform: web
+  description: Five daily mini-games, from naming songs off short clips to estimating sizes and dropping map pins, each awarding a collectible card.
 
 - name: Simple Games Today
   url: https://simplegamestoday.com/
