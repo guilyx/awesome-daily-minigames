@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **401 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **402 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -484,6 +484,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - 💰 [GOLFBOT](https://golfbot.finnstergram.com/) - Putt three small holes a day where every gate moves one step each time you take a stroke.
 - [Jigsy](https://jigsy.app/) - A daily jigsaw puzzle sized to be finished in a coffee break.
 - [Kinda Hard Golf](https://kindahardgolf.com/) - A physics-golf daily that lives up to its name.
+- 💰 [Mergesaw](https://mergesaw.com/) - Swap tiles to rebuild the daily picture against the clock, moving correctly joined pieces as a single group.
 - [Mini Golf](https://golf.dayplaygames.com/) - Putt one hole from each of nine courses in the shared daily round, or trade shots with a friend in a live six-hole duel.
 - [Minigolfle](https://minigolfle.com/) - Nine holes of daily minigolf with a shareable scorecard.
 - 🟠 [pick_a_partridge](https://www.reddit.com/r/pick_a_partridge/) - A daily memory game where you track the partridge through the shuffle.

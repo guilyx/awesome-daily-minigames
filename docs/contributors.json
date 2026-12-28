@@ -1763,6 +1763,23 @@
     },
     {
       "rank": 31,
+      "login": "princehuang",
+      "avatar": "https://avatars.githubusercontent.com/u/11406914?v=4",
+      "url": "https://github.com/princehuang",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Mergesaw to Arcade & Skill",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/310",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 31,
       "login": "sherotree",
       "avatar": "https://avatars.githubusercontent.com/u/30014895?v=4",
       "url": "https://github.com/sherotree",
@@ -3407,6 +3424,16 @@
       "userId": 270022983,
       "added": [
         "Vennett Daily Cryptic"
+      ]
+    },
+    "310": {
+      "number": 310,
+      "title": "Add Mergesaw to Arcade & Skill",
+      "merged": "2026-12-28",
+      "login": "princehuang",
+      "userId": 11406914,
+      "added": [
+        "Mergesaw"
       ]
     },
     "323": {
