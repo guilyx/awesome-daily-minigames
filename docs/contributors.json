@@ -1695,6 +1695,23 @@
     },
     {
       "rank": 31,
+      "login": "blackravenai",
+      "avatar": "https://avatars.githubusercontent.com/u/251829521?v=4",
+      "url": "https://github.com/blackravenai",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Morse Relay to Music & Audio",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/259",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 31,
       "login": "carrabre",
       "avatar": "https://avatars.githubusercontent.com/u/40183833?v=4",
       "url": "https://github.com/carrabre",
@@ -3359,6 +3376,17 @@
       "userId": 7296192,
       "added": [
         "Blitzillion"
+      ]
+    },
+    "263": {
+      "number": 263,
+      "title": "Add Morse Relay to Music & Audio",
+      "merged": "2026-12-28",
+      "login": "blackravenai",
+      "issue": 259,
+      "userId": 251829521,
+      "added": [
+        "Morse Relay"
       ]
     },
     "265": {
