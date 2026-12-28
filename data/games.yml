@@ -2015,6 +2015,12 @@
   description: A daily 7-prompt rare-answer trivia game where obscure valid answers drill deeper toward Earth's core, with unlimited themed and reverse modes.
   tags: [unlimited]
 
+- name: Pagedle
+  url: https://pagedle.app
+  category: trivia
+  platform: web
+  description: Read a passage from a classic book and flip through an animated open book to guess the title or pinpoint the exact page.
+
 - name: Quorbit
   url: https://iquorbit.com/
   category: trivia
