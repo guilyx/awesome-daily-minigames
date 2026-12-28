@@ -31,6 +31,8 @@ const FONTS = path.join(ROOT, 'scripts', 'cards', 'fonts')
 
 export const SITE = 'https://guilyx.github.io/awesome-daily-minigames/'
 const REPO_URL = 'https://github.com/guilyx/awesome-daily-minigames'
+// The maintainer on X: shares end with "via @…" so they see every one.
+export const X_HANDLE = 'rangonomics'
 const SUGGEST_URL = `${REPO_URL}/issues/new/choose`
 
 const STRICT = process.argv.includes('--strict')
@@ -126,7 +128,7 @@ export function shareLinks(card) {
   const url = pageUrl(card)
   const text = shareText(card)
   return {
-    x: `https://x.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`,
+    x: `https://x.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}&via=${X_HANDLE}&related=${X_HANDLE}`,
     linkedin: `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`,
     bluesky: `https://bsky.app/intent/compose?text=${encodeURIComponent(`${text} ${url}`)}`,
   }
@@ -359,6 +361,7 @@ export function sharePage(card, version) {
     <meta property="og:image:height" content="${H}" />
     <meta property="og:image:alt" content="${esc(alt)}" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@${X_HANDLE}" />
     <meta name="twitter:title" content="${esc(title)}" />
     <meta name="twitter:description" content="${esc(description)}" />
     <meta name="twitter:image" content="${esc(image)}" />
