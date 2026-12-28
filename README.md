@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **395 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **396 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -507,7 +507,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 
 > Publishers and collections that ship several fresh puzzles every day.
 
-- 💰 [Puzzmo](https://www.puzzmo.com/) - A dozen well-crafted dailies with genuinely good design; several are free, the rest are subscriber-only.
+- [GuessiLoop](https://guessiloop.com/) - Free no-login arcade hub combining daily 1,000-point challenges and unlimited practice modes for rare-answer trivia, perception, and word games.
 - [BrainiLab Daily](https://brainilabgames.com/daily-quiz/) - One shared main game a day that rotates between a mixed-knowledge quiz, a word game and a number puzzle, plus an optional extra.
 - [Britannica Games](https://www.britannica.com/games) - Revealed, Tightrope, Octordle and a rotating set of knowledge dailies.
 - [Coffee First Games](https://coffeefirst.games/) - A small indie studio shipping several short, polished dailies.
@@ -524,6 +524,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - 💰 [Pokequizz](https://pokequizz.com/en/) - 19 daily Pokémon games, from a Pokédle and a 3 x 3 grid to The Chain and Hidden Power, plus a ranked duel mode and collectible mascots.
 - [Puzzle Fern](https://puzzlefern.com/) - Two dozen logic and word puzzles such as nonograms, sudoku, kakuro and lights out, with daily boards and progress saved in the browser.
 - [Puzzmallow](https://puzzmallow.com/) - Several original daily logic and word puzzles with a clean, ad-free interface.
+- 💰 [Puzzmo](https://www.puzzmo.com/) - A dozen well-crafted dailies with genuinely good design; several are free, the rest are subscriber-only.
 - [Simple Games Today](https://simplegamestoday.com/) - Twelve short original dailies, from a word ladder and a 5x5 crossword to 6x6 sudoku and a history timeline.
 - [TED Games](https://www.ted.com/games) - TED's free daily word and knowledge puzzles.
 - [Thinky Dailies](https://thinkygames.com/dailies/today/) - An aggregator that pulls together the day's puzzles from dozens of indie thinky games.

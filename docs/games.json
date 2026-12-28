@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 395,
+    "games": 396,
     "categories": 18,
     "reddit": 21
   },
@@ -3649,14 +3649,14 @@
       "tags": []
     },
     {
-      "id": "puzzmo",
-      "name": "Puzzmo",
-      "url": "https://www.puzzmo.com/",
+      "id": "guessiloop",
+      "name": "GuessiLoop",
+      "url": "https://guessiloop.com/",
       "category": "hubs",
       "platform": "web",
-      "description": "A dozen well-crafted dailies with genuinely good design; several are free, the rest are subscriber-only.",
+      "description": "Free no-login arcade hub combining daily 1,000-point challenges and unlimited practice modes for rare-answer trivia, perception, and word games.",
       "tags": [
-        "paywalled"
+        "unlimited"
       ]
     },
     {
@@ -3811,6 +3811,17 @@
       "platform": "web",
       "description": "Several original daily logic and word puzzles with a clean, ad-free interface.",
       "tags": []
+    },
+    {
+      "id": "puzzmo",
+      "name": "Puzzmo",
+      "url": "https://www.puzzmo.com/",
+      "category": "hubs",
+      "platform": "web",
+      "description": "A dozen well-crafted dailies with genuinely good design; several are free, the rest are subscriber-only.",
+      "tags": [
+        "paywalled"
+      ]
     },
     {
       "id": "simple-games-today",

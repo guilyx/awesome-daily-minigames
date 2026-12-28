@@ -2359,13 +2359,6 @@
   description: Free no-login arcade hub combining daily 1,000-point challenges and unlimited practice modes for rare-answer trivia, perception, and word games.
   tags: [unlimited]
 
-- name: Puzzmo
-  url: https://www.puzzmo.com/
-  category: hubs
-  platform: web
-  description: A dozen well-crafted dailies with genuinely good design; several are free, the rest are subscriber-only.
-  tags: [paywalled]
-
 - name: BrainiLab Daily
   url: https://brainilabgames.com/daily-quiz/
   category: hubs
@@ -2465,6 +2458,13 @@
   category: hubs
   platform: web
   description: Several original daily logic and word puzzles with a clean, ad-free interface.
+
+- name: Puzzmo
+  url: https://www.puzzmo.com/
+  category: hubs
+  platform: web
+  description: A dozen well-crafted dailies with genuinely good design; several are free, the rest are subscriber-only.
+  tags: [paywalled]
 
 - name: Simple Games Today
   url: https://simplegamestoday.com/
