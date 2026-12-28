@@ -1533,6 +1533,23 @@
         }
       ],
       "entries": 1
+    },
+    {
+      "rank": 26,
+      "login": "kurolabdev",
+      "avatar": "https://avatars.githubusercontent.com/u/360036221?v=4",
+      "url": "https://github.com/kurolabdev",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add PuzzleBlip (daily rare-answer trivia)",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/212",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
     }
   ],
   "pulls": {
@@ -2703,6 +2720,16 @@
       "userId": 8666861,
       "added": [
         "WordSearchClub Daily"
+      ]
+    },
+    "212": {
+      "number": 212,
+      "title": "Add PuzzleBlip (daily rare-answer trivia)",
+      "merged": "2026-12-28",
+      "login": "kurolabdev",
+      "userId": 360036221,
+      "added": [
+        "PuzzleBlip"
       ]
     },
     "214": {

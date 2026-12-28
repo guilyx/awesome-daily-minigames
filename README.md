@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **378 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **379 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -390,6 +390,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Noillirk (Puffer Party edition)](https://pufferparty.org/noillirk/) - Guess the most familiar valid answer for each of seven categories on a shared daily board.
 - [Oh My Stars](https://astroblurbs.work/games/ohmystars) - Guess a featured celebrity's Sun, Moon and Rising signs in a daily astrology puzzle.
 - [On the Record](https://www.washingtonpost.com/news-quiz) - The Washington Post's daily news quiz.
+- [PuzzleBlip](https://puzzleblip.com/krillion/daily-challenge) - A daily 7-prompt rare-answer trivia game where obscure valid answers drill deeper toward Earth's core, with unlimited themed and reverse modes.
 - [Quorbit](https://iquorbit.com/) - Eight daily trivia questions, with a separate Rings connections puzzle.
 - [Rankle](https://www.rankle.app/) - Put five things in the correct order — by size, date, price or whatever the day demands.
 - [Rare Answer Games](https://rareanswergames.wiki/) - Answer seven daily open-ended prompts in 25 seconds each and score higher for rarer valid answers on a 7,000-meter depth scale.
