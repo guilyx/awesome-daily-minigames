@@ -1780,6 +1780,23 @@
     },
     {
       "rank": 31,
+      "login": "ip520011",
+      "avatar": "https://avatars.githubusercontent.com/u/40999593?v=4",
+      "url": "https://github.com/ip520011",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Linklit to Word Association & Connections",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/302",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 31,
       "login": "kurolabdev",
       "avatar": "https://avatars.githubusercontent.com/u/360036221?v=4",
       "url": "https://github.com/kurolabdev",
@@ -3710,6 +3727,17 @@
       "userId": 270022983,
       "added": [
         "Vennett Daily Cryptic"
+      ]
+    },
+    "303": {
+      "number": 303,
+      "title": "Add Linklit to Word Association & Connections",
+      "merged": "2026-12-28",
+      "login": "ip520011",
+      "issue": 302,
+      "userId": 40999593,
+      "added": [
+        "Linklit"
       ]
     },
     "310": {
