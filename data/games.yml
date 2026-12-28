@@ -341,6 +341,12 @@
   platform: web
   description: Connect the day's words by changing one letter at a time while using as few words as possible.
 
+- name: TrioNine
+  url: https://trionine.day/
+  category: word-connections
+  platform: web
+  description: Sort nine words into three connected groups of three, with four mistakes allowed on each daily board.
+
 # ------------------------------------------------------------------ crosswords
 - name: The Mini Crossword
   url: https://www.nytimes.com/crosswords/game/mini
