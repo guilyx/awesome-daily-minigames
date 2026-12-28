@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 418,
+    "games": 419,
     "categories": 18,
     "reddit": 21
   },
@@ -3789,6 +3789,15 @@
       "category": "board-card",
       "platform": "web",
       "description": "A single-player chess roguelike where capturing a piece turns you into it.",
+      "tags": []
+    },
+    {
+      "id": "kamea-daily-master",
+      "name": "Kamea Daily Master",
+      "url": "https://retroarcade.ai/kamea/puzzles",
+      "category": "board-card",
+      "platform": "web",
+      "description": "Force a win in three turns by jumping or sliding pieces whose moves change with the colour of the tile they land on.",
       "tags": []
     },
     {

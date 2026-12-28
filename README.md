@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **418 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **419 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -517,6 +517,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Chessle](https://jackli.gg/chessle/) - Guess the chess opening from its move sequence with green and yellow feedback.
 - [Codenames Daily](https://codenames.game/daily/en) - A solo daily board of Codenames where you play the guesser against fixed clues.
 - [Echo Chess](https://echochess.com/) - A single-player chess roguelike where capturing a piece turns you into it.
+- [Kamea Daily Master](https://retroarcade.ai/kamea/puzzles) - Force a win in three turns by jumping or sliding pieces whose moves change with the colour of the tile they land on.
 - [Lichess Daily Puzzle](https://lichess.org/training/daily) - The same idea, fully free and fully open source.
 - [Mahjong Handle](https://mahjong-handle.update.sh/) - Wordle for riichi mahjong hands.
 - [Pile-Up Poker](https://www.puzzmo.com/play/pile-up-poker) - Build the highest-scoring poker grid from a fixed daily deal.

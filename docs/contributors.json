@@ -1729,6 +1729,23 @@
     },
     {
       "rank": 31,
+      "login": "bradleymoore1",
+      "avatar": "https://avatars.githubusercontent.com/u/290446223?v=4",
+      "url": "https://github.com/bradleymoore1",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Kamea Daily Master to Board & Card Games",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/314",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 31,
       "login": "carrabre",
       "avatar": "https://avatars.githubusercontent.com/u/40183833?v=4",
       "url": "https://github.com/carrabre",
@@ -3880,6 +3897,17 @@
       "userId": 310126244,
       "added": [
         "KrillDive – Guess the Game"
+      ]
+    },
+    "319": {
+      "number": 319,
+      "title": "Add Kamea Daily Master to Board & Card Games",
+      "merged": "2026-12-28",
+      "login": "bradleymoore1",
+      "issue": 314,
+      "userId": 290446223,
+      "added": [
+        "Kamea Daily Master"
       ]
     },
     "323": {
