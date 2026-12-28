@@ -1848,6 +1848,23 @@
     },
     {
       "rank": 31,
+      "login": "savithherath-jpg",
+      "avatar": "https://avatars.githubusercontent.com/u/291678656?v=4",
+      "url": "https://github.com/savithherath-jpg",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Roam to Visual & Estimation",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/246",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 31,
       "login": "sherotree",
       "avatar": "https://avatars.githubusercontent.com/u/30014895?v=4",
       "url": "https://github.com/sherotree",
@@ -3233,6 +3250,17 @@
       "userId": 455960,
       "added": [
         "Hence"
+      ]
+    },
+    "247": {
+      "number": 247,
+      "title": "Add Roam to Visual & Estimation",
+      "merged": "2026-12-28",
+      "login": "savithherath-jpg",
+      "issue": 246,
+      "userId": 291678656,
+      "added": [
+        "Roam"
       ]
     },
     "251": {
