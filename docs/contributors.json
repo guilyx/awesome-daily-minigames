@@ -1,6 +1,6 @@
 {
   "repository": "guilyx/awesome-daily-minigames",
-  "updated": "2026-12-23",
+  "updated": "2026-12-28",
   "maintainers": [
     "guilyx"
   ],
@@ -2878,6 +2878,12 @@
       "added": [
         "DraftBlind"
       ]
+    },
+    "323": {
+      "number": 323,
+      "title": "Add shareable contributor cards",
+      "merged": "2026-12-28",
+      "login": null
     }
   }
 }
