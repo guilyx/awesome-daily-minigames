@@ -2298,6 +2298,23 @@
     },
     {
       "rank": 33,
+      "login": "slideology",
+      "avatar": "https://avatars.githubusercontent.com/u/178159355?v=4",
+      "url": "https://github.com/slideology",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Clamber Game to Trivia & Knowledge",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/207",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 33,
       "login": "Tapwaterdata",
       "avatar": "https://avatars.githubusercontent.com/u/302544441?v=4",
       "url": "https://github.com/Tapwaterdata",
@@ -4430,6 +4447,17 @@
       "userId": 7698256,
       "added": [
         "SongSlice"
+      ]
+    },
+    "331": {
+      "number": 331,
+      "title": "Add Clamber Game to Trivia & Knowledge",
+      "merged": "2026-12-28",
+      "login": "slideology",
+      "issue": 207,
+      "userId": 178159355,
+      "added": [
+        "Clamber Game"
       ]
     }
   }
