@@ -2395,6 +2395,12 @@
   platform: web
   description: Identify the bird of the day from photographs and range clues.
 
+- name: Build a Beast
+  url: https://buildabeast.io/
+  category: science-nature
+  platform: web
+  description: Take one body part from each of six real animals, then see how much health your beast has left after it fights the monster of the day.
+
 - name: Chemdle
   url: https://www.chemdle.com/
   category: science-nature
