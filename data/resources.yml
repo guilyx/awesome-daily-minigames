@@ -70,6 +70,9 @@
     - name: Dle Games
       url: https://dlegames.io/
       description: Free catalog of 86+ Wordle-like daily and unlimited puzzles with favorites and My Daily tracking.
+    - name: SameRound
+      url: https://sameroundgames.com/same-daily-challenge/
+      description: Find games where friends get the same daily puzzle and check reset times and guest access before playing.
 
 - id: communities
   title: Communities
