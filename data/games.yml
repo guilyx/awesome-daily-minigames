@@ -335,6 +335,13 @@
   platform: web
   description: Travel between two words in as few semantic hops as possible.
 
+- name: WordJump
+  url: https://wordjump.fun/
+  category: word-connections
+  platform: web
+  description: "A free daily word ladder: change one letter at a time to climb from a start word to a target word."
+  tags: [unlimited]
+
 - name: WordWeb
   url: https://blendletan.github.io/WordWeb/
   category: word-connections
@@ -720,12 +727,6 @@
   description: Light cells that wake their neighbours on set beats so the day's bells ring on time, adding four notes to a weekly song.
   tags: [paywalled]
 
-- name: Alembic
-  url: https://goblinarcade.com/play/alembic
-  category: logic
-  platform: web
-  description: Combine Fire, Water, Earth and Air to reach the day's target element in as few brews as possible, with par for Gold.
-
 - name: ArrowGame
   url: https://arrowgame.app/
   category: logic
@@ -829,7 +830,7 @@
   url: https://features.games/
   category: logic
   platform: web
-  description: Drag dots until no lines cross on eight shared daily untangling boards, with frozen, fused and linked dot twists.
+  description: Drag dots until no lines cross on six shared daily untangling boards, with frozen, fused and linked dot twists.
   tags: [paywalled]
 
 - name: Fibs' Laser Chase
@@ -850,17 +851,17 @@
   platform: web
   description: Rotate irregular pieces until they tile the board exactly.
 
-- name: Goblin Maze
-  url: https://goblinarcade.com/play/goblin-maze
-  category: logic
-  platform: web
-  description: Steer a ball through the day's shared maze to grab the key and reach the exit, scored against the shortest route.
-
 - name: Grandma's Knitting
   url: https://lieofsight.com/knit
   category: logic
   platform: web
   description: "A nonogram knitted in yarn: fill runs of squares to match each row and column's numbers until the picture appears."
+
+- name: Gumivoo
+  url: https://dlecentral.com/play/gumivoo
+  category: logic
+  platform: web
+  description: Cut a jelly polyomino into two pieces and reassemble them into a perfect square without rotating across three daily rounds.
 
 - name: Hence
   url: https://hencegame.com
@@ -868,12 +869,6 @@
   platform: web
   description: Deduce where each picture belongs on a daily logic grid, with every puzzle solvable by pure deduction and no guessing ever needed.
   tags: [multiplayer]
-
-- name: Gumivoo
-  url: https://dlecentral.com/play/gumivoo
-  category: logic
-  platform: web
-  description: Cut a jelly polyomino into two pieces and reassemble them into a perfect square without rotating across three daily rounds.
 
 - name: Ink Side Down
   url: https://arkai.win/games/ink-side-down/
@@ -1902,18 +1897,6 @@
   platform: web
   description: Estimate the angle in degrees, with warmer and colder feedback.
 
-- name: Plain Game
-  url: https://plaingame.fun/
-  category: visual
-  platform: web
-  description: Seven daily rounds of naming things close to a target number or estimating everyday facts; an independent edition of Plain.
-
-- name: Plain Game
-  url: https://plaingame.fun/
-  category: visual
-  platform: web
-  description: Seven daily rounds of naming things close to a target number or estimating everyday facts; an independent edition of Plain.
-
 - name: Ballpark
   url: https://ballparkdaily.com/
   category: visual
@@ -2017,17 +2000,29 @@
   platform: web
   description: Find a blank 3D figure camouflaged somewhere in the daily photo, scored on how fast and in how few clicks you spot it.
 
+- name: Paint Swirl Game
+  url: https://paintswirlgames.com/
+  category: visual
+  platform: web
+  description: Pour five paints, swirl them together and match three new target colours every day.
+
 - name: Picsey
   url: https://picsey.io/
   category: visual
   platform: web
   description: Identify an image from a handful of colour-sampled pixels.
 
+- name: Plain Game
+  url: https://plaingame.fun/
+  category: visual
+  platform: web
+  description: Seven daily rounds of naming things close to a target number or estimating everyday facts; an independent edition of Plain.
+
 - name: Play Color by Number
   url: https://playcolorbynumber.com/
   category: visual
   platform: web
-  description: A daily UTC color-by-number plate rendered in pixel or smooth vector modes, plus a free archive of 66 plates with zero signup or ads.
+  description: Fill in a shared daily color-by-number plate, drawn in either pixel or smooth vector style.
 
 - name: Play Color Guesser
   url: https://playcolorguesser.com/
@@ -2073,6 +2068,12 @@
   category: visual
   platform: web
   description: A new pair of near-identical images every day.
+
+- name: Toon Tone
+  url: https://toontone.io/
+  category: visual
+  platform: web
+  description: Guess the exact colour of a daily cartoon, anime or superhero character from memory, dialling it in with HSB sliders.
 
 - name: Triptych
   url: https://triptychgame.app/
@@ -2436,10 +2437,3 @@
   category: hubs
   platform: web
   description: Five shared daily puzzles covering word swaps, word connections, semantic clue hunting, chess-style challenges and illustrated logic.
-
-- name: WordJump
-  url: https://wordjump.fun/
-  category: word-connections
-  platform: web
-  description: A free daily word ladder: change one letter at a time to climb from a start word to a target word.
-  tags: [unlimited]

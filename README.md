@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **381 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **388 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -105,6 +105,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Stacks](https://www.theatlantic.com/games/stacks/) - The Atlantic's stacking word game, where each answer feeds the next.
 - [Weaver](https://weavergame.org/) - Classic word ladder — change one letter at a time to get from the start word to the end word.
 - [word.golf](https://word.golf/) - Travel between two words in as few semantic hops as possible.
+- [WordJump](https://wordjump.fun/) - A free daily word ladder: change one letter at a time to climb from a start word to a target word.
 - [WordWeb](https://blendletan.github.io/WordWeb/) - Connect the day's words by changing one letter at a time while using as few words as possible.
 
 ## ✏️ Crosswords & Clue Grids
@@ -187,7 +188,6 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 
 - [Rulebreaker](https://bludle.com/rulebreaker/) - Tune and reorder cipher transformations until the daily encrypted phrase becomes readable.
 - 💰 [Afterchime Daily](https://afterchime.com/daily) - Light cells that wake their neighbours on set beats so the day's bells ring on time, adding four notes to a weekly song.
-- [Alembic](https://goblinarcade.com/play/alembic) - Combine Fire, Water, Earth and Air to reach the day's target element in as few brews as possible, with par for Gold.
 - [ArrowGame](https://arrowgame.app/) - Tap arrows off the board only once their exit path is clear, with a shared daily Boss puzzle alongside a 1,000-level campaign.
 - [Balance Grid](https://playbalancegrid.com/daily/) - Fill a daily 6x6 grid with three Light and three Dark cells per line, no triples and no duplicate lines; each puzzle has exactly one solution.
 - 🟠 [Binarygrid](https://www.reddit.com/r/Binarygrid/) - Binairo-style number logic — fill the grid with two symbols under balance and adjacency rules.
@@ -204,12 +204,12 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Domino Fit](https://dominofit.isotropic.us/) - Pack dominoes into an awkward grid so that the numbers line up correctly.
 - [Dusty's Rounds](https://lieofsight.com/dusty) - Give a robot vacuum a short row of moves that it repeats until every crumb in the room is gone; a bump skips a move.
 - [Enclose Horse](https://enclosehorse.org/) - Place a limited number of fences so the horse cannot reach the edge, enclosing as much meadow as you can.
-- 💰 [features](https://features.games/) - Drag dots until no lines cross on eight shared daily untangling boards, with frozen, fused and linked dot twists.
+- 💰 [features](https://features.games/) - Drag dots until no lines cross on six shared daily untangling boards, with frozen, fused and linked dot twists.
 - [Fibs' Laser Chase](https://lieofsight.com/laser) - Turn small mirrors around a living room to bounce a laser pointer's beam onto the cat.
 - [Figure](https://figure.game/) - Clear a colour grid in a fixed number of moves by chaining matching tiles.
 - [Flipart](https://www.puzzmo.com/play/flip-art) - Rotate irregular pieces until they tile the board exactly.
-- [Goblin Maze](https://goblinarcade.com/play/goblin-maze) - Steer a ball through the day's shared maze to grab the key and reach the exit, scored against the shortest route.
 - [Grandma's Knitting](https://lieofsight.com/knit) - A nonogram knitted in yarn: fill runs of squares to match each row and column's numbers until the picture appears.
+- [Gumivoo](https://dlecentral.com/play/gumivoo) - Cut a jelly polyomino into two pieces and reassemble them into a perfect square without rotating across three daily rounds.
 - [Hence](https://hencegame.com) - Deduce where each picture belongs on a daily logic grid, with every puzzle solvable by pure deduction and no guessing ever needed.
 - [Ink Side Down](https://arkai.win/games/ink-side-down/) - Roll a cube across a grid; the side that's inked prints the square it lands face-down on, and ink may only touch the marked squares.
 - [The Kid's Treasure Map](https://lieofsight.com/treasure) - A no-guess minesweeper on a backyard map where each number counts the treasure around it; flag every one.
@@ -322,6 +322,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Movie Grid](https://moviegrid.io/) - Immaculate Grid for cinema — nine cells, nine films, each matching two constraints.
 - [Moviedle](https://moviedle.xyz/) - An entire film compressed into one second, then two, then four, until you recognise it.
 - [Plotwords](https://plotwords.com/daily) - Guess the film from a drip-feed of plot keywords, cheapest clues first.
+- [Spoilers Ahead](https://dlecentral.com/play/spoilers-ahead) - Reveal hidden words from a famous movie plot step by step and identify the film within six guesses.
 
 ## 🏟️ Sports
 
@@ -330,6 +331,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Immaculate Grid](https://www.sports-reference.com/immaculate-grid/) - Fill a 3x3 grid with players matching each row and column team — the format everything else copied.
 - [Ballometry](https://www.ballometry.com/) - Sketch the hidden part of five real sports stat charts, then see how close your line came to the actual data.
 - [Connections Sports Edition](https://www.nytimes.com/athletic/connections-sports-edition) - The Athletic's sports-only take on Connections.
+- [CourtCut Daily](https://dlecentral.com/play/courtcut-daily) - Pick four basketball legends to keep and cut four from a daily themed eight-player room to hit the GM target.
 - [Daily Walkoff](https://www.dailywalkoff.com/) - A baseball trivia daily built around famous at-bats and box scores.
 - [DraftBlind](https://draftblind.com/) - Draft six hidden-era athletes one by one into five slots and a bench, then compare your simulated season against all 720 lineup permutations.
 - [Football Krillion](https://footballkrillion.net/) - Name players or teams for seven daily World Cup prompts and score more for less obvious correct answers.
@@ -400,6 +402,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [riddl.ing](https://riddl.ing/) - One lateral-thinking riddle a day, with hints if you get stuck.
 - [Shople](https://playshople.com/) - Guess the mystery brand in ten tries; each guess compares headquarters, founding year, industry, revenue and more against the answer.
 - 💰 [Spaceillion](https://spaceillion.com/) - Seven trivia prompts at 25 seconds each, where rarer correct answers launch your pixel rocket farther into space.
+- [Squingo](https://playdlegames.com/play/squingo) - Answer nine category prompts on a 3x3 board to complete daily word and trivia Bingo lines.
 - [Thrice](https://thrice.geekswhodrink.com/) - Three questions, three guesses each, from the people behind Geeks Who Drink pub quizzes.
 - [Tightrope](https://www.britannica.com/quiz/tightrope) - Keep answering correctly to stay on the wire; one slip ends the run.
 - [Uncommon Trivia](https://www.uncommontrivia.com/) - Seven open-ended questions a day, where the most obscure correct answer scores the most points.
@@ -429,8 +432,10 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - 💰 [How expensive?](https://howexpensive.roughly.is/) - Guess what an item cost in a given country and year, then see the official historical price and how far off you were.
 - [How Far Off](https://griffinley.com/margaret-brown/how-far-off.html) - Guess a low-to-high range for one number about a US city in three tries; narrower ranges that still hold the answer score higher.
 - [Meccha Chameleon](https://kmufti.com/chameleon/) - Find a blank 3D figure camouflaged somewhere in the daily photo, scored on how fast and in how few clicks you spot it.
-- [Paint Swirl Game](https://paintswirlgames.com/) - Pour five paints, swirl them together and match three new target colours every day; a free daily colour-mixing puzzle that runs in any browser.
+- [Paint Swirl Game](https://paintswirlgames.com/) - Pour five paints, swirl them together and match three new target colours every day.
 - [Picsey](https://picsey.io/) - Identify an image from a handful of colour-sampled pixels.
+- [Plain Game](https://plaingame.fun/) - Seven daily rounds of naming things close to a target number or estimating everyday facts; an independent edition of Plain.
+- [Play Color by Number](https://playcolorbynumber.com/) - Fill in a shared daily color-by-number plate, drawn in either pixel or smooth vector style.
 - [Play Color Guesser](https://playcolorguesser.com/) - A logo, flag, Pokémon or football crest appears in grey; pick its exact colour from memory within 20 seconds.
 - [Play Higher Lower](https://playhigherlower.com/daily) - Guess which of two real-world numbers is bigger, from box office grosses to country populations, across a shared daily board.
 - [Play Size Comparison](https://playsizecomparison.com/) - Judge the real-world scale of 3D-rendered objects, animals, landmarks and countries across five escalating daily rounds.
@@ -549,6 +554,8 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Listdle](https://listdle.com/) - Category-browsable directory of "-dle" games.
 - [DLE Games](https://dlegames.org/) - Another large directory, useful for finding niche fandom variants.
 - [Dle Games](https://dlegames.io/) - Free catalog of 86+ Wordle-like daily and unlimited puzzles with favorites and My Daily tracking.
+- [SameRound](https://sameroundgames.com/same-daily-challenge/) - Find games where friends get the same daily puzzle and check reset times and guest access before playing.
+- [Games Like Wordle](https://gameslikewordle.org/) - A playable daily five-letter word game plus a curated guide to games like Wordle.
 
 ## 💬 Communities
 
