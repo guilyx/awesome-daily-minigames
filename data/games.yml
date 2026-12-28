@@ -2715,6 +2715,12 @@
   description: A dozen well-crafted dailies with genuinely good design; several are free, the rest are subscriber-only.
   tags: [paywalled]
 
+- name: Silly Bakery
+  url: https://sillybakery.com/
+  category: hubs
+  platform: web
+  description: Five daily mini-games, from naming songs off short clips to estimating sizes and dropping map pins, each awarding a collectible card.
+
 - name: Simple Games Today
   url: https://simplegamestoday.com/
   category: hubs
