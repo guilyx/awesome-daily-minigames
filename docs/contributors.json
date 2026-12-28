@@ -1550,6 +1550,23 @@
         }
       ],
       "entries": 1
+    },
+    {
+      "rank": 26,
+      "login": "wuxianzhiai",
+      "avatar": "https://avatars.githubusercontent.com/u/268595669?v=4",
+      "url": "https://github.com/wuxianzhiai",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add 3Pick2 to Logic & Deduction",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/254",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
     }
   ],
   "pulls": {
@@ -2892,6 +2909,16 @@
       "userId": 137818217,
       "added": [
         "Soulsillion"
+      ]
+    },
+    "254": {
+      "number": 254,
+      "title": "Add 3Pick2 to Logic & Deduction",
+      "merged": "2026-12-28",
+      "login": "wuxianzhiai",
+      "userId": 268595669,
+      "added": [
+        "3Pick2"
       ]
     },
     "256": {

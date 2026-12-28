@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 379,
+    "games": 380,
     "categories": 18,
     "reddit": 21
   },
@@ -2580,6 +2580,15 @@
       "category": "trivia",
       "platform": "web",
       "description": "Test your tastebuds! Discover world cuisines and pinpoint where every dish comes from.",
+      "tags": []
+    },
+    {
+      "id": "3pick2",
+      "name": "3Pick2",
+      "url": "https://3pick2.com/",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Keep two of three daily options, each hiding a catch, then compare your picks with friends.",
       "tags": []
     },
     {
