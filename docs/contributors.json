@@ -2259,6 +2259,23 @@
     },
     {
       "rank": 32,
+      "login": "Tapwaterdata",
+      "avatar": "https://avatars.githubusercontent.com/u/302544441?v=4",
+      "url": "https://github.com/Tapwaterdata",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Price Check by DailyPlay to Visual & Estimation",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/102",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 32,
       "login": "wuxianzhiai",
       "avatar": "https://avatars.githubusercontent.com/u/268595669?v=4",
       "url": "https://github.com/wuxianzhiai",
@@ -4331,6 +4348,17 @@
       "title": "Merge 18 contributions that needed a fix or a conflict resolved",
       "merged": "2026-12-28",
       "login": null
+    },
+    "327": {
+      "number": 327,
+      "title": "Add Price Check by DailyPlay to Visual & Estimation",
+      "merged": "2026-12-28",
+      "login": "Tapwaterdata",
+      "issue": 102,
+      "userId": 302544441,
+      "added": [
+        "Price Check by DailyPlay"
+      ]
     }
   }
 }

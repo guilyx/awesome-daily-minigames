@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **436 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **437 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -478,6 +478,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Play Headcount](https://playheadcount.com/) - Inspect five quirky animated rooms each day and estimate the exact crowd count, with an unlimited practice mode.
 - [Play Higher Lower](https://playhigherlower.com/daily) - Guess which of two real-world numbers is bigger, from box office grosses to country populations, across a shared daily board.
 - [Play Size Comparison](https://playsizecomparison.com/) - Judge the real-world scale of 3D-rendered objects, animals, landmarks and countries across five escalating daily rounds.
+- [Price Check by DailyPlay](https://dailyplay.org/costcodle/) - Guess the historical price of a grocery item in six tries with higher-or-lower clues.
 - [Prompt Duel](https://prompt-duel-delta.vercel.app/?daily) - Describe the day's AI-generated picture in 60 seconds; an image model paints your words and an AI judge scores the match from 0 to 100.
 - [Roam](https://www.roamknight.com/) - Estimate seven real-world numbers a day with one timed guess each, scored by how close you land.
 - [Scrandle](https://scrandle.com/) - Two foods head to head, and you have to call which one packs more calories.

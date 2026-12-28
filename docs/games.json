@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 436,
+    "games": 437,
     "categories": 18,
     "reddit": 21
   },
@@ -3564,6 +3564,17 @@
       "category": "visual",
       "platform": "web",
       "description": "Judge the real-world scale of 3D-rendered objects, animals, landmarks and countries across five escalating daily rounds.",
+      "tags": [
+        "unlimited"
+      ]
+    },
+    {
+      "id": "price-check-by-dailyplay",
+      "name": "Price Check by DailyPlay",
+      "url": "https://dailyplay.org/costcodle/",
+      "category": "visual",
+      "platform": "web",
+      "description": "Guess the historical price of a grocery item in six tries with higher-or-lower clues.",
       "tags": [
         "unlimited"
       ]
