@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 410,
+    "games": 411,
     "categories": 18,
     "reddit": 21
   },
@@ -1542,6 +1542,15 @@
       "category": "logic",
       "platform": "web",
       "description": "Place twelve buildings on a shared 5x5 board, scoring points by planning around terrain and neighbouring buildings.",
+      "tags": []
+    },
+    {
+      "id": "make-room",
+      "name": "Make Room",
+      "url": "https://rigged.today/make-room",
+      "category": "logic",
+      "platform": "web",
+      "description": "Return one blocking item from a ballroom floor plan so enough connected squares open up to fit every guest, across three daily rooms.",
       "tags": []
     },
     {

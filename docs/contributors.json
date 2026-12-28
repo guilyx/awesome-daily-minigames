@@ -1848,6 +1848,23 @@
     },
     {
       "rank": 31,
+      "login": "osidorkin",
+      "avatar": "https://avatars.githubusercontent.com/u/1208732?v=4",
+      "url": "https://github.com/osidorkin",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Make Room to Logic & Deduction",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/273",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 31,
       "login": "petalemedia",
       "avatar": "https://avatars.githubusercontent.com/u/284402287?v=4",
       "url": "https://github.com/petalemedia",
@@ -3485,6 +3502,17 @@
       "userId": 135247998,
       "added": [
         "A Snip of Light Daily"
+      ]
+    },
+    "279": {
+      "number": 279,
+      "title": "Add Make Room to Logic & Deduction",
+      "merged": "2026-12-28",
+      "login": "osidorkin",
+      "issue": 273,
+      "userId": 1208732,
+      "added": [
+        "Make Room"
       ]
     },
     "280": {
