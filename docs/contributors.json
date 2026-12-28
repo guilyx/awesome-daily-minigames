@@ -1831,6 +1831,23 @@
     },
     {
       "rank": 31,
+      "login": "lsustc",
+      "avatar": "https://avatars.githubusercontent.com/u/20509834?v=4",
+      "url": "https://github.com/lsustc",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Tile Zen to Logic & Deduction",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/308",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 31,
       "login": "Lz020316",
       "avatar": "https://avatars.githubusercontent.com/u/62791515?v=4",
       "url": "https://github.com/Lz020316",
@@ -3794,6 +3811,17 @@
       "userId": 371907640,
       "added": [
         "PlayDailyNow"
+      ]
+    },
+    "309": {
+      "number": 309,
+      "title": "Add Tile Zen to Logic & Deduction",
+      "merged": "2026-12-28",
+      "login": "lsustc",
+      "issue": 308,
+      "userId": 20509834,
+      "added": [
+        "Tile Zen"
       ]
     },
     "310": {

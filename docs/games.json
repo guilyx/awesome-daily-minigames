@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 416,
+    "games": 417,
     "categories": 18,
     "reddit": 21
   },
@@ -1778,6 +1778,15 @@
       "category": "logic",
       "platform": "web",
       "description": "Balance suns and moons across a grid under equality and difference constraints.",
+      "tags": []
+    },
+    {
+      "id": "tile-zen",
+      "name": "Tile Zen",
+      "url": "https://tiles.deepfundai.com/",
+      "category": "logic",
+      "platform": "web",
+      "description": "Clear layered tiles into a seven-slot tray in matching triples, with a new solvable pagoda layout each UTC day.",
       "tags": []
     },
     {

@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **416 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **417 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -250,6 +250,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Sundial Strait](https://lz020316.github.io/sundial-strait/#daily) - Sail a ferry along every route exactly once, crossing by day or night as each route's gate demands, and finish at the lighthouse.
 - [Sunset](https://sunset.daily-game.page/) - Find the six sets hidden in the board.
 - [Tango](https://www.linkedin.com/games/tango) - Balance suns and moons across a grid under equality and difference constraints.
+- [Tile Zen](https://tiles.deepfundai.com/) - Clear layered tiles into a seven-slot tray in matching triples, with a new solvable pagoda layout each UTC day.
 - [WitLocked Daily Lock](https://witlocked.com/puzzles/daily-lock) - Search an illustrated story scene for clues and connect them to crack a new escape-room-style lock each day.
 - [Zebra Puzzles](https://www.zebrapuzzles.com/) - The classic "who owns the fish" constraint puzzle, generated fresh each day.
 - [Zip](https://www.linkedin.com/games/zip) - Draw one continuous path that hits every numbered dot in order and fills the board.
