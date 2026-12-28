@@ -554,6 +554,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Listdle](https://listdle.com/) - Category-browsable directory of "-dle" games.
 - [DLE Games](https://dlegames.org/) - Another large directory, useful for finding niche fandom variants.
 - [Dle Games](https://dlegames.io/) - Free catalog of 86+ Wordle-like daily and unlimited puzzles with favorites and My Daily tracking.
+- [Daily List](https://dailylist.games/) - Free daily browser games grouped by estimated play time, with spoiler-free guides.
 
 ## 💬 Communities
 
