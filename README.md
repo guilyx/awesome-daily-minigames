@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **390 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **391 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -344,6 +344,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [NBA Krillion](https://guessnbaplayer.com/play/nba-krillion) - Name NBA players for seven timed daily prompts and score more for less obvious correct answers.
 - [Poeltl](https://poeltl.nbpa.com/) - Eight guesses to find the mystery NBA player, with feedback on team, height, age and number.
 - [Puckdoku](https://www.puckdoku.com/) - The grid for hockey, covering the full history of the NHL.
+- [Tipoff](https://playtipoff.com/) - Three real sports photos a day; guess who is pictured, pin where it was taken on a map and pick the year.
 - [Weddle](https://www.weddlegame.com/) - Wordle rules applied to NFL players — conference, division, position, height and number.
 
 ## 🎮 Video Games

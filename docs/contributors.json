@@ -1607,6 +1607,23 @@
     },
     {
       "rank": 29,
+      "login": "akostas04",
+      "avatar": "https://avatars.githubusercontent.com/u/352138714?v=4",
+      "url": "https://github.com/akostas04",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Tipoff to Sports",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/286",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 29,
       "login": "carrabre",
       "avatar": "https://avatars.githubusercontent.com/u/40183833?v=4",
       "url": "https://github.com/carrabre",
@@ -3192,6 +3209,16 @@
       "added": [
         "GOLFBOT",
         "TONBOT"
+      ]
+    },
+    "286": {
+      "number": 286,
+      "title": "Add Tipoff to Sports",
+      "merged": "2026-12-28",
+      "login": "akostas04",
+      "userId": 352138714,
+      "added": [
+        "Tipoff"
       ]
     },
     "323": {

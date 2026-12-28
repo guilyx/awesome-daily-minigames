@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 390,
+    "games": 391,
     "categories": 18,
     "reddit": 21
   },
@@ -2437,6 +2437,15 @@
       "category": "sports",
       "platform": "web",
       "description": "The grid for hockey, covering the full history of the NHL.",
+      "tags": []
+    },
+    {
+      "id": "tipoff",
+      "name": "Tipoff",
+      "url": "https://playtipoff.com/",
+      "category": "sports",
+      "platform": "web",
+      "description": "Three real sports photos a day; guess who is pictured, pin where it was taken on a map and pick the year.",
       "tags": []
     },
     {
