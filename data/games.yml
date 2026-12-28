@@ -1388,6 +1388,13 @@
   description: Name K-pop groups, idols and songs for seven timed daily prompts, where rarer correct answers score more.
   tags: [unlimited]
 
+- name: Key Signature Game
+  url: https://copysprig.com/key-signature-game/
+  category: music
+  platform: web
+  description: Read eight notes on a treble staff and use each key signature to decide whether the circled note is flat, natural or sharp.
+  tags: [unlimited, audio]
+
 - name: Lyricle
   url: https://www.lyricle.app/
   category: music
