@@ -294,6 +294,28 @@
     },
     {
       "rank": 12,
+      "login": "FinnBots",
+      "avatar": "https://avatars.githubusercontent.com/u/279437293?v=4",
+      "url": "https://github.com/FinnBots",
+      "contributions": 2,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add GOLFBOT and TONBOT",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/284",
+          "merged": "2026-12-28"
+        },
+        {
+          "title": "Add RAREBOT",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/292",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 3
+    },
+    {
+      "rank": 13,
       "login": "griffinley",
       "avatar": "https://avatars.githubusercontent.com/u/270459263?v=4",
       "url": "https://github.com/griffinley",
@@ -315,7 +337,7 @@
       "entries": 2
     },
     {
-      "rank": 12,
+      "rank": 13,
       "login": "christopherjm",
       "avatar": "https://avatars.githubusercontent.com/u/5201338?v=4",
       "url": "https://github.com/christopherjm",
@@ -337,7 +359,7 @@
       "entries": 2
     },
     {
-      "rank": 12,
+      "rank": 13,
       "login": "colinhanson",
       "avatar": "https://avatars.githubusercontent.com/u/4389155?v=4",
       "url": "https://github.com/colinhanson",
@@ -359,7 +381,7 @@
       "entries": 2
     },
     {
-      "rank": 12,
+      "rank": 13,
       "login": "iyuyoung",
       "avatar": "https://avatars.githubusercontent.com/u/8666861?v=4",
       "url": "https://github.com/iyuyoung",
@@ -381,7 +403,7 @@
       "entries": 2
     },
     {
-      "rank": 12,
+      "rank": 13,
       "login": "liuzhen264",
       "avatar": "https://avatars.githubusercontent.com/u/99340884?v=4",
       "url": "https://github.com/liuzhen264",
@@ -403,7 +425,7 @@
       "entries": 2
     },
     {
-      "rank": 12,
+      "rank": 13,
       "login": "Mrxtyyp",
       "avatar": "https://avatars.githubusercontent.com/u/30004228?v=4",
       "url": "https://github.com/Mrxtyyp",
@@ -425,7 +447,7 @@
       "entries": 2
     },
     {
-      "rank": 12,
+      "rank": 13,
       "login": "guyuedumingx",
       "avatar": "https://avatars.githubusercontent.com/u/36192889?v=4",
       "url": "https://github.com/guyuedumingx",
@@ -447,7 +469,7 @@
       "entries": 2
     },
     {
-      "rank": 12,
+      "rank": 13,
       "login": "blugri",
       "avatar": "https://avatars.githubusercontent.com/u/4221924?v=4",
       "url": "https://github.com/blugri",
@@ -469,7 +491,7 @@
       "entries": 2
     },
     {
-      "rank": 12,
+      "rank": 13,
       "login": "DougLee",
       "avatar": "https://avatars.githubusercontent.com/u/2282371?v=4",
       "url": "https://github.com/DougLee",
@@ -491,7 +513,7 @@
       "entries": 2
     },
     {
-      "rank": 12,
+      "rank": 13,
       "login": "istvan-kreisz",
       "avatar": "https://avatars.githubusercontent.com/u/22828003?v=4",
       "url": "https://github.com/istvan-kreisz",
@@ -513,7 +535,7 @@
       "entries": 2
     },
     {
-      "rank": 12,
+      "rank": 13,
       "login": "miaowazhongzi821-wq",
       "avatar": "https://avatars.githubusercontent.com/u/246453063?v=4",
       "url": "https://github.com/miaowazhongzi821-wq",
@@ -535,7 +557,7 @@
       "entries": 2
     },
     {
-      "rank": 23,
+      "rank": 24,
       "login": "stumblday",
       "avatar": "https://avatars.githubusercontent.com/u/273835961?v=4",
       "url": "https://github.com/stumblday",
@@ -552,7 +574,7 @@
       "entries": 2
     },
     {
-      "rank": 23,
+      "rank": 24,
       "login": "AVPaganini",
       "avatar": "https://avatars.githubusercontent.com/u/4935036?v=4",
       "url": "https://github.com/AVPaganini",
@@ -569,7 +591,7 @@
       "entries": 2
     },
     {
-      "rank": 23,
+      "rank": 24,
       "login": "ranfomshi",
       "avatar": "https://avatars.githubusercontent.com/u/66889344?v=4",
       "url": "https://github.com/ranfomshi",
@@ -586,7 +608,7 @@
       "entries": 2
     },
     {
-      "rank": 23,
+      "rank": 24,
       "login": "placidosteinfeld",
       "avatar": "https://avatars.githubusercontent.com/u/355245306?v=4",
       "url": "https://github.com/placidosteinfeld",
@@ -603,24 +625,7 @@
       "entries": 2
     },
     {
-      "rank": 23,
-      "login": "FinnBots",
-      "avatar": "https://avatars.githubusercontent.com/u/279437293?v=4",
-      "url": "https://github.com/FinnBots",
-      "contributions": 1,
-      "first": "2026-12-28",
-      "last": "2026-12-28",
-      "recent": [
-        {
-          "title": "Add GOLFBOT and TONBOT",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/284",
-          "merged": "2026-12-28"
-        }
-      ],
-      "entries": 2
-    },
-    {
-      "rank": 23,
+      "rank": 24,
       "login": "newblockorg",
       "avatar": "https://avatars.githubusercontent.com/u/41543664?v=4",
       "url": "https://github.com/newblockorg",
@@ -3266,6 +3271,16 @@
       "userId": 47518904,
       "added": [
         "TrioNine"
+      ]
+    },
+    "292": {
+      "number": 292,
+      "title": "Add RAREBOT",
+      "merged": "2026-12-28",
+      "login": "FinnBots",
+      "userId": 279437293,
+      "added": [
+        "RAREBOT"
       ]
     },
     "323": {

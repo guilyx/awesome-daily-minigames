@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 394,
+    "games": 395,
     "categories": 18,
     "reddit": 21
   },
@@ -2942,6 +2942,17 @@
       "description": "Answer seven daily open-ended prompts in 25 seconds each and score higher for rarer valid answers on a 7,000-meter depth scale.",
       "tags": [
         "unlimited"
+      ]
+    },
+    {
+      "id": "rarebot",
+      "name": "RAREBOT",
+      "url": "https://rarebot.finnstergram.com/",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Answer seven prompts with twenty-five seconds each; the rarer your correct answer, the more it scores.",
+      "tags": [
+        "paywalled"
       ]
     },
     {
