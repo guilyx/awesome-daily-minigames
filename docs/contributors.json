@@ -34,6 +34,33 @@
     },
     {
       "rank": 2,
+      "login": "greenham13",
+      "avatar": "https://avatars.githubusercontent.com/u/7296192?v=4",
+      "url": "https://github.com/greenham13",
+      "contributions": 5,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Melodillion (daily music rarity quiz)",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/260",
+          "merged": "2026-12-28"
+        },
+        {
+          "title": "Add Kpopillion (daily K-pop rarity quiz)",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/261",
+          "merged": "2026-12-28"
+        },
+        {
+          "title": "Add Blitzillion (daily NFL rarity quiz)",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/262",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 5
+    },
+    {
+      "rank": 3,
       "login": "cdg18703860154-lang",
       "avatar": "https://avatars.githubusercontent.com/u/229592927?v=4",
       "url": "https://github.com/cdg18703860154-lang",
@@ -60,7 +87,7 @@
       "entries": 4
     },
     {
-      "rank": 2,
+      "rank": 3,
       "login": "sunrain113",
       "avatar": "https://avatars.githubusercontent.com/u/44554219?v=4",
       "url": "https://github.com/sunrain113",
@@ -82,33 +109,6 @@
           "title": "Add Minellion Games to Video Games",
           "url": "https://github.com/guilyx/awesome-daily-minigames/pull/195",
           "merged": "2026-12-14"
-        }
-      ],
-      "entries": 4
-    },
-    {
-      "rank": 2,
-      "login": "greenham13",
-      "avatar": "https://avatars.githubusercontent.com/u/7296192?v=4",
-      "url": "https://github.com/greenham13",
-      "contributions": 4,
-      "first": "2026-12-28",
-      "last": "2026-12-28",
-      "recent": [
-        {
-          "title": "Add Melodillion (daily music rarity quiz)",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/260",
-          "merged": "2026-12-28"
-        },
-        {
-          "title": "Add Kpopillion (daily K-pop rarity quiz)",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/261",
-          "merged": "2026-12-28"
-        },
-        {
-          "title": "Add Blitzillion (daily NFL rarity quiz)",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/262",
-          "merged": "2026-12-28"
         }
       ],
       "entries": 4
@@ -3229,6 +3229,16 @@
       "userId": 7296192,
       "added": [
         "Bookillion"
+      ]
+    },
+    "288": {
+      "number": 288,
+      "title": "Add Dramillion (daily K-drama rarity quiz)",
+      "merged": "2026-12-28",
+      "login": "greenham13",
+      "userId": 7296192,
+      "added": [
+        "Dramillion"
       ]
     },
     "323": {

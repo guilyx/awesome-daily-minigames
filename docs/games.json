@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 392,
+    "games": 393,
     "categories": 18,
     "reddit": 21
   },
@@ -2190,6 +2190,17 @@
       "platform": "web",
       "description": "A suite of film puzzles including the excellent Cine2Nerdle tile-swapping grid.",
       "tags": []
+    },
+    {
+      "id": "dramillion",
+      "name": "Dramillion",
+      "url": "https://dramillion.io/",
+      "category": "movies-tv",
+      "platform": "web",
+      "description": "Name K-dramas, actors, OSTs and K-films for seven timed daily prompts, where rarer correct answers score more.",
+      "tags": [
+        "unlimited"
+      ]
     },
     {
       "id": "emoji-flicks",
