@@ -1894,6 +1894,13 @@
   platform: web
   description: Keep answering correctly to stay on the wire; one slip ends the run.
 
+- name: TONBOT
+  url: https://tonbot.finnstergram.com/
+  category: trivia
+  platform: web
+  tags: [paywalled]
+  description: Name answers in the category of the day whose hidden numbers add up to exactly 100 in three throws; go over and you are bust.
+
 - name: Uncommon Trivia
   url: https://www.uncommontrivia.com/
   category: trivia
@@ -2179,6 +2186,13 @@
   platform: reddit
   description: Fit three pieces per round onto an 8x8 grid, clearing rows and columns — a shared daily board with identical pieces for all, plus an unlimited endless run.
 
+- name: GOLFBOT
+  url: https://golfbot.finnstergram.com/
+  category: arcade
+  platform: web
+  tags: [paywalled]
+  description: Putt three small holes a day where every gate moves one step each time you take a stroke.
+
 - name: Jigsy
   url: https://jigsy.app/
   category: arcade
@@ -2441,17 +2455,3 @@
   category: hubs
   platform: web
   description: Five shared daily puzzles covering word swaps, word connections, semantic clue hunting, chess-style challenges and illustrated logic.
-
-- name: GOLFBOT
-  url: https://golfbot.finnstergram.com/
-  category: arcade
-  platform: web
-  tags: [paywalled]
-  description: Putt three small holes a day where every gate moves one step each time you take a stroke.
-
-- name: TONBOT
-  url: https://tonbot.finnstergram.com/
-  category: trivia
-  platform: web
-  tags: [paywalled]
-  description: Name answers in the category of the day whose hidden numbers add up to exactly 100 in three throws; go over and you are bust.

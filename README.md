@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **388 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **390 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -409,6 +409,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - 💰 [Spaceillion](https://spaceillion.com/) - Seven trivia prompts at 25 seconds each, where rarer correct answers launch your pixel rocket farther into space.
 - [Thrice](https://thrice.geekswhodrink.com/) - Three questions, three guesses each, from the people behind Geeks Who Drink pub quizzes.
 - [Tightrope](https://www.britannica.com/quiz/tightrope) - Keep answering correctly to stay on the wire; one slip ends the run.
+- 💰 [TONBOT](https://tonbot.finnstergram.com/) - Name answers in the category of the day whose hidden numbers add up to exactly 100 in three throws; go over and you are bust.
 - [Uncommon Trivia](https://www.uncommontrivia.com/) - Seven open-ended questions a day, where the most obscure correct answer scores the most points.
 - [The Wiki Game Daily](https://www.thewikigamedaily.com/) - Race from one Wikipedia article to another using only in-article links.
 - [WikiCards Trivia](https://playwikicards.com/trivia-questions/) - Twenty general-knowledge questions a day, generated from Wikidata facts, with each answer linked to its source item.
@@ -470,6 +471,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Died Here: The Shifting Hall](https://diedhere-ak6.pages.dev/play?daily=1) - Cross three daily platformer halls for stars while your ghost replays your jumps from the previous hall.
 - [Dungleon](https://www.dungleon.com/) - A short daily dungeon crawl where every player gets the same seed.
 - 🟠 [Final Fit Block Game](https://www.reddit.com/r/BlockGame/) - Fit three pieces per round onto an 8x8 grid, clearing rows and columns — a shared daily board with identical pieces for all, plus an unlimited endless run.
+- 💰 [GOLFBOT](https://golfbot.finnstergram.com/) - Putt three small holes a day where every gate moves one step each time you take a stroke.
 - [Jigsy](https://jigsy.app/) - A daily jigsaw puzzle sized to be finished in a coffee break.
 - [Kinda Hard Golf](https://kindahardgolf.com/) - A physics-golf daily that lives up to its name.
 - [Mini Golf](https://golf.dayplaygames.com/) - Putt one hole from each of nine courses in the shared daily round, or trade shots with a friend in a live six-hole duel.
