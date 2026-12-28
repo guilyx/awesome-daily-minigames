@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 376,
+    "games": 378,
     "categories": 18,
     "reddit": 21
   },
@@ -3226,12 +3226,12 @@
       ]
     },
     {
-      "id": "putt-day",
-      "name": "putt.day",
-      "url": "https://putt.day/play",
+      "id": "bridge-stress-test",
+      "name": "Bridge Stress Test",
+      "url": "https://antgames.ai/play/bridge-stress-test/",
       "category": "arcade",
       "platform": "web",
-      "description": "One daily minigolf course, shared par, and 2D or 3D replays of everyone's shots.",
+      "description": "Build a railway bridge from timber, rope, iron and steel for a daily engineering challenge with real-time stress colours and slow-motion break replay.",
       "tags": []
     },
     {
@@ -3318,6 +3318,15 @@
       "tags": []
     },
     {
+      "id": "putt-day",
+      "name": "putt.day",
+      "url": "https://putt.day/play",
+      "category": "arcade",
+      "platform": "web",
+      "description": "One daily minigolf course, shared par, and 2D or 3D replays of everyone's shots.",
+      "tags": []
+    },
+    {
       "id": "rogule",
       "name": "Rogule",
       "url": "https://rogule.com/",
@@ -3335,6 +3344,15 @@
       "category": "arcade",
       "platform": "web",
       "description": "A daily trick-shot puzzle played with deformable billiard balls.",
+      "tags": []
+    },
+    {
+      "id": "star-against-the-dark",
+      "name": "Star Against the Dark",
+      "url": "https://antgames.ai/play/star-against-the-dark/",
+      "category": "arcade",
+      "platform": "web",
+      "description": "A daily space survivor-like run where orbiting worlds whip around as weapons and line up to fire alignment beams across five epochs.",
       "tags": []
     },
     {

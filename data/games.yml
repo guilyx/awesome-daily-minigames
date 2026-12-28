@@ -2080,12 +2080,6 @@
   platform: web
   description: Build a railway bridge from timber, rope, iron and steel for a daily engineering challenge with real-time stress colours and slow-motion break replay.
 
-- name: putt.day
-  url: https://putt.day/play
-  category: arcade
-  platform: web
-  description: One daily minigolf course, shared par, and 2D or 3D replays of everyone's shots.
-
 - name: DayBrix
   url: https://vole.wtf/daybrix
   category: arcade
@@ -2140,6 +2134,12 @@
   category: arcade
   platform: reddit
   description: A daily memory game where you track the partridge through the shuffle.
+
+- name: putt.day
+  url: https://putt.day/play
+  category: arcade
+  platform: web
+  description: One daily minigolf course, shared par, and 2D or 3D replays of everyone's shots.
 
 - name: Rogule
   url: https://rogule.com/

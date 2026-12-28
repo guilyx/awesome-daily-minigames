@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **376 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **378 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -454,7 +454,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 
 > Daily runs, daily courses, daily shots — dexterity and tactics instead of vocabulary.
 
-- [putt.day](https://putt.day/play) - One daily minigolf course, shared par, and 2D or 3D replays of everyone's shots.
+- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) - Build a railway bridge from timber, rope, iron and steel for a daily engineering challenge with real-time stress colours and slow-motion break replay.
 - [DayBrix](https://vole.wtf/daybrix) - A daily brick-breaking layout where everyone plays the identical board.
 - [Died Here: The Shifting Hall](https://diedhere-ak6.pages.dev/play?daily=1) - Cross three daily platformer halls for stars while your ghost replays your jumps from the previous hall.
 - [Dungleon](https://www.dungleon.com/) - A short daily dungeon crawl where every player gets the same seed.
@@ -464,8 +464,10 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Mini Golf](https://golf.dayplaygames.com/) - Putt one hole from each of nine courses in the shared daily round, or trade shots with a friend in a live six-hole duel.
 - [Minigolfle](https://minigolfle.com/) - Nine holes of daily minigolf with a shareable scorecard.
 - 🟠 [pick_a_partridge](https://www.reddit.com/r/pick_a_partridge/) - A daily memory game where you track the partridge through the shuffle.
+- [putt.day](https://putt.day/play) - One daily minigolf course, shared par, and 2D or 3D replays of everyone's shots.
 - [Rogule](https://rogule.com/) - A tiny daily roguelike run that takes about five minutes and shares as an emoji grid.
 - [Squishy Billiards](https://squishybilliards.com/) - A daily trick-shot puzzle played with deformable billiard balls.
+- [Star Against the Dark](https://antgames.ai/play/star-against-the-dark/) - A daily space survivor-like run where orbiting worlds whip around as weapons and line up to fire alignment beams across five epochs.
 
 ## ♟️ Board & Card Games
 
