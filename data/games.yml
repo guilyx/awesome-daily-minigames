@@ -584,6 +584,12 @@
   description: Chain words around the sides of a square, never using two letters from the same side in a row.
   tags: [nyt]
 
+- name: Letterzing
+  url: https://simplegamestoday.com/letterzing/
+  category: word-grids
+  platform: web
+  description: Swipe words across a shared 4x4 letter grid against a three-minute clock, where quick finds build a heat multiplier.
+
 - name: NYNR
   url: https://nynr.day/
   category: word-grids
@@ -638,6 +644,12 @@
   category: word-grids
   platform: reddit
   description: Build the day's words out of syllable blocks instead of letters — a genuinely fresh mechanic.
+
+- name: Tilesmart
+  url: https://simplegamestoday.com/tilesmart/
+  category: word-grids
+  platform: web
+  description: Three turns to place letter tiles on a shared 8x8 board, scoring words against a par set by the day's best plays.
 
 - name: Triplet
   url: https://triplet.daily-game.page/
@@ -1050,6 +1062,12 @@
   platform: web
   description: Daily hints and answers for the NYT Pips domino puzzle, plus free unlimited Pips puzzles to play.
   tags: [unlimited]
+
+- name: Pocket Mines
+  url: https://simplegamestoday.com/pocket-mines/
+  category: logic
+  platform: web
+  description: A daily 5x5 mines field that always solves by logic alone, never guessing, where a single mine ends the day.
 
 - name: Queens
   url: https://www.linkedin.com/games/queens
@@ -2777,7 +2795,7 @@
   url: https://simplegamestoday.com/
   category: hubs
   platform: web
-  description: Twelve short original dailies, from a word ladder and a 5x5 crossword to 6x6 sudoku and a history timeline.
+  description: Thirteen short original dailies, from a word ladder and a 5x5 crossword to 6x6 sudoku, a mines puzzle and a timed word grid.
 
 - name: TED Games
   url: https://www.ted.com/games
