@@ -2332,6 +2332,23 @@
     },
     {
       "rank": 33,
+      "login": "VishnuXD44",
+      "avatar": "https://avatars.githubusercontent.com/u/131185050?v=4",
+      "url": "https://github.com/VishnuXD44",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Daily Chess Puzzle to Board & Card Games",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/243",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 33,
       "login": "wuxianzhiai",
       "avatar": "https://avatars.githubusercontent.com/u/268595669?v=4",
       "url": "https://github.com/wuxianzhiai",
@@ -4458,6 +4475,17 @@
       "userId": 178159355,
       "added": [
         "Clamber Game"
+      ]
+    },
+    "332": {
+      "number": 332,
+      "title": "Add Daily Chess Puzzle to Board & Card Games",
+      "merged": "2026-12-28",
+      "login": "VishnuXD44",
+      "issue": 243,
+      "userId": 131185050,
+      "added": [
+        "Daily Chess Puzzle"
       ]
     }
   }

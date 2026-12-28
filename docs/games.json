@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 441,
+    "games": 442,
     "categories": 18,
     "reddit": 21
   },
@@ -3973,6 +3973,15 @@
       "category": "board-card",
       "platform": "web",
       "description": "A solo daily board of Codenames where you play the guesser against fixed clues.",
+      "tags": []
+    },
+    {
+      "id": "daily-chess-puzzle",
+      "name": "Daily Chess Puzzle",
+      "url": "https://dailychesspuzzle.app/",
+      "category": "board-card",
+      "platform": "web",
+      "description": "Solve the day's chess tactic; if Stockfish approves a different line, the puzzle follows your variation.",
       "tags": []
     },
     {
