@@ -39,13 +39,17 @@ concurrency:
   group: pages
   cancel-in-progress: false
 
+# Two jobs, as in GitHub's own Pages template. In one job, deploy-pages would
+# sometimes look for the artifact a moment after upload-pages-artifact made it,
+# before GitHub lists it ("No artifacts named github-pages were found"). And a
+# re-run of that one job uploads a second artifact, which deploy-pages then
+# rejects ("Multiple artifacts named github-pages"). With a separate deploy job
+# the artifact is listed by the time it starts, and "Re-run failed jobs"
+# re-deploys the artifact that was already built.
 jobs:
-  deploy:
-    name: Build and deploy docs/
+  build:
+    name: Build docs/
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -86,5 +90,13 @@ jobs:
         with:
           path: docs
 
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
