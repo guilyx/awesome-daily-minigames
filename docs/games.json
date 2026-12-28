@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 443,
+    "games": 444,
     "categories": 18,
     "reddit": 21
   },
@@ -3718,6 +3718,15 @@
       "category": "science-nature",
       "platform": "web",
       "description": "Identify the bird of the day from photographs and range clues.",
+      "tags": []
+    },
+    {
+      "id": "build-a-beast",
+      "name": "Build a Beast",
+      "url": "https://buildabeast.io/",
+      "category": "science-nature",
+      "platform": "web",
+      "description": "Take one body part from each of six real animals, then see how much health your beast has left after it fights the monster of the day.",
       "tags": []
     },
     {

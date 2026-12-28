@@ -1725,6 +1725,23 @@
     },
     {
       "rank": 33,
+      "login": "aeskiev",
+      "avatar": "https://avatars.githubusercontent.com/u/215341137?v=4",
+      "url": "https://github.com/aeskiev",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Build a Beast to Science & Nature",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/321",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 33,
       "login": "ahsanrbaloch",
       "avatar": "https://avatars.githubusercontent.com/u/72220980?v=4",
       "url": "https://github.com/ahsanrbaloch",
@@ -4502,6 +4519,17 @@
       "userId": 4221924,
       "added": [
         "Daily Word Search"
+      ]
+    },
+    "334": {
+      "number": 334,
+      "title": "Add Build a Beast to Science & Nature",
+      "merged": "2026-12-28",
+      "login": "aeskiev",
+      "issue": 321,
+      "userId": 215341137,
+      "added": [
+        "Build a Beast"
       ]
     }
   }

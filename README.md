@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **443 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **444 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -499,6 +499,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 
 - [Metazooa](https://metazooa.com/) - Guess the animal; feedback is the taxonomic rank at which your guess and the answer diverge.
 - [Birdie Game](https://birdiegame.net/) - Identify the bird of the day from photographs and range clues.
+- [Build a Beast](https://buildabeast.io/) - Take one body part from each of six real animals, then see how much health your beast has left after it fights the monster of the day.
 - [Chemdle](https://www.chemdle.com/) - Deduce the day's chemical compound from its formula and properties.
 - [CosmoRandom](https://cosmorandom.space/daily/) - Guess the day's mystery celestial body in six guesses from progressive scientific clues.
 - [Elemingle](https://elemingle.com/) - Pin down a periodic-table element using group, period and physical property hints.
