@@ -2294,6 +2294,13 @@
   description: Judge the real-world scale of 3D-rendered objects, animals, landmarks and countries across five escalating daily rounds.
   tags: [unlimited]
 
+- name: Price Check by DailyPlay
+  url: https://dailyplay.org/costcodle/
+  category: visual
+  platform: web
+  description: Guess the historical price of a grocery item in six tries with higher-or-lower clues.
+  tags: [unlimited]
+
 - name: Prompt Duel
   url: https://prompt-duel-delta.vercel.app/?daily
   category: visual
