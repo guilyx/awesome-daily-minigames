@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **398 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **399 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -49,7 +49,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 
 > Wordle and everything descended from it — one hidden word, a handful of guesses.
 
-- [Wordle](https://www.nytimes.com/games/wordle/index.html) - Six guesses, five letters, green and yellow tiles — the game that created the genre.
+- [Oneglyph](https://bigkel.tech/oneglyph/play/) - Swap one letter in each of three words (four in the final tier) with the same shared new letter to form valid new words.
 - 🟠 [2word](https://www.reddit.com/r/2word/) - Guess the word from a pair of clue words, with the comment thread as the leaderboard.
 - [Absurdle](https://qntm.org/files/absurdle/absurdle.html) - Adversarial Wordle that quietly changes its answer to stay as far from your guess as it legally can.
 - [Antiwordle](https://www.antiwordle.com/) - Inverted scoring where the goal is to avoid the word for as many turns as possible.
@@ -79,6 +79,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Waffle](https://wafflegame.net/) - A waffle-shaped grid of scrambled words that you repair in fifteen swaps or fewer.
 - [Word Peaks](https://vegeta897.github.io/word-peaks/) - Clues tell you whether each letter comes alphabetically before or after your guess.
 - [Wordiply](https://www.wordiply.com/) - The Guardian's game: find the five longest words containing a given starter string.
+- [Wordle](https://www.nytimes.com/games/wordle/index.html) - Six guesses, five letters, green and yellow tiles — the game that created the genre.
 - [WordleLike](https://wordlelike.com/) - A free hub of five daily word games — classic Wordle, six-letter Word Hurdle, Mini Crossword, Word Search and Anagram Solver.
 
 ## 🔗 Word Association & Connections
