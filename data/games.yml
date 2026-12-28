@@ -348,6 +348,12 @@
   platform: web
   description: Sort nine words into three connected groups of three, with four mistakes allowed on each daily board.
 
+- name: Warmer Warmer
+  url: https://warmerwarmer.com/
+  category: word-connections
+  platform: web
+  description: Guess any word and a temperature shows how close its meaning is to the secret word, in more than 30 languages.
+
 - name: Weaver
   url: https://weavergame.org/
   category: word-connections
