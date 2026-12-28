@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 396,
+    "games": 397,
     "categories": 18,
     "reddit": 21
   },
@@ -1280,6 +1280,15 @@
       "category": "logic",
       "platform": "web",
       "description": "Pitch a tent beside every tree to match the counts.",
+      "tags": []
+    },
+    {
+      "id": "chimp-test",
+      "name": "Chimp Test",
+      "url": "https://gameseachday.com/chimp-test",
+      "category": "logic",
+      "platform": "web",
+      "description": "Memorise where numbered tiles sit on a grid, then tap them in order once the numbers vanish.",
       "tags": []
     },
     {
