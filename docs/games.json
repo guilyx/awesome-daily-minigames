@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 380,
+    "games": 381,
     "categories": 18,
     "reddit": 21
   },
@@ -2048,6 +2048,17 @@
       "platform": "web",
       "description": "Guess the song from its lyrics, revealed a line at a time.",
       "tags": []
+    },
+    {
+      "id": "melodillion",
+      "name": "Melodillion",
+      "url": "https://melodillion.io/",
+      "category": "music",
+      "platform": "web",
+      "description": "Name an answer to seven music prompts in 25 seconds each; any correct answer counts, but rarer picks score more.",
+      "tags": [
+        "unlimited"
+      ]
     },
     {
       "id": "meloguessr",

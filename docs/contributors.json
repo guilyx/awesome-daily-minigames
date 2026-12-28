@@ -1536,6 +1536,23 @@
     },
     {
       "rank": 26,
+      "login": "greenham13",
+      "avatar": "https://avatars.githubusercontent.com/u/7296192?v=4",
+      "url": "https://github.com/greenham13",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Melodillion (daily music rarity quiz)",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/260",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 26,
       "login": "kurolabdev",
       "avatar": "https://avatars.githubusercontent.com/u/360036221?v=4",
       "url": "https://github.com/kurolabdev",
@@ -2939,6 +2956,16 @@
       "userId": 246453063,
       "added": [
         "Longshot Game"
+      ]
+    },
+    "260": {
+      "number": 260,
+      "title": "Add Melodillion (daily music rarity quiz)",
+      "merged": "2026-12-28",
+      "login": "greenham13",
+      "userId": 7296192,
+      "added": [
+        "Melodillion"
       ]
     },
     "276": {
