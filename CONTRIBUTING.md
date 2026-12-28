@@ -3,6 +3,13 @@
 Thanks for helping keep this list good. Everything here is generated from three
 YAML files, so adding a game is usually a five-line change.
 
+Every merged game puts you on the
+[contributor ladder](https://guilyx.github.io/awesome-daily-minigames/#contributors)
+and gets you a contributor card: an image with your stats that you can share on
+X, LinkedIn or Bluesky. It lands as a comment on your pull request a few minutes
+after the merge, and you can find it any time on the site. Suggesting a game in
+an issue counts too: the card goes to whoever suggested it.
+
 ## What gets in
 
 This list is **curated, not exhaustive**. A game being real is not by itself an

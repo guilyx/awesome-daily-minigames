@@ -70,6 +70,14 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
 
+      # Contributor cards: an image and a share page per person on the ladder,
+      # plus the site's preview image. Build output, never committed. The script
+      # turns its own failures into warnings; continue-on-error covers anything
+      # else, so a card problem can never hold back a deploy.
+      - name: Make contributor cards
+        run: npm run cards
+        continue-on-error: true
+
       - uses: actions/configure-pages@v5
         with:
           enablement: true

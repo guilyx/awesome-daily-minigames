@@ -17,7 +17,12 @@
       content="A curated, searchable directory of daily minigames — one puzzle a day, then come back tomorrow."
     />
     <meta property="og:url" content="https://guilyx.github.io/awesome-daily-minigames/" />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content="https://guilyx.github.io/awesome-daily-minigames/social.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Awesome Daily Minigames: a free list of daily games, built with help from its contributors." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://guilyx.github.io/awesome-daily-minigames/social.png" />
 
     <link
       rel="icon"
@@ -77,6 +82,7 @@
           <span>
             Built with help from
             <a href="#contributors"><strong data-count="contributors">—</strong> contributors</a> — thank you!
+            <a class="thanks__card" href="#card">Get your contributor card →</a>
           </span>
         </p>
 
@@ -143,6 +149,37 @@
           on it?
           <a href="https://github.com/guilyx/awesome-daily-minigames/issues/new/choose">Suggest a game</a>.
         </p>
+        <form class="cardmaker" id="card" autocomplete="off">
+          <label class="cardmaker__label" for="card-login">Contributed? Get your contributor card and share it.</label>
+          <div class="cardmaker__row">
+            <span class="cardmaker__at" aria-hidden="true">@</span>
+            <input
+              id="card-login"
+              class="cardmaker__input"
+              type="text"
+              name="login"
+              placeholder="your GitHub username"
+              list="card-logins"
+              maxlength="80"
+              autocapitalize="off"
+              spellcheck="false"
+              required
+            />
+            <button class="button button--primary" type="submit">Get my card</button>
+          </div>
+          <datalist id="card-logins"></datalist>
+          <p class="cardmaker__miss" id="card-miss" role="status" hidden></p>
+        </form>
+        <div class="cardview" id="cardview" hidden>
+          <img class="sharecard" id="cardview-img" width="1200" height="630" alt="" />
+          <div class="share-actions" role="group" aria-label="Share your card">
+            <a class="button share-actions__x" id="cardview-x" target="_blank" rel="noopener">Share on X</a>
+            <a class="button button--ghost" id="cardview-linkedin" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="button button--ghost" id="cardview-bluesky" target="_blank" rel="noopener">Bluesky</a>
+            <a class="button button--ghost" id="cardview-download">Download</a>
+            <button class="button button--ghost" type="button" id="cardview-copy">Copy link</button>
+          </div>
+        </div>
         <ol class="podium" id="podium"></ol>
         <ol class="ladder__list" id="ladder-list"></ol>
         <button id="ladder-more" class="button button--ghost ladder__more" type="button" hidden></button>
