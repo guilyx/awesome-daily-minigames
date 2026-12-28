@@ -1381,19 +1381,19 @@
   description: A community-run continuation of Heardle after Spotify shut the original down.
   tags: [audio]
 
-- name: Kpopillion
-  url: https://kpopillion.io/
-  category: music
-  platform: web
-  description: Name K-pop groups, idols and songs for seven timed daily prompts, where rarer correct answers score more.
-  tags: [unlimited]
-
 - name: Key Signature Game
   url: https://copysprig.com/key-signature-game/
   category: music
   platform: web
   description: Read eight notes on a treble staff and use each key signature to decide whether the circled note is flat, natural or sharp.
   tags: [unlimited, audio]
+
+- name: Kpopillion
+  url: https://kpopillion.io/
+  category: music
+  platform: web
+  description: Name K-pop groups, idols and songs for seven timed daily prompts, where rarer correct answers score more.
+  tags: [unlimited]
 
 - name: Lyricle
   url: https://www.lyricle.app/
@@ -1637,18 +1637,18 @@
   platform: web
   description: The grid applied to world football, powered by FBref data.
 
-- name: Longshot Game
-  url: https://longshotgame.net/
-  category: sports
-  platform: web
-  description: Answer five daily multiple-choice questions spanning football, basketball, baseball, tennis and more, with harder questions worth more points.
-
 - name: Krillion UFC
   url: https://krillionufc.org/
   category: sports
   platform: web
   description: Name an MMA fighter for each of seven daily clues within 30 seconds and score more for rarer correct answers.
   tags: [unlimited]
+
+- name: Longshot Game
+  url: https://longshotgame.net/
+  category: sports
+  platform: web
+  description: Answer five daily multiple-choice questions spanning football, basketball, baseball, tennis and more, with harder questions worth more points.
 
 - name: MLB Pickle
   url: https://www.mlbpickle.com/
@@ -1823,14 +1823,6 @@
 # ---------------------------------------------------------------------- trivia
 - name: Smartest Country Games
   url: https://smartestcountrygames.com/daily-challenge
-
-- name: Otterhop — The Daily Skip
-  url: https://otterhopgame.com/
-  category: trivia
-  platform: web
-  description: Type the longest valid answer in 7 timed daily rounds to skip your stone across the river, with forgiving fuzzy spelling and 5 topic packs.
-- name: FoodieGame
-  url: https://www.foodiegame.org/
   category: trivia
   platform: web
   description: Play a daily 1v1 world trivia challenge across 196 countries covering geography, flags, science, and history.
@@ -2015,18 +2007,24 @@
   platform: web
   description: The Washington Post's daily news quiz.
 
-- name: PuzzleBlip
-  url: https://puzzleblip.com/krillion/daily-challenge
+- name: Otterhop — The Daily Skip
+  url: https://otterhopgame.com/
   category: trivia
   platform: web
-  description: A daily 7-prompt rare-answer trivia game where obscure valid answers drill deeper toward Earth's core, with unlimited themed and reverse modes.
-  tags: [unlimited]
+  description: Type the longest valid answer in 7 timed daily rounds to skip your stone across the river, with forgiving fuzzy spelling and 5 topic packs.
 
 - name: Pagedle
   url: https://pagedle.app
   category: trivia
   platform: web
   description: Read a passage from a classic book and flip through an animated open book to guess the title or pinpoint the exact page.
+
+- name: PuzzleBlip
+  url: https://puzzleblip.com/krillion/daily-challenge
+  category: trivia
+  platform: web
+  description: A daily 7-prompt rare-answer trivia game where obscure valid answers drill deeper toward Earth's core, with unlimited themed and reverse modes.
+  tags: [unlimited]
 
 - name: Quorbit
   url: https://iquorbit.com/
@@ -2196,17 +2194,17 @@
   platform: web
   description: Study five shapes for three seconds each, then redraw each one from memory as a single continuous line.
 
-- name: Fermi Game
-  url: https://fermigame.fun/
-  category: visual
-  platform: web
-  description: Estimate the order of magnitude of a daily real-world quantity on a log-scale dial; closer exponents score higher.
-
 - name: Feli's Trail
   url: https://echoes-of-velora.kitchen-build.workers.dev/en/trail/
   category: visual
   platform: web
   description: Memorise a paw print's spot on a 1926 rooftop, then find the same spot in a picture of that roof two centuries later.
+
+- name: Fermi Game
+  url: https://fermigame.fun/
+  category: visual
+  platform: web
+  description: Estimate the order of magnitude of a daily real-world quantity on a log-scale dial; closer exponents score higher.
 
 - name: Guess The House
   url: https://guessthe.house/
@@ -2587,16 +2585,6 @@
 # ------------------------------------------------------------------------ hubs
 - name: GuessiLoop
   url: https://guessiloop.com/
-
-- name: Playmixy
-  url: https://playmixy.com/
-  category: hubs
-  platform: web
-  description: Answer daily trivia prompts with rare or popular answers, or pin a country that fits the day's map clue.
-  tags: [unlimited]
-
-- name: Puzzmo
-  url: https://www.puzzmo.com/
   category: hubs
   platform: web
   description: Free no-login arcade hub combining daily 1,000-point challenges and unlimited practice modes for rare-answer trivia, perception, and word games.
@@ -2687,6 +2675,13 @@
   category: hubs
   platform: web
   description: Ten original daily puzzles, from rarest-answer trivia and brand colour matching to a physics balancing game, with a 21-day archive.
+
+- name: Playmixy
+  url: https://playmixy.com/
+  category: hubs
+  platform: web
+  description: Answer daily trivia prompts with rare or popular answers, or pin a country that fits the day's map clue.
+  tags: [unlimited]
 
 - name: Pokequizz
   url: https://pokequizz.com/en/

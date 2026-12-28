@@ -70,16 +70,15 @@
     - name: Dle Games
       url: https://dlegames.io/
       description: Free catalog of 86+ Wordle-like daily and unlimited puzzles with favorites and My Daily tracking.
-    - name: SameRound
-      url: https://sameroundgames.com/same-daily-challenge/
-      description: Find games where friends get the same daily puzzle and check reset times and guest access before playing.
-    - name: Games Like Wordle
-      url: https://gameslikewordle.org/
-      description: A playable daily five-letter word game plus a curated guide to games like Wordle.
-
     - name: Daily List
       url: https://dailylist.games/
       description: Free daily browser games grouped by estimated play time, with spoiler-free guides.
+    - name: Games Like Wordle
+      url: https://gameslikewordle.org/
+      description: A playable daily five-letter word game plus a curated guide to games like Wordle.
+    - name: SameRound
+      url: https://sameroundgames.com/same-daily-challenge/
+      description: Find games where friends get the same daily puzzle and check reset times and guest access before playing.
 
 - id: communities
   title: Communities

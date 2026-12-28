@@ -2,9 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **388 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
-
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **420 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **436 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -223,7 +221,6 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Flipart](https://www.puzzmo.com/play/flip-art) - Rotate irregular pieces until they tile the board exactly.
 - [Grandma's Knitting](https://lieofsight.com/knit) - A nonogram knitted in yarn: fill runs of squares to match each row and column's numbers until the picture appears.
 - [Gumivoo](https://dlecentral.com/play/gumivoo) - Cut a jelly polyomino into two pieces and reassemble them into a perfect square without rotating across three daily rounds.
-
 - 💰 [Gummy Snap](https://blockpuzzletorture.space/gummy-snap) - Fill the shared daily box by splitting and rejoining gummy pieces so they fit without gaps.
 - [Hence](https://hencegame.com) - Deduce where each picture belongs on a daily logic grid, with every puzzle solvable by pure deduction and no guessing ever needed.
 - [Ink Side Down](https://arkai.win/games/ink-side-down/) - Roll a cube across a grid; the side that's inked prints the square it lands face-down on, and ink may only touch the marked squares.
@@ -311,6 +308,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Guess The Audio](https://guesstheaudio.com/) - Identify the track from progressively longer snippets, Heardle-style.
 - [Harmonies](https://harmonies.io/) - Connections for music nerds — group sixteen artists, songs or albums into four sets.
 - [Heardle Daily](https://www.heardle.info/daily/) - A community-run continuation of Heardle after Spotify shut the original down.
+- [Key Signature Game](https://copysprig.com/key-signature-game/) - Read eight notes on a treble staff and use each key signature to decide whether the circled note is flat, natural or sharp.
 - [Kpopillion](https://kpopillion.io/) - Name K-pop groups, idols and songs for seven timed daily prompts, where rarer correct answers score more.
 - [Lyricle](https://www.lyricle.app/) - Guess the song from its lyrics, revealed a line at a time.
 - [Melodillion](https://melodillion.io/) - Name an answer to seven music prompts in 25 seconds each; any correct answer counts, but rarer picks score more.
@@ -360,6 +358,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Football Krillion](https://footballkrillion.net/) - Name players or teams for seven daily World Cup prompts and score more for less obvious correct answers.
 - [HoopGrids](https://www.hoopgrids.com/) - The grid format for the NBA, with a rarity score that rewards obscure picks.
 - [Immaculate Footy](https://www.sports-reference.com/immaculate-footy/) - The grid applied to world football, powered by FBref data.
+- [Krillion UFC](https://krillionufc.org/) - Name an MMA fighter for each of seven daily clues within 30 seconds and score more for rarer correct answers.
 - [Longshot Game](https://longshotgame.net/) - Answer five daily multiple-choice questions spanning football, basketball, baseball, tennis and more, with harder questions worth more points.
 - [MLB Pickle](https://www.mlbpickle.com/) - Deduce a mystery baseball player from team, position, age and stat feedback.
 - [NBA Krillion](https://guessnbaplayer.com/play/nba-krillion) - Name NBA players for seven timed daily prompts and score more for less obvious correct answers.
@@ -403,6 +402,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Age of the Day](https://ageoftheday.com/) - Ten shared nostalgia questions estimate your age every day, with a result card, streak and friend challenge link.
 - [Batter Hurry!](https://webgamesdaily.com/batter-hurry) - Answer five daily trivia questions by typing, where faster answers save more pancakes from burning.
 - [Bookillion](https://bookillion.io/) - Name books, authors, characters, and fantasy or romance series across seven timed daily prompts, where rarer correct answers score more.
+- [Chainlet](https://chainlet.online) - Answer five daily category prompts in a chain, where each answer must start with the last letter of the previous one and rarer answers score higher.
 - [Clocked](https://playclocked.com/) - Twenty general-knowledge questions against a five-minute clock; type answers in any order and they slot into place.
 - [CrowdGuess](https://minigamedaily.com/) - Guess the most common answer to five daily survey prompts, with one double-or-nothing bet per day and a two-player mind-meld round.
 - [Daily Dozen Trivia](https://dailydozentrivia.com/) - Twelve questions a day across a fixed set of categories, with a streak to protect.
@@ -427,6 +427,8 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Noillirk (Puffer Party edition)](https://pufferparty.org/noillirk/) - Guess the most familiar valid answer for each of seven categories on a shared daily board.
 - [Oh My Stars](https://astroblurbs.work/games/ohmystars) - Guess a featured celebrity's Sun, Moon and Rising signs in a daily astrology puzzle.
 - [On the Record](https://www.washingtonpost.com/news-quiz) - The Washington Post's daily news quiz.
+- [Otterhop — The Daily Skip](https://otterhopgame.com/) - Type the longest valid answer in 7 timed daily rounds to skip your stone across the river, with forgiving fuzzy spelling and 5 topic packs.
+- [Pagedle](https://pagedle.app) - Read a passage from a classic book and flip through an animated open book to guess the title or pinpoint the exact page.
 - [PuzzleBlip](https://puzzleblip.com/krillion/daily-challenge) - A daily 7-prompt rare-answer trivia game where obscure valid answers drill deeper toward Earth's core, with unlimited themed and reverse modes.
 - [Quorbit](https://iquorbit.com/) - Eight daily trivia questions, with a separate Rings connections puzzle.
 - [Rankle](https://www.rankle.app/) - Put five things in the correct order — by size, date, price or whatever the day demands.
@@ -460,6 +462,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Costcodle](https://costcodle.com/) - Guess the price of a Costco item in six tries — a surprisingly brutal test of grocery intuition.
 - [Cropple](https://cropple.app/) - Identify a photograph from an extreme crop that widens with every guess.
 - [DrawShapes](https://drawshapes.io/) - Study five shapes for three seconds each, then redraw each one from memory as a single continuous line.
+- [Feli's Trail](https://echoes-of-velora.kitchen-build.workers.dev/en/trail/) - Memorise a paw print's spot on a 1926 rooftop, then find the same spot in a picture of that roof two centuries later.
 - [Fermi Game](https://fermigame.fun/) - Estimate the order of magnitude of a daily real-world quantity on a log-scale dial; closer exponents score higher.
 - [Guess The House](https://guessthe.house/) - Estimate what a real listed property sold for.
 - [Guess The Logo](https://guessthelogo.wtf/) - Name the brand from a partially obscured logo.
@@ -479,6 +482,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Roam](https://www.roamknight.com/) - Estimate seven real-world numbers a day with one timed guess each, scored by how close you land.
 - [Scrandle](https://scrandle.com/) - Two foods head to head, and you have to call which one packs more calories.
 - [SizeGuess](https://sizeguess.com/) - Resize real-world objects against a known reference over five daily rounds, then see the true measurement and how close you got.
+- [Slicepar](https://gameseachday.com/slicepar) - Cut everyday shapes with straight lines to split them as evenly as you can, with the percentages hidden until you let go.
 - [Spot the Differences](https://www.spot-differences.com/) - A new pair of near-identical images every day.
 - [Toon Tone](https://toontone.io/) - Guess the exact colour of a daily cartoon, anime or superhero character from memory, dialling it in with HSB sliders.
 - [Triptych](https://triptychgame.app/) - Five daily rounds of three artworks each; name the art movement they share, and the artist for a bonus star.
@@ -555,10 +559,12 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Nibble Games](https://nibble.games/) - A set of short pencil-and-paper style puzzles refreshed daily.
 - 💰 [NYT Games](https://www.nytimes.com/crosswords) - Wordle, Connections, Strands and the Mini are free; the full crossword and archive are not.
 - [PlayDailyNow](https://playdailynow.com/) - Ten original daily puzzles, from rarest-answer trivia and brand colour matching to a physics balancing game, with a 21-day archive.
+- [Playmixy](https://playmixy.com/) - Answer daily trivia prompts with rare or popular answers, or pin a country that fits the day's map clue.
 - 💰 [Pokequizz](https://pokequizz.com/en/) - 19 daily Pokémon games, from a Pokédle and a 3 x 3 grid to The Chain and Hidden Power, plus a ranked duel mode and collectible mascots.
 - [Puzzle Fern](https://puzzlefern.com/) - Two dozen logic and word puzzles such as nonograms, sudoku, kakuro and lights out, with daily boards and progress saved in the browser.
 - [Puzzmallow](https://puzzmallow.com/) - Several original daily logic and word puzzles with a clean, ad-free interface.
 - 💰 [Puzzmo](https://www.puzzmo.com/) - A dozen well-crafted dailies with genuinely good design; several are free, the rest are subscriber-only.
+- [Silly Bakery](https://sillybakery.com/) - Five daily mini-games, from naming songs off short clips to estimating sizes and dropping map pins, each awarding a collectible card.
 - [Simple Games Today](https://simplegamestoday.com/) - Twelve short original dailies, from a word ladder and a 5x5 crossword to 6x6 sudoku and a history timeline.
 - [TED Games](https://www.ted.com/games) - TED's free daily word and knowledge puzzles.
 - [Thinky Dailies](https://thinkygames.com/dailies/today/) - An aggregator that pulls together the day's puzzles from dozens of indie thinky games.
@@ -596,10 +602,9 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Listdle](https://listdle.com/) - Category-browsable directory of "-dle" games.
 - [DLE Games](https://dlegames.org/) - Another large directory, useful for finding niche fandom variants.
 - [Dle Games](https://dlegames.io/) - Free catalog of 86+ Wordle-like daily and unlimited puzzles with favorites and My Daily tracking.
-- [SameRound](https://sameroundgames.com/same-daily-challenge/) - Find games where friends get the same daily puzzle and check reset times and guest access before playing.
-- [Games Like Wordle](https://gameslikewordle.org/) - A playable daily five-letter word game plus a curated guide to games like Wordle.
-
 - [Daily List](https://dailylist.games/) - Free daily browser games grouped by estimated play time, with spoiler-free guides.
+- [Games Like Wordle](https://gameslikewordle.org/) - A playable daily five-letter word game plus a curated guide to games like Wordle.
+- [SameRound](https://sameroundgames.com/same-daily-challenge/) - Find games where friends get the same daily puzzle and check reset times and guest access before playing.
 
 ## 💬 Communities
 
