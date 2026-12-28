@@ -2268,6 +2268,13 @@
   platform: web
   description: Guess a low-to-high range for one number about a US city in three tries; narrower ranges that still hold the answer score higher.
 
+- name: Kibuma
+  url: https://kibuma.site/
+  category: visual
+  platform: web
+  description: Tune five daily prompts for colour, shape, speed, rhythm and sound by feel, scoring up to 500.
+  tags: [unlimited]
+
 - name: Meccha Chameleon
   url: https://kmufti.com/chameleon/
   category: visual
