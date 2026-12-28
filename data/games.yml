@@ -752,6 +752,13 @@
   description: Fire a beam of light into a hidden grid of mirrors and mark where they must be, judged only by where each beam comes back out.
   tags: [open-source]
 
+- name: Block Puzzle
+  url: https://www.blockpuzzletorture.store/
+  category: logic
+  platform: web
+  description: "Daily block puzzle: fit fixed-orientation blocks into a shared 4×4 board, cutting oversized pieces with scissors."
+  tags: [open-source]
+
 - name: Blokkit
   url: https://www.reddit.com/r/Blokkit/
   category: logic
