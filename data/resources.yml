@@ -77,6 +77,10 @@
       url: https://gameslikewordle.org/
       description: A playable daily five-letter word game plus a curated guide to games like Wordle.
 
+    - name: Daily List
+      url: https://dailylist.games/
+      description: Free daily browser games grouped by estimated play time, with spoiler-free guides.
+
 - id: communities
   title: Communities
   emoji: "💬"

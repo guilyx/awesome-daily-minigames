@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 388,
+    "games": 420,
     "categories": 18,
     "reddit": 21
   },
@@ -117,16 +117,13 @@
   ],
   "games": [
     {
-      "id": "wordle",
-      "name": "Wordle",
-      "url": "https://www.nytimes.com/games/wordle/index.html",
+      "id": "oneglyph",
+      "name": "Oneglyph",
+      "url": "https://bigkel.tech/oneglyph/play/",
       "category": "word-guessing",
       "platform": "web",
-      "description": "Six guesses, five letters, green and yellow tiles — the game that created the genre.",
-      "tags": [
-        "nyt",
-        "classic"
-      ]
+      "description": "Swap one letter in each of three words (four in the final tier) with the same shared new letter to form valid new words.",
+      "tags": []
     },
     {
       "id": "2word",
@@ -244,6 +241,15 @@
       "tags": [
         "unlimited"
       ]
+    },
+    {
+      "id": "letters-into-quotes",
+      "name": "Letters into Quotes",
+      "url": "https://quotewise.io/games/letters/",
+      "category": "word-guessing",
+      "platform": "web",
+      "description": "Guess letters to reveal a hidden quote with its author as the hint, where vowels cost two guesses and consonants one.",
+      "tags": []
     },
     {
       "id": "lirdle",
@@ -409,6 +415,18 @@
       "tags": []
     },
     {
+      "id": "wordle",
+      "name": "Wordle",
+      "url": "https://www.nytimes.com/games/wordle/index.html",
+      "category": "word-guessing",
+      "platform": "web",
+      "description": "Six guesses, five letters, green and yellow tiles — the game that created the genre.",
+      "tags": [
+        "nyt",
+        "classic"
+      ]
+    },
+    {
       "id": "wordlelike",
       "name": "WordleLike",
       "url": "https://wordlelike.com/",
@@ -418,13 +436,15 @@
       "tags": []
     },
     {
-      "id": "word-bridge",
-      "name": "Word Bridge",
-      "url": "https://bludle.com/wordbridge/",
+      "id": "oddlink",
+      "name": "ODDLINK",
+      "url": "https://www.oddlink.me/",
       "category": "word-connections",
       "platform": "web",
-      "description": "Find one word that forms a familiar compound or phrase with both words on the daily board.",
-      "tags": []
+      "description": "See two pictures and type one word that links them in 30 seconds; the rarer your link, the more points it scores.",
+      "tags": [
+        "paywalled"
+      ]
     },
     {
       "id": "cemantle",
@@ -511,6 +531,15 @@
       "tags": []
     },
     {
+      "id": "linklit",
+      "name": "Linklit",
+      "url": "https://linklit.site/",
+      "category": "word-connections",
+      "platform": "web",
+      "description": "Fill in the five missing words between two given ends so every neighbouring pair forms a compound word or common phrase.",
+      "tags": []
+    },
+    {
       "id": "pedantle",
       "name": "Pedantle",
       "url": "https://pedantle.certitudes.org/",
@@ -589,12 +618,30 @@
       "tags": []
     },
     {
+      "id": "trionine",
+      "name": "TrioNine",
+      "url": "https://trionine.day/",
+      "category": "word-connections",
+      "platform": "web",
+      "description": "Sort nine words into three connected groups of three, with four mistakes allowed on each daily board.",
+      "tags": []
+    },
+    {
       "id": "weaver",
       "name": "Weaver",
       "url": "https://weavergame.org/",
       "category": "word-connections",
       "platform": "web",
       "description": "Classic word ladder — change one letter at a time to get from the start word to the end word.",
+      "tags": []
+    },
+    {
+      "id": "word-bridge",
+      "name": "Word Bridge",
+      "url": "https://bludle.com/wordbridge/",
+      "category": "word-connections",
+      "platform": "web",
+      "description": "Find one word that forms a familiar compound or phrase with both words on the daily board.",
       "tags": []
     },
     {
@@ -605,17 +652,6 @@
       "platform": "web",
       "description": "Travel between two words in as few semantic hops as possible.",
       "tags": []
-    },
-    {
-      "id": "wordjump",
-      "name": "WordJump",
-      "url": "https://wordjump.fun/",
-      "category": "word-connections",
-      "platform": "web",
-      "description": "A free daily word ladder: change one letter at a time to climb from a start word to a target word.",
-      "tags": [
-        "unlimited"
-      ]
     },
     {
       "id": "wordweb",
@@ -785,6 +821,15 @@
       "tags": []
     },
     {
+      "id": "vennett-daily-cryptic",
+      "name": "Vennett Daily Cryptic",
+      "url": "https://vennett.app/en/criptico",
+      "category": "crosswords",
+      "platform": "web",
+      "description": "One cryptic clue a day on money and markets, with separate hints for the definition, indicator, fodder and letters.",
+      "tags": []
+    },
+    {
       "id": "washington-post-crossword",
       "name": "Washington Post Crossword",
       "url": "https://www.washingtonpost.com/games/crossword/",
@@ -915,6 +960,15 @@
       "category": "word-grids",
       "platform": "web",
       "description": "Trace words across a letter grid by swiping lock-screen-style patterns.",
+      "tags": []
+    },
+    {
+      "id": "rareword",
+      "name": "Rareword",
+      "url": "https://wordscorner.com/rareword",
+      "category": "word-grids",
+      "platform": "web",
+      "description": "Seven daily prompts like \"a word with Q but no U\", where rarer real words score more points.",
       "tags": []
     },
     {
@@ -1185,6 +1239,15 @@
       "tags": []
     },
     {
+      "id": "a-snip-of-light-daily",
+      "name": "A Snip of Light Daily",
+      "url": "https://a88132100.github.io/RowReceipt/snip-light/daily/",
+      "category": "logic",
+      "platform": "web",
+      "description": "Follow a sequence of folds on a six-by-six paper sheet, cutting groups of diamonds so the right pairs line up for each later fold.",
+      "tags": []
+    },
+    {
       "id": "afterchime-daily",
       "name": "Afterchime Daily",
       "url": "https://afterchime.com/daily",
@@ -1194,6 +1257,15 @@
       "tags": [
         "paywalled"
       ]
+    },
+    {
+      "id": "alembic",
+      "name": "Alembic",
+      "url": "https://goblinarcade.com/play/alembic",
+      "category": "logic",
+      "platform": "web",
+      "description": "Combine Fire, Water, Earth and Air to reach the day's target element in as few brews as possible, with par for Gold.",
+      "tags": []
     },
     {
       "id": "arrowgame",
@@ -1216,6 +1288,15 @@
       "tags": []
     },
     {
+      "id": "bento-ferry-daily-box",
+      "name": "Bento Ferry · Daily Box",
+      "url": "https://chirpdeck.pages.dev/bento-ferry/",
+      "category": "logic",
+      "platform": "web",
+      "description": "Drop four fixed, unrotatable shapes into a 4×4 lunchbox to fill every square, with every drop counted toward a perfect four.",
+      "tags": []
+    },
+    {
       "id": "binarygrid",
       "name": "Binarygrid",
       "url": "https://www.reddit.com/r/Binarygrid/",
@@ -1231,6 +1312,17 @@
       "category": "logic",
       "platform": "web",
       "description": "Fire a beam of light into a hidden grid of mirrors and mark where they must be, judged only by where each beam comes back out.",
+      "tags": [
+        "open-source"
+      ]
+    },
+    {
+      "id": "block-puzzle",
+      "name": "Block Puzzle",
+      "url": "https://www.blockpuzzletorture.store/",
+      "category": "logic",
+      "platform": "web",
+      "description": "Daily block puzzle: fit fixed-orientation blocks into a shared 4×4 board, cutting oversized pieces with scissors.",
       "tags": [
         "open-source"
       ]
@@ -1262,6 +1354,15 @@
       "category": "logic",
       "platform": "web",
       "description": "Pitch a tent beside every tree to match the counts.",
+      "tags": []
+    },
+    {
+      "id": "chimp-test",
+      "name": "Chimp Test",
+      "url": "https://gameseachday.com/chimp-test",
+      "category": "logic",
+      "platform": "web",
+      "description": "Memorise where numbered tiles sit on a grid, then tap them in order once the numbers vanish.",
       "tags": []
     },
     {
@@ -1351,7 +1452,7 @@
       "url": "https://features.games/",
       "category": "logic",
       "platform": "web",
-      "description": "Drag dots until no lines cross on six shared daily untangling boards, with frozen, fused and linked dot twists.",
+      "description": "Drag dots until no lines cross on eight shared daily untangling boards, with frozen, fused and linked dot twists.",
       "tags": [
         "paywalled"
       ]
@@ -1384,6 +1485,15 @@
       "tags": []
     },
     {
+      "id": "goblin-maze",
+      "name": "Goblin Maze",
+      "url": "https://goblinarcade.com/play/goblin-maze",
+      "category": "logic",
+      "platform": "web",
+      "description": "Steer a ball through the day's shared maze to grab the key and reach the exit, scored against the shortest route.",
+      "tags": []
+    },
+    {
       "id": "grandma-s-knitting",
       "name": "Grandma's Knitting",
       "url": "https://lieofsight.com/knit",
@@ -1393,13 +1503,15 @@
       "tags": []
     },
     {
-      "id": "gumivoo",
-      "name": "Gumivoo",
-      "url": "https://dlecentral.com/play/gumivoo",
+      "id": "gummy-snap",
+      "name": "Gummy Snap",
+      "url": "https://blockpuzzletorture.space/gummy-snap",
       "category": "logic",
       "platform": "web",
-      "description": "Cut a jelly polyomino into two pieces and reassemble them into a perfect square without rotating across three daily rounds.",
-      "tags": []
+      "description": "Fill the shared daily box by splitting and rejoining gummy pieces so they fit without gaps.",
+      "tags": [
+        "paywalled"
+      ]
     },
     {
       "id": "hence",
@@ -1457,6 +1569,15 @@
       "category": "logic",
       "platform": "web",
       "description": "Place twelve buildings on a shared 5x5 board, scoring points by planning around terrain and neighbouring buildings.",
+      "tags": []
+    },
+    {
+      "id": "make-room",
+      "name": "Make Room",
+      "url": "https://rigged.today/make-room",
+      "category": "logic",
+      "platform": "web",
+      "description": "Return one blocking item from a ballroom floor plan so enough connected squares open up to fit every guest, across three daily rooms.",
       "tags": []
     },
     {
@@ -1633,6 +1754,15 @@
       ]
     },
     {
+      "id": "sundial-strait",
+      "name": "Sundial Strait",
+      "url": "https://lz020316.github.io/sundial-strait/#daily",
+      "category": "logic",
+      "platform": "web",
+      "description": "Sail a ferry along every route exactly once, crossing by day or night as each route's gate demands, and finish at the lighthouse.",
+      "tags": []
+    },
+    {
       "id": "sunset",
       "name": "Sunset",
       "url": "https://sunset.daily-game.page/",
@@ -1648,6 +1778,15 @@
       "category": "logic",
       "platform": "web",
       "description": "Balance suns and moons across a grid under equality and difference constraints.",
+      "tags": []
+    },
+    {
+      "id": "tile-zen",
+      "name": "Tile Zen",
+      "url": "https://tiles.deepfundai.com/",
+      "category": "logic",
+      "platform": "web",
+      "description": "Clear layered tiles into a seven-slot tray in matching triples, with a new solvable pagoda layout each UTC day.",
       "tags": []
     },
     {
@@ -2043,6 +2182,17 @@
       ]
     },
     {
+      "id": "kpopillion",
+      "name": "Kpopillion",
+      "url": "https://kpopillion.io/",
+      "category": "music",
+      "platform": "web",
+      "description": "Name K-pop groups, idols and songs for seven timed daily prompts, where rarer correct answers score more.",
+      "tags": [
+        "unlimited"
+      ]
+    },
+    {
       "id": "lyricle",
       "name": "Lyricle",
       "url": "https://www.lyricle.app/",
@@ -2069,6 +2219,17 @@
       "category": "music",
       "platform": "web",
       "description": "GeoGuessr's format applied to sheet music and melodies.",
+      "tags": [
+        "audio"
+      ]
+    },
+    {
+      "id": "morse-relay",
+      "name": "Morse Relay",
+      "url": "https://www.blackravenai.com/apps/circuit-quest/morse/relay/",
+      "category": "music",
+      "platform": "web",
+      "description": "Decode three two-letter Morse signals by ear or by sight; in the final round only the position of the pause changes.",
       "tags": [
         "audio"
       ]
@@ -2114,15 +2275,13 @@
       "tags": []
     },
     {
-      "id": "framed",
-      "name": "Framed",
-      "url": "https://framed.wtf/",
+      "id": "randommovie-daily",
+      "name": "RandomMovie Daily",
+      "url": "https://randommovie.app/daily",
       "category": "movies-tv",
       "platform": "web",
-      "description": "Name the film from a single still; each miss buys you another frame.",
-      "tags": [
-        "classic"
-      ]
+      "description": "Guess the daily movie from progressive clues and release details.",
+      "tags": []
     },
     {
       "id": "actorle",
@@ -2161,6 +2320,17 @@
       "tags": []
     },
     {
+      "id": "dramillion",
+      "name": "Dramillion",
+      "url": "https://dramillion.io/",
+      "category": "movies-tv",
+      "platform": "web",
+      "description": "Name K-dramas, actors, OSTs and K-films for seven timed daily prompts, where rarer correct answers score more.",
+      "tags": [
+        "unlimited"
+      ]
+    },
+    {
       "id": "emoji-flicks",
       "name": "Emoji Flicks",
       "url": "https://simplegamestoday.com/emoji-flicks/",
@@ -2195,6 +2365,17 @@
       "platform": "web",
       "description": "Guess the film from a one-second clip that grows longer with every wrong answer.",
       "tags": []
+    },
+    {
+      "id": "framed",
+      "name": "Framed",
+      "url": "https://framed.wtf/",
+      "category": "movies-tv",
+      "platform": "web",
+      "description": "Name the film from a single still; each miss buys you another frame.",
+      "tags": [
+        "classic"
+      ]
     },
     {
       "id": "gachanime",
@@ -2269,15 +2450,6 @@
       "tags": []
     },
     {
-      "id": "spoilers-ahead",
-      "name": "Spoilers Ahead",
-      "url": "https://dlecentral.com/play/spoilers-ahead",
-      "category": "movies-tv",
-      "platform": "web",
-      "description": "Reveal hidden words from a famous movie plot step by step and identify the film within six guesses.",
-      "tags": []
-    },
-    {
       "id": "immaculate-grid",
       "name": "Immaculate Grid",
       "url": "https://www.sports-reference.com/immaculate-grid/",
@@ -2298,6 +2470,17 @@
       "tags": []
     },
     {
+      "id": "blitzillion",
+      "name": "Blitzillion",
+      "url": "https://blitzillion.io/",
+      "category": "sports",
+      "platform": "web",
+      "description": "Name a valid NFL player, quarterback, or team for seven 25-second prompts, where rarer answers score up to 100 points.",
+      "tags": [
+        "unlimited"
+      ]
+    },
+    {
       "id": "connections-sports-edition",
       "name": "Connections Sports Edition",
       "url": "https://www.nytimes.com/athletic/connections-sports-edition",
@@ -2307,15 +2490,6 @@
       "tags": [
         "nyt"
       ]
-    },
-    {
-      "id": "courtcut-daily",
-      "name": "CourtCut Daily",
-      "url": "https://dlecentral.com/play/courtcut-daily",
-      "category": "sports",
-      "platform": "web",
-      "description": "Pick four basketball legends to keep and cut four from a daily themed eight-player room to hit the GM target.",
-      "tags": []
     },
     {
       "id": "daily-walkoff",
@@ -2416,6 +2590,15 @@
       "tags": []
     },
     {
+      "id": "tipoff",
+      "name": "Tipoff",
+      "url": "https://playtipoff.com/",
+      "category": "sports",
+      "platform": "web",
+      "description": "Three real sports photos a day; guess who is pictured, pin where it was taken on a map and pick the year.",
+      "tags": []
+    },
+    {
       "id": "weddle",
       "name": "Weddle",
       "url": "https://www.weddlegame.com/",
@@ -2476,6 +2659,15 @@
       "category": "video-games",
       "platform": "web",
       "description": "Connections for The Binding of Isaac's enormous item pool.",
+      "tags": []
+    },
+    {
+      "id": "krilldive-guess-the-game",
+      "name": "KrillDive – Guess the Game",
+      "url": "https://krilldive.com/guess-the-game",
+      "category": "video-games",
+      "platform": "web",
+      "description": "Name five browser or arcade games from clues about how they play, picking from four titles with 25 seconds per clue.",
       "tags": []
     },
     {
@@ -2549,6 +2741,17 @@
       "tags": []
     },
     {
+      "id": "rivallion",
+      "name": "Rivallion",
+      "url": "https://www.rivallion.com/",
+      "category": "video-games",
+      "platform": "web",
+      "description": "Name Marvel Rivals heroes, costumes, abilities or maps across seven timed prompts, where rarer correct answers score more.",
+      "tags": [
+        "unlimited"
+      ]
+    },
+    {
       "id": "seekade",
       "name": "Seekade",
       "url": "https://seekade.com/",
@@ -2605,12 +2808,12 @@
       "tags": []
     },
     {
-      "id": "foodiegame",
-      "name": "FoodieGame",
-      "url": "https://www.foodiegame.org/",
+      "id": "smartest-country-games",
+      "name": "Smartest Country Games",
+      "url": "https://smartestcountrygames.com/daily-challenge",
       "category": "trivia",
       "platform": "web",
-      "description": "Test your tastebuds! Discover world cuisines and pinpoint where every dish comes from.",
+      "description": "Play a daily 1v1 world trivia challenge across 196 countries covering geography, flags, science, and history.",
       "tags": []
     },
     {
@@ -2641,6 +2844,17 @@
       "tags": []
     },
     {
+      "id": "bookillion",
+      "name": "Bookillion",
+      "url": "https://bookillion.io/",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Name books, authors, characters, and fantasy or romance series across seven timed daily prompts, where rarer correct answers score more.",
+      "tags": [
+        "unlimited"
+      ]
+    },
+    {
       "id": "clocked",
       "name": "Clocked",
       "url": "https://playclocked.com/",
@@ -2648,6 +2862,17 @@
       "platform": "web",
       "description": "Twenty general-knowledge questions against a five-minute clock; type answers in any order and they slot into place.",
       "tags": []
+    },
+    {
+      "id": "crowdguess",
+      "name": "CrowdGuess",
+      "url": "https://minigamedaily.com/",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Guess the most common answer to five daily survey prompts, with one double-or-nothing bet per day and a two-player mind-meld round.",
+      "tags": [
+        "unlimited"
+      ]
     },
     {
       "id": "daily-dozen-trivia",
@@ -2704,6 +2929,15 @@
       "tags": []
     },
     {
+      "id": "foodiegame",
+      "name": "FoodieGame",
+      "url": "https://www.foodiegame.org/",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Test your tastebuds! Discover world cuisines and pinpoint where every dish comes from.",
+      "tags": []
+    },
+    {
       "id": "google-feud",
       "name": "Google Feud",
       "url": "https://googlefeud.com/",
@@ -2713,6 +2947,15 @@
       "tags": [
         "classic"
       ]
+    },
+    {
+      "id": "guess-the-food",
+      "name": "Guess the Food",
+      "url": "https://guessthefoodgame.com/daily-challenge/",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Name five dishes from real food photos, spending points on origin, ingredient or name clues when you get stuck.",
+      "tags": []
     },
     {
       "id": "guess-the-gap",
@@ -2730,6 +2973,15 @@
       "category": "trivia",
       "platform": "web",
       "description": "Predict the most popular answer to each of five daily survey questions and see where your guesses rank.",
+      "tags": []
+    },
+    {
+      "id": "japanese-tea-label-quiz",
+      "name": "Japanese Tea Label Quiz",
+      "url": "https://www.prefecturestea.com/japanese-tea-label-quiz",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Decode five real Japanese tea tin labels each day, reading kanji for prefectures, cultivars, harvest flushes, and Reiwa dates.",
       "tags": []
     },
     {
@@ -2751,6 +3003,17 @@
       "tags": []
     },
     {
+      "id": "keillion-game",
+      "name": "Keillion Game",
+      "url": "https://keilliongame.com/",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Answer seven timed open-ended prompts across a 210-category vault where rarer valid answers dive deeper toward 7,000 meters.",
+      "tags": [
+        "unlimited"
+      ]
+    },
+    {
       "id": "krillion-auf-deutsch",
       "name": "Krillion auf Deutsch",
       "url": "https://krillion.de/",
@@ -2769,6 +3032,15 @@
       "category": "trivia",
       "platform": "web",
       "description": "Answer a daily space-themed trivia challenge whose choices shape a galaxy shared by every player.",
+      "tags": []
+    },
+    {
+      "id": "milepost",
+      "name": "Milepost",
+      "url": "https://dharmeshtal85-blip.github.io/milepost-game/",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Seven 25-second daily prompts where rarer valid answers drive you farther across America.",
       "tags": []
     },
     {
@@ -2850,6 +3122,17 @@
       ]
     },
     {
+      "id": "rarebot",
+      "name": "RAREBOT",
+      "url": "https://rarebot.finnstergram.com/",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Answer seven prompts with twenty-five seconds each; the rarer your correct answer, the more it scores.",
+      "tags": [
+        "paywalled"
+      ]
+    },
+    {
       "id": "revealed",
       "name": "Revealed",
       "url": "https://www.britannica.com/games/revealed",
@@ -2888,17 +3171,6 @@
       ]
     },
     {
-      "id": "squingo",
-      "name": "Squingo",
-      "url": "https://playdlegames.com/play/squingo",
-      "category": "trivia",
-      "platform": "web",
-      "description": "Answer nine category prompts on a 3x3 board to complete daily word and trivia Bingo lines.",
-      "tags": [
-        "unlimited"
-      ]
-    },
-    {
       "id": "thrice",
       "name": "Thrice",
       "url": "https://thrice.geekswhodrink.com/",
@@ -2915,6 +3187,17 @@
       "platform": "web",
       "description": "Keep answering correctly to stay on the wire; one slip ends the run.",
       "tags": []
+    },
+    {
+      "id": "tonbot",
+      "name": "TONBOT",
+      "url": "https://tonbot.finnstergram.com/",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Name answers in the category of the day whose hidden numbers add up to exactly 100 in three throws; go over and you are bust.",
+      "tags": [
+        "paywalled"
+      ]
     },
     {
       "id": "uncommon-trivia",
@@ -3117,39 +3400,12 @@
       "tags": []
     },
     {
-      "id": "paint-swirl-game",
-      "name": "Paint Swirl Game",
-      "url": "https://paintswirlgames.com/",
-      "category": "visual",
-      "platform": "web",
-      "description": "Pour five paints, swirl them together and match three new target colours every day.",
-      "tags": []
-    },
-    {
       "id": "picsey",
       "name": "Picsey",
       "url": "https://picsey.io/",
       "category": "visual",
       "platform": "web",
       "description": "Identify an image from a handful of colour-sampled pixels.",
-      "tags": []
-    },
-    {
-      "id": "plain-game",
-      "name": "Plain Game",
-      "url": "https://plaingame.fun/",
-      "category": "visual",
-      "platform": "web",
-      "description": "Seven daily rounds of naming things close to a target number or estimating everyday facts; an independent edition of Plain.",
-      "tags": []
-    },
-    {
-      "id": "play-color-by-number",
-      "name": "Play Color by Number",
-      "url": "https://playcolorbynumber.com/",
-      "category": "visual",
-      "platform": "web",
-      "description": "Fill in a shared daily color-by-number plate, drawn in either pixel or smooth vector style.",
       "tags": []
     },
     {
@@ -3162,6 +3418,17 @@
       "tags": [
         "unlimited",
         "multiplayer"
+      ]
+    },
+    {
+      "id": "play-headcount",
+      "name": "Play Headcount",
+      "url": "https://playheadcount.com/",
+      "category": "visual",
+      "platform": "web",
+      "description": "Inspect five quirky animated rooms each day and estimate the exact crowd count, with an unlimited practice mode.",
+      "tags": [
+        "unlimited"
       ]
     },
     {
@@ -3194,6 +3461,17 @@
       "tags": []
     },
     {
+      "id": "roam",
+      "name": "Roam",
+      "url": "https://www.roamknight.com/",
+      "category": "visual",
+      "platform": "web",
+      "description": "Estimate seven real-world numbers a day with one timed guess each, scored by how close you land.",
+      "tags": [
+        "unlimited"
+      ]
+    },
+    {
       "id": "scrandle",
       "name": "Scrandle",
       "url": "https://scrandle.com/",
@@ -3220,15 +3498,6 @@
       "category": "visual",
       "platform": "web",
       "description": "A new pair of near-identical images every day.",
-      "tags": []
-    },
-    {
-      "id": "toon-tone",
-      "name": "Toon Tone",
-      "url": "https://toontone.io/",
-      "category": "visual",
-      "platform": "web",
-      "description": "Guess the exact colour of a daily cartoon, anime or superhero character from memory, dialling it in with HSB sliders.",
       "tags": []
     },
     {
@@ -3369,6 +3638,26 @@
       "tags": []
     },
     {
+      "id": "golfbot",
+      "name": "GOLFBOT",
+      "url": "https://golfbot.finnstergram.com/",
+      "category": "arcade",
+      "platform": "web",
+      "description": "Putt three small holes a day where every gate moves one step each time you take a stroke.",
+      "tags": [
+        "paywalled"
+      ]
+    },
+    {
+      "id": "hold-the-line-daily",
+      "name": "Hold the Line Daily",
+      "url": "https://puredalek.github.io/a-guilds-tale-press-kit/hold-the-line.html?challenge=daily",
+      "category": "arcade",
+      "platform": "web",
+      "description": "Clear three enemy lanes in two rounds by choosing when each recruit should slash or guard against attacks shown in advance.",
+      "tags": []
+    },
+    {
       "id": "jigsy",
       "name": "Jigsy",
       "url": "https://jigsy.app/",
@@ -3385,6 +3674,17 @@
       "platform": "web",
       "description": "A physics-golf daily that lives up to its name.",
       "tags": []
+    },
+    {
+      "id": "mergesaw",
+      "name": "Mergesaw",
+      "url": "https://mergesaw.com/",
+      "category": "arcade",
+      "platform": "web",
+      "description": "Swap tiles to rebuild the daily picture against the clock, moving correctly joined pieces as a single group.",
+      "tags": [
+        "paywalled"
+      ]
     },
     {
       "id": "mini-golf",
@@ -3501,6 +3801,15 @@
       "tags": []
     },
     {
+      "id": "kamea-daily-master",
+      "name": "Kamea Daily Master",
+      "url": "https://retroarcade.ai/kamea/puzzles",
+      "category": "board-card",
+      "platform": "web",
+      "description": "Force a win in three turns by jumping or sliding pieces whose moves change with the colour of the tile they land on.",
+      "tags": []
+    },
+    {
       "id": "lichess-daily-puzzle",
       "name": "Lichess Daily Puzzle",
       "url": "https://lichess.org/training/daily",
@@ -3557,14 +3866,14 @@
       "tags": []
     },
     {
-      "id": "puzzmo",
-      "name": "Puzzmo",
-      "url": "https://www.puzzmo.com/",
+      "id": "guessiloop",
+      "name": "GuessiLoop",
+      "url": "https://guessiloop.com/",
       "category": "hubs",
       "platform": "web",
-      "description": "A dozen well-crafted dailies with genuinely good design; several are free, the rest are subscriber-only.",
+      "description": "Free no-login arcade hub combining daily 1,000-point challenges and unlimited practice modes for rare-answer trivia, perception, and word games.",
       "tags": [
-        "paywalled"
+        "unlimited"
       ]
     },
     {
@@ -3651,17 +3960,6 @@
       "tags": []
     },
     {
-      "id": "minigamedaily",
-      "name": "MiniGameDaily",
-      "url": "https://minigamedaily.com/",
-      "category": "hubs",
-      "platform": "web",
-      "description": "Free daily browser puzzle hub with 25-second rarity-scoring trivia drills, daily consensus surveys, and an interactive 197-country world map game.",
-      "tags": [
-        "unlimited"
-      ]
-    },
-    {
       "id": "netflix-puzzled",
       "name": "Netflix Puzzled",
       "url": "https://www.netflix.com/tudum/puzzled",
@@ -3701,6 +3999,15 @@
       ]
     },
     {
+      "id": "playdailynow",
+      "name": "PlayDailyNow",
+      "url": "https://playdailynow.com/",
+      "category": "hubs",
+      "platform": "web",
+      "description": "Ten original daily puzzles, from rarest-answer trivia and brand colour matching to a physics balancing game, with a 21-day archive.",
+      "tags": []
+    },
+    {
       "id": "pokequizz",
       "name": "Pokequizz",
       "url": "https://pokequizz.com/en/",
@@ -3730,6 +4037,17 @@
       "platform": "web",
       "description": "Several original daily logic and word puzzles with a clean, ad-free interface.",
       "tags": []
+    },
+    {
+      "id": "puzzmo",
+      "name": "Puzzmo",
+      "url": "https://www.puzzmo.com/",
+      "category": "hubs",
+      "platform": "web",
+      "description": "A dozen well-crafted dailies with genuinely good design; several are free, the rest are subscriber-only.",
+      "tags": [
+        "paywalled"
+      ]
     },
     {
       "id": "simple-games-today",
@@ -3886,14 +4204,9 @@
           "description": "Free catalog of 86+ Wordle-like daily and unlimited puzzles with favorites and My Daily tracking."
         },
         {
-          "name": "SameRound",
-          "url": "https://sameroundgames.com/same-daily-challenge/",
-          "description": "Find games where friends get the same daily puzzle and check reset times and guest access before playing."
-        },
-        {
-          "name": "Games Like Wordle",
-          "url": "https://gameslikewordle.org/",
-          "description": "A playable daily five-letter word game plus a curated guide to games like Wordle."
+          "name": "Daily List",
+          "url": "https://dailylist.games/",
+          "description": "Free daily browser games grouped by estimated play time, with spoiler-free guides."
         }
       ]
     },
