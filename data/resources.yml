@@ -73,6 +73,9 @@
     - name: SameRound
       url: https://sameroundgames.com/same-daily-challenge/
       description: Find games where friends get the same daily puzzle and check reset times and guest access before playing.
+    - name: Games Like Wordle
+      url: https://gameslikewordle.org/
+      description: A playable daily five-letter word game plus a curated guide to games like Wordle.
 
 - id: communities
   title: Communities
