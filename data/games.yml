@@ -540,6 +540,12 @@
   platform: web
   description: Build words up a tower of cells where every level constrains the next.
 
+- name: Daily Word Search
+  url: https://coffeehourgames.com/daily-word-search/
+  category: word-grids
+  platform: web
+  description: Find every word from the day's themed list in a grid that grows through the week, in six languages.
+
 - name: DailyGrid
   url: https://www.reddit.com/r/DailyGrid/
   category: word-grids
