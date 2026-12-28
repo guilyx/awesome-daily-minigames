@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 405,
+    "games": 406,
     "categories": 18,
     "reddit": 21
   },
@@ -942,6 +942,15 @@
       "category": "word-grids",
       "platform": "web",
       "description": "Trace words across a letter grid by swiping lock-screen-style patterns.",
+      "tags": []
+    },
+    {
+      "id": "rareword",
+      "name": "Rareword",
+      "url": "https://wordscorner.com/rareword",
+      "category": "word-grids",
+      "platform": "web",
+      "description": "Seven daily prompts like \"a word with Q but no U\", where rarer real words score more points.",
       "tags": []
     },
     {
