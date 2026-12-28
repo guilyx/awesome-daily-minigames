@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 391,
+    "games": 392,
     "categories": 18,
     "reddit": 21
   },
@@ -2683,6 +2683,17 @@
       "platform": "web",
       "description": "Answer five daily trivia questions by typing, where faster answers save more pancakes from burning.",
       "tags": []
+    },
+    {
+      "id": "bookillion",
+      "name": "Bookillion",
+      "url": "https://bookillion.io/",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Name books, authors, characters, and fantasy or romance series across seven timed daily prompts, where rarer correct answers score more.",
+      "tags": [
+        "unlimited"
+      ]
     },
     {
       "id": "clocked",

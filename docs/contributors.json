@@ -87,7 +87,34 @@
       "entries": 4
     },
     {
-      "rank": 4,
+      "rank": 2,
+      "login": "greenham13",
+      "avatar": "https://avatars.githubusercontent.com/u/7296192?v=4",
+      "url": "https://github.com/greenham13",
+      "contributions": 4,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Melodillion (daily music rarity quiz)",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/260",
+          "merged": "2026-12-28"
+        },
+        {
+          "title": "Add Kpopillion (daily K-pop rarity quiz)",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/261",
+          "merged": "2026-12-28"
+        },
+        {
+          "title": "Add Blitzillion (daily NFL rarity quiz)",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/262",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 4
+    },
+    {
+      "rank": 5,
       "login": "jrotenstein",
       "avatar": "https://avatars.githubusercontent.com/u/5842760?v=4",
       "url": "https://github.com/jrotenstein",
@@ -104,7 +131,7 @@
       "entries": 4
     },
     {
-      "rank": 5,
+      "rank": 6,
       "login": "aneeshakc88",
       "avatar": "https://avatars.githubusercontent.com/u/216345084?v=4",
       "url": "https://github.com/aneeshakc88",
@@ -131,7 +158,7 @@
       "entries": 3
     },
     {
-      "rank": 5,
+      "rank": 6,
       "login": "646826",
       "avatar": "https://avatars.githubusercontent.com/u/1565611?v=4",
       "url": "https://github.com/646826",
@@ -158,7 +185,7 @@
       "entries": 3
     },
     {
-      "rank": 5,
+      "rank": 6,
       "login": "llyons151",
       "avatar": "https://avatars.githubusercontent.com/u/137818217?v=4",
       "url": "https://github.com/llyons151",
@@ -185,7 +212,7 @@
       "entries": 3
     },
     {
-      "rank": 5,
+      "rank": 6,
       "login": "morckster",
       "avatar": "https://avatars.githubusercontent.com/u/10408091?v=4",
       "url": "https://github.com/morckster",
@@ -212,7 +239,7 @@
       "entries": 3
     },
     {
-      "rank": 5,
+      "rank": 6,
       "login": "soler-yang",
       "avatar": "https://avatars.githubusercontent.com/u/57783308?v=4",
       "url": "https://github.com/soler-yang",
@@ -239,7 +266,7 @@
       "entries": 3
     },
     {
-      "rank": 5,
+      "rank": 6,
       "login": "webgamelove",
       "avatar": "https://avatars.githubusercontent.com/u/362049723?v=4",
       "url": "https://github.com/webgamelove",
@@ -261,33 +288,6 @@
           "title": "Add Batter Hurry! to Trivia & Knowledge",
           "url": "https://github.com/guilyx/awesome-daily-minigames/issues/213",
           "merged": "2026-12-15"
-        }
-      ],
-      "entries": 3
-    },
-    {
-      "rank": 5,
-      "login": "greenham13",
-      "avatar": "https://avatars.githubusercontent.com/u/7296192?v=4",
-      "url": "https://github.com/greenham13",
-      "contributions": 3,
-      "first": "2026-12-28",
-      "last": "2026-12-28",
-      "recent": [
-        {
-          "title": "Add Melodillion (daily music rarity quiz)",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/260",
-          "merged": "2026-12-28"
-        },
-        {
-          "title": "Add Kpopillion (daily K-pop rarity quiz)",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/261",
-          "merged": "2026-12-28"
-        },
-        {
-          "title": "Add Blitzillion (daily NFL rarity quiz)",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/262",
-          "merged": "2026-12-28"
         }
       ],
       "entries": 3
@@ -3219,6 +3219,16 @@
       "userId": 352138714,
       "added": [
         "Tipoff"
+      ]
+    },
+    "287": {
+      "number": 287,
+      "title": "Add Bookillion (daily books & reading rarity quiz)",
+      "merged": "2026-12-28",
+      "login": "greenham13",
+      "userId": 7296192,
+      "added": [
+        "Bookillion"
       ]
     },
     "323": {
