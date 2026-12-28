@@ -1814,6 +1814,23 @@
     },
     {
       "rank": 31,
+      "login": "PureDalek",
+      "avatar": "https://avatars.githubusercontent.com/u/82937954?v=4",
+      "url": "https://github.com/PureDalek",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Hold the Line Daily to Arcade & Skill",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/216",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 31,
       "login": "sherotree",
       "avatar": "https://avatars.githubusercontent.com/u/30014895?v=4",
       "url": "https://github.com/sherotree",
@@ -3058,6 +3075,17 @@
       "userId": 4221924,
       "added": [
         "Daily Hashi"
+      ]
+    },
+    "221": {
+      "number": 221,
+      "title": "Add Hold the Line Daily to Arcade & Skill",
+      "merged": "2026-12-28",
+      "login": "PureDalek",
+      "issue": 216,
+      "userId": 82937954,
+      "added": [
+        "Hold the Line Daily"
       ]
     },
     "222": {

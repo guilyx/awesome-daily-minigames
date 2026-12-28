@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 404,
+    "games": 405,
     "categories": 18,
     "reddit": 21
   },
@@ -3526,6 +3526,15 @@
       "tags": [
         "paywalled"
       ]
+    },
+    {
+      "id": "hold-the-line-daily",
+      "name": "Hold the Line Daily",
+      "url": "https://puredalek.github.io/a-guilds-tale-press-kit/hold-the-line.html?challenge=daily",
+      "category": "arcade",
+      "platform": "web",
+      "description": "Clear three enemy lanes in two rounds by choosing when each recruit should slash or guard against attacks shown in advance.",
+      "tags": []
     },
     {
       "id": "jigsy",
