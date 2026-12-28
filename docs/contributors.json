@@ -1712,6 +1712,23 @@
     },
     {
       "rank": 31,
+      "login": "dharmeshtal85-blip",
+      "avatar": "https://avatars.githubusercontent.com/u/329358552?v=4",
+      "url": "https://github.com/dharmeshtal85-blip",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Milepost to Trivia & Knowledge",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/249",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 31,
       "login": "diaozxin007",
       "avatar": "https://avatars.githubusercontent.com/u/8286584?v=4",
       "url": "https://github.com/diaozxin007",
@@ -3271,6 +3288,17 @@
       "userId": 137818217,
       "added": [
         "Soulsillion"
+      ]
+    },
+    "253": {
+      "number": 253,
+      "title": "Add Milepost to Trivia & Knowledge",
+      "merged": "2026-12-28",
+      "login": "dharmeshtal85-blip",
+      "issue": 249,
+      "userId": 329358552,
+      "added": [
+        "Milepost"
       ]
     },
     "254": {

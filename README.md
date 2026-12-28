@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **407 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **408 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -407,6 +407,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Keillion Game](https://keilliongame.com/) - Answer seven timed open-ended prompts across a 210-category vault where rarer valid answers dive deeper toward 7,000 meters.
 - 💰 [Krillion auf Deutsch](https://krillion.de/) - Answer seven original German trivia questions each day and earn more points for less obvious correct answers.
 - [Krillion Space](https://krilion.app/) - Answer a daily space-themed trivia challenge whose choices shape a galaxy shared by every player.
+- [Milepost](https://dharmeshtal85-blip.github.io/milepost-game/) - Seven 25-second daily prompts where rarer valid answers drive you farther across America.
 - [Nanizo](https://nanizo.com/en/daily/) - Ten trivia questions a day, the same for everyone and one try only, scored on accuracy and speed with world and country leaderboards.
 - [Noillirk (Puffer Party edition)](https://pufferparty.org/noillirk/) - Guess the most familiar valid answer for each of seven categories on a shared daily board.
 - [Oh My Stars](https://astroblurbs.work/games/ohmystars) - Guess a featured celebrity's Sun, Moon and Rising signs in a daily astrology puzzle.

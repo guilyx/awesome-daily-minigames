@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 407,
+    "games": 408,
     "categories": 18,
     "reddit": 21
   },
@@ -2940,6 +2940,15 @@
       "category": "trivia",
       "platform": "web",
       "description": "Answer a daily space-themed trivia challenge whose choices shape a galaxy shared by every player.",
+      "tags": []
+    },
+    {
+      "id": "milepost",
+      "name": "Milepost",
+      "url": "https://dharmeshtal85-blip.github.io/milepost-game/",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Seven 25-second daily prompts where rarer valid answers drive you farther across America.",
       "tags": []
     },
     {
