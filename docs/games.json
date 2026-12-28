@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 419,
+    "games": 420,
     "categories": 18,
     "reddit": 21
   },
@@ -2947,6 +2947,15 @@
       "tags": [
         "classic"
       ]
+    },
+    {
+      "id": "guess-the-food",
+      "name": "Guess the Food",
+      "url": "https://guessthefoodgame.com/daily-challenge/",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Name five dishes from real food photos, spending points on origin, ingredient or name clues when you get stuck.",
+      "tags": []
     },
     {
       "id": "guess-the-gap",

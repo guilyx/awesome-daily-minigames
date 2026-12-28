@@ -1865,6 +1865,23 @@
     },
     {
       "rank": 31,
+      "login": "LynneLan3",
+      "avatar": "https://avatars.githubusercontent.com/u/131343437?v=4",
+      "url": "https://github.com/LynneLan3",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Guess the Food to Trivia & Knowledge",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/315",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 31,
       "login": "Lz020316",
       "avatar": "https://avatars.githubusercontent.com/u/62791515?v=4",
       "url": "https://github.com/Lz020316",
@@ -3908,6 +3925,17 @@
       "userId": 290446223,
       "added": [
         "Kamea Daily Master"
+      ]
+    },
+    "320": {
+      "number": 320,
+      "title": "Add Guess the Food to Trivia & Knowledge",
+      "merged": "2026-12-28",
+      "login": "LynneLan3",
+      "issue": 315,
+      "userId": 131343437,
+      "added": [
+        "Guess the Food"
       ]
     },
     "323": {

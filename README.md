@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **419 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **420 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -408,6 +408,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [FoodGuessr](https://www.foodguessr.com/) - Name the country a dish comes from, three plates a day.
 - [FoodieGame](https://www.foodiegame.org/) - Test your tastebuds! Discover world cuisines and pinpoint where every dish comes from.
 - [Google Feud](https://googlefeud.com/) - Complete the search query the way the rest of the internet did.
+- [Guess the Food](https://guessthefoodgame.com/daily-challenge/) - Name five dishes from real food photos, spending points on origin, ingredient or name clues when you get stuck.
 - [Guess the Gap](https://famemetric.com/en/gap) - Pick the pair of creators with the closest follower counts over three daily rounds, then see the real gaps.
 - [GuessCrowd](https://guesscrowd.com/) - Predict the most popular answer to each of five daily survey questions and see where your guesses rank.
 - [Japanese Tea Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz) - Decode five real Japanese tea tin labels each day, reading kanji for prefectures, cultivars, harvest flushes, and Reiwa dates.
