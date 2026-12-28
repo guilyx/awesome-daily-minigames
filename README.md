@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **399 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **400 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -381,7 +381,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 
 > General knowledge, rankings, news quizzes and list-completion games.
 
-- [FoodieGame](https://www.foodiegame.org/) - Test your tastebuds! Discover world cuisines and pinpoint where every dish comes from.
+- [Smartest Country Games](https://smartestcountrygames.com/daily-challenge) - Play a daily 1v1 world trivia challenge across 196 countries covering geography, flags, science, and history.
 - [3Pick2](https://3pick2.com/) - Keep two of three daily options, each hiding a catch, then compare your picks with friends.
 - [Age of the Day](https://ageoftheday.com/) - Ten shared nostalgia questions estimate your age every day, with a result card, streak and friend challenge link.
 - [Batter Hurry!](https://webgamesdaily.com/batter-hurry) - Answer five daily trivia questions by typing, where faster answers save more pancakes from burning.
@@ -394,6 +394,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Factle](https://frontofficesports.com/trivia/factle) - Guess the entries in a real top-five list, ranked in the right order.
 - [Floored](https://playfloored.com/) - Five ranked lists a day, each with a target rank; guess any item to see its rank and work higher or lower until you land on it.
 - [FoodGuessr](https://www.foodguessr.com/) - Name the country a dish comes from, three plates a day.
+- [FoodieGame](https://www.foodiegame.org/) - Test your tastebuds! Discover world cuisines and pinpoint where every dish comes from.
 - [Google Feud](https://googlefeud.com/) - Complete the search query the way the rest of the internet did.
 - [Guess the Gap](https://famemetric.com/en/gap) - Pick the pair of creators with the closest follower counts over three daily rounds, then see the real gaps.
 - [GuessCrowd](https://guesscrowd.com/) - Predict the most popular answer to each of five daily survey questions and see where your guesses rank.

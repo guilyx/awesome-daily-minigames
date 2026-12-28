@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 399,
+    "games": 400,
     "categories": 18,
     "reddit": 21
   },
@@ -2696,12 +2696,12 @@
       "tags": []
     },
     {
-      "id": "foodiegame",
-      "name": "FoodieGame",
-      "url": "https://www.foodiegame.org/",
+      "id": "smartest-country-games",
+      "name": "Smartest Country Games",
+      "url": "https://smartestcountrygames.com/daily-challenge",
       "category": "trivia",
       "platform": "web",
-      "description": "Test your tastebuds! Discover world cuisines and pinpoint where every dish comes from.",
+      "description": "Play a daily 1v1 world trivia challenge across 196 countries covering geography, flags, science, and history.",
       "tags": []
     },
     {
@@ -2814,6 +2814,15 @@
       "category": "trivia",
       "platform": "web",
       "description": "Name the country a dish comes from, three plates a day.",
+      "tags": []
+    },
+    {
+      "id": "foodiegame",
+      "name": "FoodieGame",
+      "url": "https://www.foodiegame.org/",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Test your tastebuds! Discover world cuisines and pinpoint where every dish comes from.",
       "tags": []
     },
     {

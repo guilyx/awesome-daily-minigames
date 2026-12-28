@@ -1725,11 +1725,6 @@
   category: trivia
   platform: web
   description: Play a daily 1v1 world trivia challenge across 196 countries covering geography, flags, science, and history.
-- name: FoodieGame
-  url: https://www.foodiegame.org/
-  category: trivia
-  platform: web
-  description: Test your tastebuds! Discover world cuisines and pinpoint where every dish comes from.
 
 - name: 3Pick2
   url: https://3pick2.com/
@@ -1804,6 +1799,12 @@
   category: trivia
   platform: web
   description: Name the country a dish comes from, three plates a day.
+
+- name: FoodieGame
+  url: https://www.foodiegame.org/
+  category: trivia
+  platform: web
+  description: Test your tastebuds! Discover world cuisines and pinpoint where every dish comes from.
 
 - name: Google Feud
   url: https://googlefeud.com/
