@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **402 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **403 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -86,7 +86,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 
 > Group them, link them, or close in on a secret word by meaning rather than spelling.
 
-- [Word Bridge](https://bludle.com/wordbridge/) - Find one word that forms a familiar compound or phrase with both words on the daily board.
+- 💰 [ODDLINK](https://www.oddlink.me/) - See two pictures and type one word that links them in 30 seconds; the rarer your link, the more points it scores.
 - [Cemantle](https://cemantle.certitudes.org/) - Semantle's hot-and-cold sibling, reporting temperature instead of a raw rank.
 - [ClueRoll](https://clueroll.com/) - Find the word linking three clues, then roll lettered cubes into place so their top faces spell the answer.
 - [Combinations](https://combinations.org/) - Find the word that pairs with every one of the given words to form a compound.
@@ -106,6 +106,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Stacks](https://www.theatlantic.com/games/stacks/) - The Atlantic's stacking word game, where each answer feeds the next.
 - [TrioNine](https://trionine.day/) - Sort nine words into three connected groups of three, with four mistakes allowed on each daily board.
 - [Weaver](https://weavergame.org/) - Classic word ladder — change one letter at a time to get from the start word to the end word.
+- [Word Bridge](https://bludle.com/wordbridge/) - Find one word that forms a familiar compound or phrase with both words on the daily board.
 - [word.golf](https://word.golf/) - Travel between two words in as few semantic hops as possible.
 - [WordWeb](https://blendletan.github.io/WordWeb/) - Connect the day's words by changing one letter at a time while using as few words as possible.
 

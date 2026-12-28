@@ -1763,6 +1763,23 @@
     },
     {
       "rank": 31,
+      "login": "petalemedia",
+      "avatar": "https://avatars.githubusercontent.com/u/284402287?v=4",
+      "url": "https://github.com/petalemedia",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add ODDLINK to Word Association & Connections",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/312",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 31,
       "login": "princehuang",
       "avatar": "https://avatars.githubusercontent.com/u/11406914?v=4",
       "url": "https://github.com/princehuang",
@@ -3434,6 +3451,16 @@
       "userId": 11406914,
       "added": [
         "Mergesaw"
+      ]
+    },
+    "312": {
+      "number": 312,
+      "title": "Add ODDLINK to Word Association & Connections",
+      "merged": "2026-12-28",
+      "login": "petalemedia",
+      "userId": 284402287,
+      "added": [
+        "ODDLINK"
       ]
     },
     "323": {

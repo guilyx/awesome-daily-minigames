@@ -224,12 +224,6 @@
   description: See two pictures and type one word that links them in 30 seconds; the rarer your link, the more points it scores.
   tags: [paywalled]
 
-- name: Word Bridge
-  url: https://bludle.com/wordbridge/
-  category: word-connections
-  platform: web
-  description: Find one word that forms a familiar compound or phrase with both words on the daily board.
-
 - name: Cemantle
   url: https://cemantle.certitudes.org/
   category: word-connections
@@ -347,6 +341,12 @@
   category: word-connections
   platform: web
   description: Classic word ladder — change one letter at a time to get from the start word to the end word.
+
+- name: Word Bridge
+  url: https://bludle.com/wordbridge/
+  category: word-connections
+  platform: web
+  description: Find one word that forms a familiar compound or phrase with both words on the daily board.
 
 - name: word.golf
   url: https://word.golf/

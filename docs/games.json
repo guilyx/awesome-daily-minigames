@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 402,
+    "games": 403,
     "categories": 18,
     "reddit": 21
   },
@@ -427,13 +427,15 @@
       "tags": []
     },
     {
-      "id": "word-bridge",
-      "name": "Word Bridge",
-      "url": "https://bludle.com/wordbridge/",
+      "id": "oddlink",
+      "name": "ODDLINK",
+      "url": "https://www.oddlink.me/",
       "category": "word-connections",
       "platform": "web",
-      "description": "Find one word that forms a familiar compound or phrase with both words on the daily board.",
-      "tags": []
+      "description": "See two pictures and type one word that links them in 30 seconds; the rarer your link, the more points it scores.",
+      "tags": [
+        "paywalled"
+      ]
     },
     {
       "id": "cemantle",
@@ -613,6 +615,15 @@
       "category": "word-connections",
       "platform": "web",
       "description": "Classic word ladder — change one letter at a time to get from the start word to the end word.",
+      "tags": []
+    },
+    {
+      "id": "word-bridge",
+      "name": "Word Bridge",
+      "url": "https://bludle.com/wordbridge/",
+      "category": "word-connections",
+      "platform": "web",
+      "description": "Find one word that forms a familiar compound or phrase with both words on the daily board.",
       "tags": []
     },
     {
