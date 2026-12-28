@@ -1766,6 +1766,23 @@
     },
     {
       "rank": 32,
+      "login": "beestro",
+      "avatar": "https://avatars.githubusercontent.com/u/10185052?v=4",
+      "url": "https://github.com/beestro",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Warmer Warmer to Word Association & Connections",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/184",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 32,
       "login": "BigKelLearns",
       "avatar": "https://avatars.githubusercontent.com/u/45374291?v=4",
       "url": "https://github.com/BigKelLearns",
@@ -4358,6 +4375,17 @@
       "userId": 302544441,
       "added": [
         "Price Check by DailyPlay"
+      ]
+    },
+    "328": {
+      "number": 328,
+      "title": "Add Warmer Warmer to Word Association & Connections",
+      "merged": "2026-12-28",
+      "login": "beestro",
+      "issue": 184,
+      "userId": 10185052,
+      "added": [
+        "Warmer Warmer"
       ]
     }
   }

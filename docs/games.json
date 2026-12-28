@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 437,
+    "games": 438,
     "categories": 18,
     "reddit": 21
   },
@@ -624,6 +624,15 @@
       "category": "word-connections",
       "platform": "web",
       "description": "Sort nine words into three connected groups of three, with four mistakes allowed on each daily board.",
+      "tags": []
+    },
+    {
+      "id": "warmer-warmer",
+      "name": "Warmer Warmer",
+      "url": "https://warmerwarmer.com/",
+      "category": "word-connections",
+      "platform": "web",
+      "description": "Guess any word and a temperature shows how close its meaning is to the secret word, in more than 30 languages.",
       "tags": []
     },
     {

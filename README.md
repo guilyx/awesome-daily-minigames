@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **437 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **438 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -107,6 +107,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Semantle](https://semantle.com/) - The original semantic-similarity hunt, and still one of the hardest daily games there is.
 - [Stacks](https://www.theatlantic.com/games/stacks/) - The Atlantic's stacking word game, where each answer feeds the next.
 - [TrioNine](https://trionine.day/) - Sort nine words into three connected groups of three, with four mistakes allowed on each daily board.
+- [Warmer Warmer](https://warmerwarmer.com/) - Guess any word and a temperature shows how close its meaning is to the secret word, in more than 30 languages.
 - [Weaver](https://weavergame.org/) - Classic word ladder — change one letter at a time to get from the start word to the end word.
 - [Word Bridge](https://bludle.com/wordbridge/) - Find one word that forms a familiar compound or phrase with both words on the daily board.
 - [word.golf](https://word.golf/) - Travel between two words in as few semantic hops as possible.
