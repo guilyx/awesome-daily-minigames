@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **397 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **398 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -310,7 +310,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 
 > Frames, filmographies, box office numbers and casting grids.
 
-- [Framed](https://framed.wtf/) - Name the film from a single still; each miss buys you another frame.
+- [RandomMovie Daily](https://randommovie.app/daily) - Guess the daily movie from progressive clues and release details.
 - [Actorle](https://actorle.com/) - Identify an actor from a filmography with the titles blanked out and only genres and ratings showing.
 - [Box Office Game](https://boxofficega.me/) - Name the top five films at the US box office for a mystery weekend in history.
 - [Cinematrix](https://www.vulture.com/article/daily-movie-grid-trivia-game-cinematrix.html) - Vulture's 3x3 film grid — fill each cell with a movie matching both criteria.
@@ -320,6 +320,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Emoji Guessing Game](https://www.500toolbox.com/tools/games/emoji-guess) - Name the film, TV show, food or phrase from one shared daily emoji clue, against a timer with three lives.
 - [FilmLink](https://filmlink.io/) - Connect two films through shared cast and crew in as few steps as you can.
 - [Flickle](https://flickle.app/) - Guess the film from a one-second clip that grows longer with every wrong answer.
+- [Framed](https://framed.wtf/) - Name the film from a single still; each miss buys you another frame.
 - [Gachanime](https://gachanime.gg/en/personnage-mystere) - Guess the anime character of the day in eight tries; each guess compares seven clues such as anime, genres, role and rarity.
 - [Gaps](https://gaps.wtf/) - Fill in the blanked-out words of a famous film quote.
 - [Hungerillion](https://hungerillion.net/) - Answer seven timed Hunger Games prompts, scoring more for less obvious valid characters, places and events.

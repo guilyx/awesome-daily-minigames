@@ -1639,6 +1639,23 @@
     },
     {
       "rank": 30,
+      "login": "Alexlovereading",
+      "avatar": "https://avatars.githubusercontent.com/u/85749996?v=4",
+      "url": "https://github.com/Alexlovereading",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add RandomMovie Daily",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/296",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 30,
       "login": "carrabre",
       "avatar": "https://avatars.githubusercontent.com/u/40183833?v=4",
       "url": "https://github.com/carrabre",
@@ -3311,6 +3328,16 @@
       "userId": 355245306,
       "added": [
         "Chimp Test"
+      ]
+    },
+    "296": {
+      "number": 296,
+      "title": "Add RandomMovie Daily",
+      "merged": "2026-12-28",
+      "login": "Alexlovereading",
+      "userId": 85749996,
+      "added": [
+        "RandomMovie Daily"
       ]
     },
     "323": {

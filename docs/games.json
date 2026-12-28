@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 397,
+    "games": 398,
     "categories": 18,
     "reddit": 21
   },
@@ -2163,15 +2163,13 @@
       "tags": []
     },
     {
-      "id": "framed",
-      "name": "Framed",
-      "url": "https://framed.wtf/",
+      "id": "randommovie-daily",
+      "name": "RandomMovie Daily",
+      "url": "https://randommovie.app/daily",
       "category": "movies-tv",
       "platform": "web",
-      "description": "Name the film from a single still; each miss buys you another frame.",
-      "tags": [
-        "classic"
-      ]
+      "description": "Guess the daily movie from progressive clues and release details.",
+      "tags": []
     },
     {
       "id": "actorle",
@@ -2255,6 +2253,17 @@
       "platform": "web",
       "description": "Guess the film from a one-second clip that grows longer with every wrong answer.",
       "tags": []
+    },
+    {
+      "id": "framed",
+      "name": "Framed",
+      "url": "https://framed.wtf/",
+      "category": "movies-tv",
+      "platform": "web",
+      "description": "Name the film from a single still; each miss buys you another frame.",
+      "tags": [
+        "classic"
+      ]
     },
     {
       "id": "gachanime",

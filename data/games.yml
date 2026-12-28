@@ -1372,12 +1372,6 @@
   category: movies-tv
   platform: web
   description: Guess the daily movie from progressive clues and release details.
-- name: Framed
-  url: https://framed.wtf/
-  category: movies-tv
-  platform: web
-  description: Name the film from a single still; each miss buys you another frame.
-  tags: [classic]
 
 - name: Actorle
   url: https://actorle.com/
@@ -1433,6 +1427,13 @@
   category: movies-tv
   platform: web
   description: Guess the film from a one-second clip that grows longer with every wrong answer.
+
+- name: Framed
+  url: https://framed.wtf/
+  category: movies-tv
+  platform: web
+  description: Name the film from a single still; each miss buys you another frame.
+  tags: [classic]
 
 - name: Gachanime
   url: https://gachanime.gg/en/personnage-mystere
