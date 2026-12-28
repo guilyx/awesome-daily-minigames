@@ -159,6 +159,33 @@
     },
     {
       "rank": 5,
+      "login": "llyons151",
+      "avatar": "https://avatars.githubusercontent.com/u/137818217?v=4",
+      "url": "https://github.com/llyons151",
+      "contributions": 3,
+      "first": "2026-09-19",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Rivallion to Video Games",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/277",
+          "merged": "2026-12-28"
+        },
+        {
+          "title": "Add Soulsillion to Video Games",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/251",
+          "merged": "2026-12-19"
+        },
+        {
+          "title": "Add LoLdoku daily League of Legends puzzles",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/29",
+          "merged": "2026-09-19"
+        }
+      ],
+      "entries": 3
+    },
+    {
+      "rank": 5,
       "login": "morckster",
       "avatar": "https://avatars.githubusercontent.com/u/10408091?v=4",
       "url": "https://github.com/morckster",
@@ -266,29 +293,7 @@
       "entries": 3
     },
     {
-      "rank": 11,
-      "login": "llyons151",
-      "avatar": "https://avatars.githubusercontent.com/u/137818217?v=4",
-      "url": "https://github.com/llyons151",
-      "contributions": 2,
-      "first": "2026-09-19",
-      "last": "2026-12-19",
-      "recent": [
-        {
-          "title": "Add Soulsillion to Video Games",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/251",
-          "merged": "2026-12-19"
-        },
-        {
-          "title": "Add LoLdoku daily League of Legends puzzles",
-          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/29",
-          "merged": "2026-09-19"
-        }
-      ],
-      "entries": 2
-    },
-    {
-      "rank": 11,
+      "rank": 12,
       "login": "griffinley",
       "avatar": "https://avatars.githubusercontent.com/u/270459263?v=4",
       "url": "https://github.com/griffinley",
@@ -310,7 +315,7 @@
       "entries": 2
     },
     {
-      "rank": 11,
+      "rank": 12,
       "login": "christopherjm",
       "avatar": "https://avatars.githubusercontent.com/u/5201338?v=4",
       "url": "https://github.com/christopherjm",
@@ -332,7 +337,7 @@
       "entries": 2
     },
     {
-      "rank": 11,
+      "rank": 12,
       "login": "colinhanson",
       "avatar": "https://avatars.githubusercontent.com/u/4389155?v=4",
       "url": "https://github.com/colinhanson",
@@ -354,7 +359,7 @@
       "entries": 2
     },
     {
-      "rank": 11,
+      "rank": 12,
       "login": "iyuyoung",
       "avatar": "https://avatars.githubusercontent.com/u/8666861?v=4",
       "url": "https://github.com/iyuyoung",
@@ -376,7 +381,7 @@
       "entries": 2
     },
     {
-      "rank": 11,
+      "rank": 12,
       "login": "liuzhen264",
       "avatar": "https://avatars.githubusercontent.com/u/99340884?v=4",
       "url": "https://github.com/liuzhen264",
@@ -398,7 +403,7 @@
       "entries": 2
     },
     {
-      "rank": 11,
+      "rank": 12,
       "login": "Mrxtyyp",
       "avatar": "https://avatars.githubusercontent.com/u/30004228?v=4",
       "url": "https://github.com/Mrxtyyp",
@@ -420,7 +425,7 @@
       "entries": 2
     },
     {
-      "rank": 11,
+      "rank": 12,
       "login": "guyuedumingx",
       "avatar": "https://avatars.githubusercontent.com/u/36192889?v=4",
       "url": "https://github.com/guyuedumingx",
@@ -442,7 +447,7 @@
       "entries": 2
     },
     {
-      "rank": 11,
+      "rank": 12,
       "login": "blugri",
       "avatar": "https://avatars.githubusercontent.com/u/4221924?v=4",
       "url": "https://github.com/blugri",
@@ -464,7 +469,7 @@
       "entries": 2
     },
     {
-      "rank": 11,
+      "rank": 12,
       "login": "DougLee",
       "avatar": "https://avatars.githubusercontent.com/u/2282371?v=4",
       "url": "https://github.com/DougLee",
@@ -486,7 +491,7 @@
       "entries": 2
     },
     {
-      "rank": 11,
+      "rank": 12,
       "login": "istvan-kreisz",
       "avatar": "https://avatars.githubusercontent.com/u/22828003?v=4",
       "url": "https://github.com/istvan-kreisz",
@@ -508,7 +513,7 @@
       "entries": 2
     },
     {
-      "rank": 11,
+      "rank": 12,
       "login": "miaowazhongzi821-wq",
       "avatar": "https://avatars.githubusercontent.com/u/246453063?v=4",
       "url": "https://github.com/miaowazhongzi821-wq",
@@ -3112,6 +3117,16 @@
       "userId": 203169960,
       "added": [
         "One Cloud"
+      ]
+    },
+    "277": {
+      "number": 277,
+      "title": "Add Rivallion to Video Games",
+      "merged": "2026-12-28",
+      "login": "llyons151",
+      "userId": 137818217,
+      "added": [
+        "Rivallion"
       ]
     },
     "281": {

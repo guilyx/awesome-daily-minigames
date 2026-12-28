@@ -1638,6 +1638,13 @@
   platform: web
   description: The Immaculate Grid format applied to the National Pokédex.
 
+- name: Rivallion
+  url: https://www.rivallion.com/
+  category: video-games
+  platform: web
+  description: Name Marvel Rivals heroes, costumes, abilities or maps across seven timed prompts, where rarer correct answers score more.
+  tags: [unlimited]
+
 - name: Seekade
   url: https://seekade.com/
   category: video-games
@@ -1649,13 +1656,6 @@
   category: video-games
   platform: web
   description: Super Smash Bros. character, move and stage guessing modes.
-
-- name: Rivallion
-  url: https://www.rivallion.com/
-  category: video-games
-  platform: web
-  description: Name Marvel Rivals heroes, costumes, abilities or maps across seven timed prompts, where rarer correct answers score more.
-  tags: [unlimited]
 
 - name: Soulsillion
   url: https://www.soulsillion.com/

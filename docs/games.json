@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 387,
+    "games": 388,
     "categories": 18,
     "reddit": 21
   },
@@ -2571,6 +2571,17 @@
       "platform": "web",
       "description": "The Immaculate Grid format applied to the National Pokédex.",
       "tags": []
+    },
+    {
+      "id": "rivallion",
+      "name": "Rivallion",
+      "url": "https://www.rivallion.com/",
+      "category": "video-games",
+      "platform": "web",
+      "description": "Name Marvel Rivals heroes, costumes, abilities or maps across seven timed prompts, where rarer correct answers score more.",
+      "tags": [
+        "unlimited"
+      ]
     },
     {
       "id": "seekade",

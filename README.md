@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **387 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **388 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -363,6 +363,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Minellion Games](https://minelliongames.com/) - Seven 25-second Minecraft 1.21+ trivia prompts where rarer valid answers dig deeper toward Y-64 Bedrock, plus unlimited drills and a 5-bot party mode.
 - [Pokedle](https://pokedle.net/) - Guess the Pokémon from type, generation, habitat and stat comparisons.
 - [Pokedoku](https://pokedoku.com/) - The Immaculate Grid format applied to the National Pokédex.
+- [Rivallion](https://www.rivallion.com/) - Name Marvel Rivals heroes, costumes, abilities or maps across seven timed prompts, where rarer correct answers score more.
 - [Seekade](https://seekade.com/) - Word search featuring a new video game theme every day.
 - [Smashdle](https://smashdle.net/) - Super Smash Bros. character, move and stage guessing modes.
 - [Soulsillion](https://www.soulsillion.com/) - Seven timed FromSoftware trivia prompts a day, where the rarest correct answer from other players scores the most.
