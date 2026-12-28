@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 417,
+    "games": 418,
     "categories": 18,
     "reddit": 21
   },
@@ -2659,6 +2659,15 @@
       "category": "video-games",
       "platform": "web",
       "description": "Connections for The Binding of Isaac's enormous item pool.",
+      "tags": []
+    },
+    {
+      "id": "krilldive-guess-the-game",
+      "name": "KrillDive – Guess the Game",
+      "url": "https://krilldive.com/guess-the-game",
+      "category": "video-games",
+      "platform": "web",
+      "description": "Name five browser or arcade games from clues about how they play, picking from four titles with 25 seconds per clue.",
       "tags": []
     },
     {

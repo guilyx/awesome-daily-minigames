@@ -2052,6 +2052,23 @@
     },
     {
       "rank": 31,
+      "login": "shz80808-byte",
+      "avatar": "https://avatars.githubusercontent.com/u/310126244?v=4",
+      "url": "https://github.com/shz80808-byte",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add KrillDive – Guess the Game to Video Games",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/313",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 31,
       "login": "wuxianzhiai",
       "avatar": "https://avatars.githubusercontent.com/u/268595669?v=4",
       "url": "https://github.com/wuxianzhiai",
@@ -3852,6 +3869,17 @@
       "userId": 48854897,
       "added": [
         "Keillion Game"
+      ]
+    },
+    "318": {
+      "number": 318,
+      "title": "Add KrillDive – Guess the Game to Video Games",
+      "merged": "2026-12-28",
+      "login": "shz80808-byte",
+      "issue": 313,
+      "userId": 310126244,
+      "added": [
+        "KrillDive – Guess the Game"
       ]
     },
     "323": {
