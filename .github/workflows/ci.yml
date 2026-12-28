@@ -41,3 +41,8 @@ jobs:
       # template cannot reach main and stall regeneration there.
       - name: Build (must succeed, result not committed here)
         run: npm run build
+
+      # The deploy makes contributor cards and shrugs off failures, so prove here
+      # that rendering still works: offline (initials instead of avatars) and strict.
+      - name: Render contributor cards
+        run: npm run cards -- --offline --strict

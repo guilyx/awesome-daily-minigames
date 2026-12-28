@@ -44,6 +44,17 @@ const els = {
   ladderList: $('#ladder-list'),
   ladderMore: $('#ladder-more'),
   ladderNote: $('#ladder-note'),
+  cardForm: $('#card'),
+  cardLogin: $('#card-login'),
+  cardLogins: $('#card-logins'),
+  cardMiss: $('#card-miss'),
+  cardView: $('#cardview'),
+  cardImg: $('#cardview-img'),
+  cardX: $('#cardview-x'),
+  cardLinkedin: $('#cardview-linkedin'),
+  cardBluesky: $('#cardview-bluesky'),
+  cardDownload: $('#cardview-download'),
+  cardCopy: $('#cardview-copy'),
 }
 
 const state = {
@@ -460,11 +471,105 @@ async function loadContributors() {
     (ladder.updated ? ` Updated ${monthYear(ladder.updated)}.` : '')
   els.ladder.hidden = false
 
+  setUpCardFinder(people)
+
   const faces = els.thanks.querySelector('.thanks__faces')
   faces.replaceChildren(...people.slice(0, FACES_IN_THANKS).map((person) => avatar(person, 22)))
   const count = els.thanks.querySelector('[data-count="contributors"]')
   count.textContent = String(people.length)
   els.thanks.hidden = false
+}
+
+/* ------------------------------------------------------------ contributor cards */
+
+// Card images, share pages and share links are made by scripts/cards.mjs when the
+// site is deployed; cards/cards.json says what exists and how to share it.
+let cardIndex = null
+
+function loadCardIndex() {
+  cardIndex ??= fetch('cards/cards.json').then((response) => {
+    if (!response.ok) throw new Error(`HTTP ${response.status}`)
+    return response.json()
+  })
+  return cardIndex
+}
+
+/** Accepts "name", "@name" or a github.com profile URL. */
+function loginFrom(input) {
+  const value = input.trim().replace(/^https?:\/\/(www\.)?github\.com\//i, '').replace(/^@/, '')
+  return value.split(/[/?#\s]/)[0]
+}
+
+function showCardMiss(message, withLink = false) {
+  els.cardView.hidden = true
+  els.cardMiss.replaceChildren(message)
+  if (withLink) {
+    const link = document.createElement('a')
+    link.href = 'https://github.com/guilyx/awesome-daily-minigames/issues/new/choose'
+    link.textContent = 'Suggest a game'
+    els.cardMiss.append(' ', link, ', and once it is merged you get a card too.')
+  }
+  els.cardMiss.hidden = false
+}
+
+async function showCard(rawLogin, { scroll = false } = {}) {
+  const login = loginFrom(rawLogin)
+  if (!login) return
+  let cards
+  try {
+    cards = await loadCardIndex()
+  } catch {
+    cardIndex = null
+    showCardMiss('Cards are made each time the site is published. Try again in a few minutes.')
+    return
+  }
+  const card = cards[login.toLowerCase()]
+  if (!card) {
+    showCardMiss(`@${login} is not on the ladder yet.`, true)
+    return
+  }
+  els.cardMiss.hidden = true
+  els.cardImg.src = `cards/${login.toLowerCase()}.png?v=${card.version}`
+  els.cardImg.alt = `Contributor card for @${card.login}`
+  els.cardX.href = card.x
+  els.cardLinkedin.href = card.linkedin
+  els.cardBluesky.href = card.bluesky
+  els.cardDownload.href = `cards/${login.toLowerCase()}.png`
+  els.cardDownload.download = `${login.toLowerCase()}-daily-minigames-card.png`
+  els.cardCopy.dataset.copy = card.page
+  els.cardCopy.textContent = 'Copy link'
+  els.cardView.hidden = false
+  els.cardLogin.value = card.login
+  history.replaceState(null, '', `${location.pathname}${location.search}#card=${card.login}`)
+  if (scroll) els.cardForm.scrollIntoView({ behavior: 'smooth', block: 'start' })
+}
+
+function setUpCardFinder(people) {
+  els.cardLogins.replaceChildren(
+    ...people.map((person) => {
+      const option = document.createElement('option')
+      option.value = person.login
+      return option
+    }),
+  )
+  els.cardForm.addEventListener('submit', (event) => {
+    event.preventDefault()
+    showCard(els.cardLogin.value)
+  })
+  els.cardCopy.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(els.cardCopy.dataset.copy)
+      els.cardCopy.textContent = 'Link copied'
+    } catch {
+      prompt('Copy this link:', els.cardCopy.dataset.copy)
+    }
+  })
+  els.cardImg.addEventListener('error', () => {
+    showCardMiss('This card is still being made. Try again in a few minutes.')
+  })
+  // Links like …/#card=octocat open that card straight away.
+  const match = /^#card=([A-Za-z0-9-]{1,39})$/.exec(location.hash)
+  if (match) showCard(match[1], { scroll: true })
 }
 
 /* ------------------------------------------------------------------ events */

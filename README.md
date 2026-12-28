@@ -555,7 +555,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 
 ## Contributing
 
-Found something missing, or something that has gone dark? [Open an issue](https://github.com/guilyx/awesome-daily-minigames/issues/new/choose) or send a pull request — it is a one-line change to a YAML file.
+Found something missing, or something that has gone dark? [Open an issue](https://github.com/guilyx/awesome-daily-minigames/issues/new/choose) or send a pull request — it is a one-line change to a YAML file. Every merged game puts you on the [contributor ladder](https://guilyx.github.io/awesome-daily-minigames/#contributors) and gets you a contributor card to share.
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) first; it covers what gets in, what does not, and how to regenerate the README. This list is deliberately curated rather than exhaustive, so a game being real is not on its own an argument for adding it. If you want *every* daily game ever shipped, [aukspot/dles](https://github.com/aukspot/dles) has 700+ of them and is excellent.
 

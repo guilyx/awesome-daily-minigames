@@ -676,6 +676,150 @@ h1 {
   max-width: 80ch;
 }
 
+/* ------------------------------------------------------- contributor cards */
+.thanks__card {
+  margin-left: 0.35rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.cardmaker {
+  margin: 0 0 1.25rem;
+  padding: 1rem 1.1rem;
+  max-width: 640px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-raised);
+  scroll-margin-top: 1rem;
+}
+
+.cardmaker__label {
+  display: block;
+  margin-bottom: 0.6rem;
+  font-weight: 600;
+}
+
+.cardmaker__row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cardmaker__at {
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.cardmaker__input {
+  flex: 1;
+  min-width: 0;
+  font: inherit;
+  padding: 0.65rem 0.8rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-strong);
+  background: var(--bg);
+  color: var(--text);
+}
+
+.cardmaker__input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.cardmaker__miss {
+  margin: 0.6rem 0 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.cardmaker__miss a {
+  color: var(--accent);
+  text-underline-offset: 2px;
+}
+
+.cardview {
+  margin: 0 0 1.75rem;
+  max-width: 720px;
+}
+
+.sharecard {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  background: #101114;
+  box-shadow: var(--shadow);
+}
+
+.share-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.85rem;
+}
+
+.share-actions .button,
+.sharepage__next .button {
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Inverted from the page so it stands out in both themes. */
+.share-actions__x {
+  background: var(--text);
+  border-color: var(--text);
+  color: var(--bg);
+}
+
+.share-actions__x:hover {
+  border-color: var(--accent);
+}
+
+/* Share page: docs/c/<login>/, made by scripts/cards.mjs. */
+.sharepage {
+  max-width: 760px;
+  padding: 2rem 0 3rem;
+}
+
+.sharepage__home {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.sharepage__home:hover {
+  color: var(--text);
+}
+
+.sharepage__title {
+  margin: 1rem 0 0.3rem;
+  font-size: 1.6rem;
+  overflow-wrap: anywhere;
+}
+
+.sharepage__lede {
+  margin: 0 0 1.2rem;
+  color: var(--text-muted);
+}
+
+.sharepage__next {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 1.8rem 0 0.8rem;
+}
+
+.sharepage__own {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.sharepage__own a {
+  color: var(--accent);
+  text-underline-offset: 2px;
+}
+
 /* --------------------------------------------------------------- resources */
 .resources {
   margin-top: 1rem;

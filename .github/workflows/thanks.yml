@@ -1,7 +1,13 @@
 name: Thank contributors
 
 # Says thank you on every merged pull request — the moment a contributor is
-# happiest with the project — and points them at the contributor ladder.
+# happiest with the project — and hands them their contributor card, ready to
+# share, plus a link to the contributor ladder.
+#
+# The card is made when the site deploys (scripts/cards.mjs), so this waits
+# until the live site lists the merged pull request, then posts the card with
+# share links. If the deploy is slow or fails, it still says thank you, with
+# the card when one already exists and without it otherwise.
 #
 # It runs on the push that a merge makes to main and looks up the pull request
 # whose merge commit that push is. It deliberately does not use
@@ -26,6 +32,7 @@ jobs:
   thank:
     name: Thank the contributor
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - name: Comment on the merged pull request
         env:
@@ -35,13 +42,20 @@ jobs:
         run: |
           set -euo pipefail
           MAINTAINERS=" guilyx "
-          LADDER="https://guilyx.github.io/awesome-daily-minigames/#contributors"
+          SITE="https://guilyx.github.io/awesome-daily-minigames/"
+          LADDER="${SITE}#contributors"
           MARKER="<!-- contributor-thanks -->"
+          already_thanked() {
+            local bodies
+            bodies=$(gh api --paginate "repos/$REPO/issues/$number/comments" --jq '.[].body')
+            grep -qF "$MARKER" <<<"$bodies"
+          }
+          fetch() { curl -fsSL --retry 2 --max-time 20 "${SITE}$1?t=$(date +%s)"; }
 
           # The pull request this push merged: the one whose merge commit is the pushed commit.
           # GitHub can take a few seconds to link a fresh merge commit to its pull request.
           pr=null
-          for attempt in 1 2 3; do
+          for _ in 1 2 3; do
             pr=$(gh api "repos/$REPO/commits/$SHA/pulls" |
               jq --arg sha "$SHA" 'map(select(.merged_at != null and .merge_commit_sha == $sha)) | first')
             [[ "$pr" != "null" ]] && break
@@ -68,13 +82,46 @@ jobs:
           fi
 
           # A re-run must not thank twice.
-          if gh api --paginate "repos/$REPO/issues/$number/comments" --jq '.[].body' | grep -qF "$MARKER"; then
+          if already_thanked; then
             echo "#$number is already thanked."
             exit 0
           fi
 
-          body=$(printf '%s\n\n%s' \
-            "🎉 Thanks @$login! You're now on the [contributors ladder]($LADDER). If the list helps you, a ⭐ helps others find it." \
-            "$MARKER")
+          # Wait for the deploy that includes this pull request (up to ~20 minutes),
+          # then pick up the contributor's card.
+          live=false
+          for _ in $(seq 1 60); do
+            if fetch contributors.json | jq -e --arg n "$number" '.pulls[$n] != null' >/dev/null 2>&1; then
+              live=true
+              break
+            fi
+            sleep 20
+          done
+          slug="${login,,}"
+          card=$(fetch cards/cards.json 2>/dev/null | jq -c --arg s "$slug" '.[$s] // empty' 2>/dev/null || true)
+          echo "Live site lists #$number: $live. Card for @$login: ${card:+found}${card:-none}."
+
+          if already_thanked; then
+            echo "#$number was thanked while waiting."
+            exit 0
+          fi
+
+          if [[ -n "$card" ]]; then
+            image="${SITE}cards/${slug}.png?v=$(jq -r '.version' <<<"$card")"
+            page=$(jq -r '.page' <<<"$card")
+            x=$(jq -r '.x' <<<"$card")
+            linkedin=$(jq -r '.linkedin' <<<"$card")
+            bluesky=$(jq -r '.bluesky' <<<"$card")
+            printf -v body '%s\n\n%s\n\n%s\n\n%s\n\n%s' \
+              "🎉 Thanks @$login! You're now on the [contributors ladder]($LADDER), and here's your contributor card:" \
+              "[![Contributor card for @$login]($image)]($page)" \
+              "It's yours to share: **[post it on X]($x)** · [LinkedIn]($linkedin) · [Bluesky]($bluesky). It updates every time you add a game." \
+              "If the list helps you, a ⭐ on the repo helps others find it." \
+              "$MARKER"
+          else
+            printf -v body '%s\n\n%s' \
+              "🎉 Thanks @$login! You're now on the [contributors ladder]($LADDER). If the list helps you, a ⭐ helps others find it." \
+              "$MARKER"
+          fi
           gh api "repos/$REPO/issues/$number/comments" -f body="$body" --silent
-          echo "Thanked @$login on #$number."
+          echo "Thanked @$login on #$number${card:+ with their card}."
