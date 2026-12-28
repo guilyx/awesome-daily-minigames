@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 403,
+    "games": 404,
     "categories": 18,
     "reddit": 21
   },
@@ -2900,6 +2900,17 @@
       "platform": "web",
       "description": "Answer seven daily campus trivia prompts against a timer, where less obvious correct answers score more points.",
       "tags": []
+    },
+    {
+      "id": "keillion-game",
+      "name": "Keillion Game",
+      "url": "https://keilliongame.com/",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Answer seven timed open-ended prompts across a 210-category vault where rarer valid answers dive deeper toward 7,000 meters.",
+      "tags": [
+        "unlimited"
+      ]
     },
     {
       "id": "krillion-auf-deutsch",

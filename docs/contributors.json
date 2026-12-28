@@ -1746,6 +1746,23 @@
     },
     {
       "rank": 31,
+      "login": "mgt19888",
+      "avatar": "https://avatars.githubusercontent.com/u/48854897?v=4",
+      "url": "https://github.com/mgt19888",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Keillion Game",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/317",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 31,
       "login": "molimao",
       "avatar": "https://avatars.githubusercontent.com/u/47518904?v=4",
       "url": "https://github.com/molimao",
@@ -3461,6 +3478,16 @@
       "userId": 284402287,
       "added": [
         "ODDLINK"
+      ]
+    },
+    "317": {
+      "number": 317,
+      "title": "Add Keillion Game",
+      "merged": "2026-12-28",
+      "login": "mgt19888",
+      "userId": 48854897,
+      "added": [
+        "Keillion Game"
       ]
     },
     "323": {
