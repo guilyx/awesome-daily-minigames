@@ -1568,6 +1568,23 @@
     },
     {
       "rank": 28,
+      "login": "15564412316-blip",
+      "avatar": "https://avatars.githubusercontent.com/u/248394341?v=4",
+      "url": "https://github.com/15564412316-blip",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Play Headcount to visual",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/271",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 28,
       "login": "carrabre",
       "avatar": "https://avatars.githubusercontent.com/u/40183833?v=4",
       "url": "https://github.com/carrabre",
@@ -3075,6 +3092,16 @@
       "userId": 44554219,
       "added": [
         "CrowdGuess"
+      ]
+    },
+    "271": {
+      "number": 271,
+      "title": "Add Play Headcount to visual",
+      "merged": "2026-12-28",
+      "login": "15564412316-blip",
+      "userId": 248394341,
+      "added": [
+        "Play Headcount"
       ]
     },
     "276": {

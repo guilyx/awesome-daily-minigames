@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 386,
+    "games": 387,
     "categories": 18,
     "reddit": 21
   },
@@ -3168,6 +3168,17 @@
       "tags": [
         "unlimited",
         "multiplayer"
+      ]
+    },
+    {
+      "id": "play-headcount",
+      "name": "Play Headcount",
+      "url": "https://playheadcount.com/",
+      "category": "visual",
+      "platform": "web",
+      "description": "Inspect five quirky animated rooms each day and estimate the exact crowd count, with an unlimited practice mode.",
+      "tags": [
+        "unlimited"
       ]
     },
     {
