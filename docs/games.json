@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 400,
+    "games": 401,
     "categories": 18,
     "reddit": 21
   },
@@ -789,6 +789,15 @@
       "category": "crosswords",
       "platform": "web",
       "description": "A crossword with no clues at all — every letter appears exactly once and logic does the rest.",
+      "tags": []
+    },
+    {
+      "id": "vennett-daily-cryptic",
+      "name": "Vennett Daily Cryptic",
+      "url": "https://vennett.app/en/criptico",
+      "category": "crosswords",
+      "platform": "web",
+      "description": "One cryptic clue a day on money and markets, with separate hints for the definition, indicator, fodder and letters.",
       "tags": []
     },
     {

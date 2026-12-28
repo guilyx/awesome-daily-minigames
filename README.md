@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **400 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **401 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -130,6 +130,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [STAT Mini Crossword](https://www.statnews.com/stat-mini-crossword/) - A mini crossword with a health, biotech and medicine slant.
 - 🟠 [Syllacrostic](https://www.reddit.com/r/syllacrostic/) - An acrostic built out of syllables rather than single letters.
 - [Unolingo](https://games.usatoday.com/games/uclick-unolingo) - A crossword with no clues at all — every letter appears exactly once and logic does the rest.
+- [Vennett Daily Cryptic](https://vennett.app/en/criptico) - One cryptic clue a day on money and markets, with separate hints for the definition, indicator, fodder and letters.
 - [Washington Post Crossword](https://www.washingtonpost.com/games/crossword/) - A full-size free daily crossword with an easy Sunday-to-Saturday difficulty ramp.
 - [Word Seesaw](https://wordseesaw.com/) - Swap pairs of letters across a grid of words until every row answers its clue, in as few swaps as possible.
 

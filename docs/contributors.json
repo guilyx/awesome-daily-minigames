@@ -1729,6 +1729,23 @@
     },
     {
       "rank": 31,
+      "login": "manuelllf",
+      "avatar": "https://avatars.githubusercontent.com/u/270022983?v=4",
+      "url": "https://github.com/manuelllf",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Vennett Daily Cryptic to Crosswords",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/301",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 31,
       "login": "molimao",
       "avatar": "https://avatars.githubusercontent.com/u/47518904?v=4",
       "url": "https://github.com/molimao",
@@ -3380,6 +3397,16 @@
       "userId": 85749996,
       "added": [
         "Smartest Country Games"
+      ]
+    },
+    "301": {
+      "number": 301,
+      "title": "Add Vennett Daily Cryptic to Crosswords",
+      "merged": "2026-12-28",
+      "login": "manuelllf",
+      "userId": 270022983,
+      "added": [
+        "Vennett Daily Cryptic"
       ]
     },
     "323": {
