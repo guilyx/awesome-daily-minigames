@@ -2574,6 +2574,16 @@
 # ------------------------------------------------------------------------ hubs
 - name: GuessiLoop
   url: https://guessiloop.com/
+
+- name: Playmixy
+  url: https://playmixy.com/
+  category: hubs
+  platform: web
+  description: Answer daily trivia prompts with rare or popular answers, or pin a country that fits the day's map clue.
+  tags: [unlimited]
+
+- name: Puzzmo
+  url: https://www.puzzmo.com/
   category: hubs
   platform: web
   description: Free no-login arcade hub combining daily 1,000-point challenges and unlimited practice modes for rare-answer trivia, perception, and word games.
