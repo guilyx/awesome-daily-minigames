@@ -1936,6 +1936,23 @@
     },
     {
       "rank": 32,
+      "login": "hellomaxing",
+      "avatar": "https://avatars.githubusercontent.com/u/35632891?v=4",
+      "url": "https://github.com/hellomaxing",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Mapdle to Geography & Maps",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/188",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 32,
       "login": "hugoles",
       "avatar": "https://avatars.githubusercontent.com/u/67278688?v=4",
       "url": "https://github.com/hugoles",
@@ -4386,6 +4403,17 @@
       "userId": 10185052,
       "added": [
         "Warmer Warmer"
+      ]
+    },
+    "329": {
+      "number": 329,
+      "title": "Add Mapdle to Geography & Maps",
+      "merged": "2026-12-28",
+      "login": "hellomaxing",
+      "issue": 188,
+      "userId": 35632891,
+      "added": [
+        "Mapdle"
       ]
     }
   }

@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 438,
+    "games": 439,
     "categories": 18,
     "reddit": 21
   },
@@ -1944,6 +1944,15 @@
       "category": "geography",
       "platform": "web",
       "description": "Twenty-four geography modes with five shared daily rounds each, from redrawing a missing border to naming country outlines.",
+      "tags": []
+    },
+    {
+      "id": "mapdle",
+      "name": "Mapdle",
+      "url": "https://mapdle.app/",
+      "category": "geography",
+      "platform": "web",
+      "description": "Pin five historical milestones on an unlabeled world map, scored by country and distance.",
       "tags": []
     },
     {

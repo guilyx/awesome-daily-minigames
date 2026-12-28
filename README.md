@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **438 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **439 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -273,6 +273,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Globle Capitals](https://globle-capitals.com/) - The same hot-and-cold globe, but you are hunting a capital city.
 - [Juxtastat](https://urbanstats.org/quiz.html) - Head-to-head statistical comparisons between real places — which one is denser, richer, hotter.
 - [Mapcade](https://mapcade.app/) - Twenty-four geography modes with five shared daily rounds each, from redrawing a missing border to naming country outlines.
+- [Mapdle](https://mapdle.app/) - Pin five historical milestones on an unlabeled world map, scored by country and distance.
 - [Mapster](https://mapster.teuteuf.fr/) - Rebuild a map from scattered country pieces.
 - [Originle](https://originle.app/) - Watch short video clues from a daily guest and guess which country they come from.
 - [Satle](https://satle.ca/) - Identify a city from a slowly zooming-out satellite image.
