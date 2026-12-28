@@ -2674,6 +2674,17 @@
       "tags": []
     },
     {
+      "id": "crowdguess",
+      "name": "CrowdGuess",
+      "url": "https://minigamedaily.com/",
+      "category": "trivia",
+      "platform": "web",
+      "description": "Guess the most common answer to five daily survey prompts, with one double-or-nothing bet per day and a two-player mind-meld round.",
+      "tags": [
+        "unlimited"
+      ]
+    },
+    {
       "id": "daily-dozen-trivia",
       "name": "Daily Dozen Trivia",
       "url": "https://dailydozentrivia.com/",
@@ -3635,17 +3646,6 @@
       "platform": "web",
       "description": "Quordle, Blossom and friends, hosted by the dictionary itself.",
       "tags": []
-    },
-    {
-      "id": "minigamedaily",
-      "name": "MiniGameDaily",
-      "url": "https://minigamedaily.com/",
-      "category": "hubs",
-      "platform": "web",
-      "description": "Free daily browser puzzle hub with 25-second rarity-scoring trivia drills, daily consensus surveys, and an interactive 197-country world map game.",
-      "tags": [
-        "unlimited"
-      ]
     },
     {
       "id": "netflix-puzzled",

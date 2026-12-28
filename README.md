@@ -379,6 +379,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Age of the Day](https://ageoftheday.com/) - Ten shared nostalgia questions estimate your age every day, with a result card, streak and friend challenge link.
 - [Batter Hurry!](https://webgamesdaily.com/batter-hurry) - Answer five daily trivia questions by typing, where faster answers save more pancakes from burning.
 - [Clocked](https://playclocked.com/) - Twenty general-knowledge questions against a five-minute clock; type answers in any order and they slot into place.
+- [CrowdGuess](https://minigamedaily.com/) - Guess the most common answer to five daily survey prompts, with one double-or-nothing bet per day and a two-player mind-meld round.
 - [Daily Dozen Trivia](https://dailydozentrivia.com/) - Twelve questions a day across a fixed set of categories, with a streak to protect.
 - [Deep Cut](https://gameslikewordle.org/games-like-krillion) - Answer five daily prompts in 30 seconds each, where rarer correct answers score higher.
 - [Enginillion](https://enginillion.org/) - Answer seven daily engineering prompts against a 25-second timer, where rarer correct answers score more and descend deeper into a pixel lab.
@@ -507,7 +508,6 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Lex.Games](https://lex.games/) - Six free word puzzles a day, including a mini crossword and a Connections variant.
 - [LinkedIn Games](https://www.linkedin.com/games/) - Queens, Tango, Zip, Pinpoint and Crossclimb — free, but you need a LinkedIn account.
 - [Merriam-Webster Games](https://www.merriam-webster.com/games) - Quordle, Blossom and friends, hosted by the dictionary itself.
-- [MiniGameDaily](https://minigamedaily.com/) - Free daily browser puzzle hub with 25-second rarity-scoring trivia drills, daily consensus surveys, and an interactive 197-country world map game.
 - [Netflix Puzzled](https://www.netflix.com/tudum/puzzled) - Netflix's free daily puzzle collection — sudoku, jigsaws, crosswords and word games.
 - [The New Yorker Puzzles & Games](https://www.newyorker.com/puzzles-and-games-dept) - Crosswords, cryptics and original word games from the magazine.
 - [Nibble Games](https://nibble.games/) - A set of short pencil-and-paper style puzzles refreshed daily.
