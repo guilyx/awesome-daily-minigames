@@ -70,6 +70,9 @@
     - name: Dle Games
       url: https://dlegames.io/
       description: Free catalog of 86+ Wordle-like daily and unlimited puzzles with favorites and My Daily tracking.
+    - name: Daily List
+      url: https://dailylist.games/
+      description: Free daily browser games grouped by estimated play time, with spoiler-free guides.
 
 - id: communities
   title: Communities
