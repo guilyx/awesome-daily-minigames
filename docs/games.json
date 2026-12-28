@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 412,
+    "games": 413,
     "categories": 18,
     "reddit": 21
   },
@@ -1734,6 +1734,15 @@
         "nyt",
         "classic"
       ]
+    },
+    {
+      "id": "sundial-strait",
+      "name": "Sundial Strait",
+      "url": "https://lz020316.github.io/sundial-strait/#daily",
+      "category": "logic",
+      "platform": "web",
+      "description": "Sail a ferry along every route exactly once, crossing by day or night as each route's gate demands, and finish at the lighthouse.",
+      "tags": []
     },
     {
       "id": "sunset",
