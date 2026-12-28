@@ -1597,6 +1597,23 @@
     },
     {
       "rank": 27,
+      "login": "sherotree",
+      "avatar": "https://avatars.githubusercontent.com/u/30014895?v=4",
+      "url": "https://github.com/sherotree",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Block Puzzle to Logic & Deduction",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/pull/266",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 27,
       "login": "wuxianzhiai",
       "avatar": "https://avatars.githubusercontent.com/u/268595669?v=4",
       "url": "https://github.com/wuxianzhiai",
@@ -3023,6 +3040,16 @@
       "userId": 40183833,
       "added": [
         "Japanese Tea Label Quiz"
+      ]
+    },
+    "266": {
+      "number": 266,
+      "title": "Add Block Puzzle to Logic & Deduction",
+      "merged": "2026-12-28",
+      "login": "sherotree",
+      "userId": 30014895,
+      "added": [
+        "Block Puzzle"
       ]
     },
     "276": {
