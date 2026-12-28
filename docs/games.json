@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 442,
+    "games": 443,
     "categories": 18,
     "reddit": 21
   },
@@ -913,6 +913,15 @@
       "category": "word-grids",
       "platform": "web",
       "description": "Build words up a tower of cells where every level constrains the next.",
+      "tags": []
+    },
+    {
+      "id": "daily-word-search",
+      "name": "Daily Word Search",
+      "url": "https://coffeehourgames.com/daily-word-search/",
+      "category": "word-grids",
+      "platform": "web",
+      "description": "Find every word from the day's themed list in a grid that grows through the week, in six languages.",
       "tags": []
     },
     {
