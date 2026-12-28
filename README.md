@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **381 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **382 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -293,6 +293,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Guess The Audio](https://guesstheaudio.com/) - Identify the track from progressively longer snippets, Heardle-style.
 - [Harmonies](https://harmonies.io/) - Connections for music nerds — group sixteen artists, songs or albums into four sets.
 - [Heardle Daily](https://www.heardle.info/daily/) - A community-run continuation of Heardle after Spotify shut the original down.
+- [Kpopillion](https://kpopillion.io/) - Name K-pop groups, idols and songs for seven timed daily prompts, where rarer correct answers score more.
 - [Lyricle](https://www.lyricle.app/) - Guess the song from its lyrics, revealed a line at a time.
 - [Melodillion](https://melodillion.io/) - Name an answer to seven music prompts in 25 seconds each; any correct answer counts, but rarer picks score more.
 - [MeloGuessr](https://meloguessr.com/) - GeoGuessr's format applied to sheet music and melodies.

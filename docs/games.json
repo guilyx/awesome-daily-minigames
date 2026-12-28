@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 381,
+    "games": 382,
     "categories": 18,
     "reddit": 21
   },
@@ -2038,6 +2038,17 @@
       "description": "A community-run continuation of Heardle after Spotify shut the original down.",
       "tags": [
         "audio"
+      ]
+    },
+    {
+      "id": "kpopillion",
+      "name": "Kpopillion",
+      "url": "https://kpopillion.io/",
+      "category": "music",
+      "platform": "web",
+      "description": "Name K-pop groups, idols and songs for seven timed daily prompts, where rarer correct answers score more.",
+      "tags": [
+        "unlimited"
       ]
     },
     {
