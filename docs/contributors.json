@@ -1967,6 +1967,23 @@
     },
     {
       "rank": 31,
+      "login": "quotewiseio",
+      "avatar": "https://avatars.githubusercontent.com/u/256663063?v=4",
+      "url": "https://github.com/quotewiseio",
+      "contributions": 1,
+      "first": "2026-12-28",
+      "last": "2026-12-28",
+      "recent": [
+        {
+          "title": "Add Letters into Quotes to Word Guessing",
+          "url": "https://github.com/guilyx/awesome-daily-minigames/issues/300",
+          "merged": "2026-12-28"
+        }
+      ],
+      "entries": 1
+    },
+    {
+      "rank": 31,
       "login": "savithherath-jpg",
       "avatar": "https://avatars.githubusercontent.com/u/291678656?v=4",
       "url": "https://github.com/savithherath-jpg",
@@ -3738,6 +3755,17 @@
       "userId": 40999593,
       "added": [
         "Linklit"
+      ]
+    },
+    "304": {
+      "number": 304,
+      "title": "Add Letters into Quotes to Word Guessing",
+      "merged": "2026-12-28",
+      "login": "quotewiseio",
+      "issue": 300,
+      "userId": 256663063,
+      "added": [
+        "Letters into Quotes"
       ]
     },
     "310": {

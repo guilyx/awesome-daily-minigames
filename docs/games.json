@@ -1,7 +1,7 @@
 {
   "generated": "run `npm run build` to regenerate — do not edit by hand",
   "counts": {
-    "games": 414,
+    "games": 415,
     "categories": 18,
     "reddit": 21
   },
@@ -241,6 +241,15 @@
       "tags": [
         "unlimited"
       ]
+    },
+    {
+      "id": "letters-into-quotes",
+      "name": "Letters into Quotes",
+      "url": "https://quotewise.io/games/letters/",
+      "category": "word-guessing",
+      "platform": "web",
+      "description": "Guess letters to reveal a hidden quote with its author as the hint, where vowels cost two guesses and consonants one.",
+      "tags": []
     },
     {
       "id": "lirdle",

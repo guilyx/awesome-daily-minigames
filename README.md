@@ -2,7 +2,7 @@
 
 > A curated list of games that give you one puzzle a day and then politely ask you to come back tomorrow.
 
-Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **414 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
+Wordle proved something small: a puzzle everybody gets exactly one of, at the same time, with a spoiler-free way to brag about it. Hundreds of games have been built on that shape since — some brilliant, most forgettable. This list is the curated cut: **415 games across 18 categories**, including **21 that you play inside a Reddit post** without ever leaving the app.
 
 Every entry is free to start playing, resets on a daily cadence, and is short enough to finish before your coffee goes cold.
 
@@ -62,6 +62,7 @@ Missing something, or found one that has gone dark? Adding an entry is a five-li
 - [Fibble](https://fibble.xyz/) - Every row of feedback contains exactly one lie.
 - [hello wordl](https://hellowordl.net/) - Unlimited Wordle with an adjustable word length from four to eleven letters.
 - [Le Mot](https://wordle.louan.me/) - Wordle, but in french.
+- [Letters into Quotes](https://quotewise.io/games/letters/) - Guess letters to reveal a hidden quote with its author as the hint, where vowels cost two guesses and consonants one.
 - [Lirdle](https://lirdle.com/) - Wordle where the game lies to you once per guess and you have to work out which tile it was.
 - [Middle Word](https://middleword.games/) - Daily alphabetical word-narrowing puzzle where each guess tightens upper and lower dictionary bounds until you pinpoint the hidden word.
 - [Octordle](https://www.britannica.com/games/octordle/) - Eight boards solved in parallel with thirteen guesses.
