@@ -1619,9 +1619,9 @@
 
 - name: Bucketle
   url: https://bucketle.com/
-  category: sports
+  category: hubs
   platform: web
-  description: Seven daily NBA trivia games at midnight ET — 3x3 grid, player connections, wordle, jumpshot silhouettes, and stat deduction.
+  description: Seven daily NBA games that reset at midnight ET, from a 3x3 player grid and connections to guessing a player from a jumpshot animation.
   tags: [unlimited]
 
 - name: Connections Sports Edition
