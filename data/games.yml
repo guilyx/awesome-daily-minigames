@@ -2802,3 +2802,10 @@
   category: hubs
   platform: web
   description: Five shared daily puzzles covering word swaps, word connections, semantic clue hunting, chess-style challenges and illustrated logic.
+
+- name: Unlimited Krillion
+  url: https://unlimitedkrillion.com/
+  category: trivia
+  platform: web
+  description: Answer daily or endless open-ended trivia prompts across themed packs and 19 languages, scoring deeper for rarer valid answers.
+  tags: [unlimited]
