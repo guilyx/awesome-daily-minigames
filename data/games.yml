@@ -2189,6 +2189,13 @@
   platform: web
   description: Reproduce the target colour by mixing your own.
 
+- name: Color Mixing Game
+  url: https://colormixing.app/
+  category: visual
+  platform: web
+  description: Mix drops of five paints to camouflage a chameleon against three daily target colors, keeping the best of three attempts for each.
+  tags: [unlimited]
+
 - name: Colorecall
   url: https://www.colorecall.com/
   category: visual
