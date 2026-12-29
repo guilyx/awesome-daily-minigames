@@ -1617,6 +1617,13 @@
   description: Name a valid NFL player, quarterback, or team for seven 25-second prompts, where rarer answers score up to 100 points.
   tags: [unlimited]
 
+- name: Bucketle
+  url: https://bucketle.com/
+  category: hubs
+  platform: web
+  description: Seven daily NBA games that reset at midnight ET, from a 3x3 player grid and connections to guessing a player from a jumpshot animation.
+  tags: [unlimited]
+
 - name: Connections Sports Edition
   url: https://www.nytimes.com/athletic/connections-sports-edition
   category: sports
