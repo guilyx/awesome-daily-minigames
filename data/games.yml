@@ -1157,6 +1157,13 @@
   description: Name the country from its silhouette, with distance and bearing hints after each miss.
   tags: [classic]
 
+- name: Wherele
+  url: https://wherele.com/
+  category: geography
+  platform: web
+  description: Listen to and watch real speakers across 100+ world languages and regional accents on a daily 5-stop World Tour, then pinpoint each origin on the map.
+  tags: [audio, non-english]
+
 - name: Chartered
   url: https://playchartered.com/
   category: geography
