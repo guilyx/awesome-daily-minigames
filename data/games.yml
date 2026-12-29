@@ -2802,3 +2802,10 @@
   category: hubs
   platform: web
   description: Five shared daily puzzles covering word swaps, word connections, semantic clue hunting, chess-style challenges and illustrated logic.
+
+- name: ORBIDRAFT
+  url: https://treemiddle.github.io/orbidraft/
+  category: arcade
+  platform: web
+  description: Drop and merge physics orbs with relic synergies in a 40-drop daily showdown or endless roguelike run.
+  tags: [unlimited]
