@@ -2189,6 +2189,13 @@
   platform: web
   description: Reproduce the target colour by mixing your own.
 
+- name: Color Matching Game
+  url: https://colormatchinggame.io/
+  category: visual
+  platform: web
+  description: Mix six subtractive paint tubes using a Kubelka-Munk pigment model to match target swatches, solve Hex recipes, or race an eight-round RYB color wheel.
+  tags: [unlimited]
+
 - name: Colorecall
   url: https://www.colorecall.com/
   category: visual
