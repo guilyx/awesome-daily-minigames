@@ -2189,6 +2189,13 @@
   platform: web
   description: Reproduce the target colour by mixing your own.
 
+- name: Color Matching Game
+  url: https://colormatchinggame.io/
+  category: visual
+  platform: web
+  description: Match today's 3 shared daily swatches (00:00 UTC) by mixing six subtractive Kubelka-Munk paint tubes, scored with CIEDE2000, plus a 14-day archive.
+  tags: [unlimited]
+
 - name: Colorecall
   url: https://www.colorecall.com/
   category: visual
