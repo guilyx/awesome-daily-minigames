@@ -448,6 +448,12 @@
   platform: web
   description: A free mini in the same shape as the NYT one, no account required.
 
+- name: Lantern Round
+  url: https://verbavocab.com/lantern-round/
+  category: crosswords
+  platform: web
+  description: Twenty short clues on a ring of letters, 180 seconds; pass and the clue returns on the next lap. Clues in five languages, answers in English.
+
 - name: Lex Mini Crossword
   url: https://lex.games/mini/
   category: crosswords
