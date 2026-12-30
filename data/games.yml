@@ -2377,6 +2377,13 @@
   platform: web
   description: A new pair of near-identical images every day.
 
+- name: Tidefindle
+  url: https://nerionx.com/games/tidefindle/
+  category: visual
+  platform: web
+  description: Find five treasures among 64 beach objects by matching each clue's shape and colour, even when the object is rotated.
+  tags: [unlimited]
+
 - name: Toon Tone
   url: https://toontone.io/
   category: visual
