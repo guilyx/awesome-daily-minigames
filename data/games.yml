@@ -2193,7 +2193,7 @@
   url: https://colormatchinggame.io/
   category: visual
   platform: web
-  description: Mix six subtractive paint tubes using a Kubelka-Munk pigment model to match target swatches, solve Hex recipes, or race an eight-round RYB color wheel.
+  description: Match today's 3 shared daily swatches (00:00 UTC) by mixing six subtractive Kubelka-Munk paint tubes, scored with CIEDE2000, plus a 14-day archive.
   tags: [unlimited]
 
 - name: Colorecall
