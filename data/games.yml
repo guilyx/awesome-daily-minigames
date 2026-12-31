@@ -515,6 +515,7 @@
   platform: web
   description: Seven letters, one mandatory centre letter, and a very long tail of obscure words.
   tags: [nyt, classic]
+
 - name: Spelling Bee Answers Today
       url: https://spellingbeeanswerstoday.com/answers/
       category: word-grids
