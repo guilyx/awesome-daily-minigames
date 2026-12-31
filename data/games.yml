@@ -2539,6 +2539,12 @@
   platform: web
   description: One daily minigolf course, shared par, and 2D or 3D replays of everyone's shots.
 
+- name: Reaction Time Game
+  url: https://gameseachday.com/reaction-time-game
+  category: arcade
+  platform: web
+  description: Measure reflex speed across five daily rounds including an amber WAIT decoy and a 3x3 target burst, with unlimited five-trial practice.
+
 - name: Rogule
   url: https://rogule.com/
   category: arcade
