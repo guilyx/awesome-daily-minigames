@@ -888,6 +888,12 @@
   platform: web
   description: Shunt eight numbered train cars across three short tracks to line up the day's five in the fewest moves.
 
+- name: Deduce
+  url: https://deduce.studio/daily
+  category: logic
+  platform: web
+  description: A daily murder mystery on a logic grid where you read the clues, rule out suspects, weapons and rooms, and make a single accusation.
+
 - name: Domino Fit
   url: https://dominofit.isotropic.us/
   category: logic
