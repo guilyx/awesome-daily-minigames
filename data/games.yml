@@ -2165,6 +2165,12 @@
   platform: web
   description: Estimate the angle in degrees, with warmer and colder feedback.
 
+- name: Amountle
+  url: https://www.amountle.dev/
+  category: visual
+  platform: web
+  description: Watch objects pour into a jar and estimate the count in 15 seconds, with partial credit for close guesses across five rounds.
+
 - name: Ballpark
   url: https://ballparkdaily.com/
   category: visual
