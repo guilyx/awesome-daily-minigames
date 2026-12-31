@@ -892,7 +892,7 @@
   url: https://deduce.studio/daily
   category: logic
   platform: web
-  description: A daily murder mystery on a logic grid: read the clues, rule out suspects, weapons and rooms, and make a single accusation.
+  description: A daily murder mystery on a logic grid where you read the clues, rule out suspects, weapons and rooms, and make a single accusation.
 
 - name: Domino Fit
   url: https://dominofit.isotropic.us/
