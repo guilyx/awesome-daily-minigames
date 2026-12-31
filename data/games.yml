@@ -515,8 +515,12 @@
   platform: web
   description: Seven letters, one mandatory centre letter, and a very long tail of obscure words.
   tags: [nyt, classic]
-
-- name: BeeHints Daily
+- name: Spelling Bee Answers Today
+      url: https://spellingbeeanswerstoday.com/answers/
+      category: word-grids
+      platform: web
+      description: A new Spelling Bee puzzle every day: build words from seven letters around a centre letter, with hints and answers.
+      - name: BeeHints Daily
   url: https://www.beehints.com/play
   category: word-grids
   platform: web
