@@ -1610,6 +1610,13 @@
   platform: web
   description: Sketch the hidden part of five real sports stat charts, then see how close your line came to the actual data.
 
+- name: Skillion
+  url: https://skillion.io/
+  category: sports
+  platform: web
+  description: Name sports answers across seven 25-second daily prompts, where rarer correct answers score more.
+  tags: [unlimited]
+
 - name: Blitzillion
   url: https://blitzillion.io/
   category: sports
