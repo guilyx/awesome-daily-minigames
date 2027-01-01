@@ -1902,6 +1902,12 @@
   description: Guess the most common answer to five daily survey prompts, with one double-or-nothing bet per day and a two-player mind-meld round.
   tags: [unlimited]
 
+- name: Daily 5
+  url: https://settlenothing.com/daily
+  category: trivia
+  platform: web
+  description: Pick a side in five daily matchups and see how often you agree with the crowd.
+
 - name: Daily Dozen Trivia
   url: https://dailydozentrivia.com/
   category: trivia
