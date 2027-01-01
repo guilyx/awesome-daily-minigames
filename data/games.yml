@@ -2802,3 +2802,10 @@
   category: hubs
   platform: web
   description: Five shared daily puzzles covering word swaps, word connections, semantic clue hunting, chess-style challenges and illustrated logic.
+
+- name: EXIT 101
+  url: https://exit101.app/
+  category: trivia
+  platform: web
+  description: Drive an illustrated San Francisco Bay Area highway across 7 timed local trivia prompts, earning double miles for rare answers.
+  tags: [multiplayer, audio]
