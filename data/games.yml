@@ -2281,6 +2281,13 @@
   platform: web
   description: Find a blank 3D figure camouflaged somewhere in the daily photo, scored on how fast and in how few clicks you spot it.
 
+- name: Missed By Most
+  url: https://missedbymost.com/
+  category: visual
+  platform: web
+  description: Pick five details in the daily photo in a minute, aiming for the ones other players are least likely to choose.
+  tags: [paywalled]
+
 - name: Paint Swirl Game
   url: https://paintswirlgames.com/
   category: visual
