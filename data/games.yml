@@ -913,6 +913,12 @@
   description: Drag dots until no lines cross on six shared daily untangling boards, with frozen, fused and linked dot twists.
   tags: [paywalled]
 
+- name: Faded Maps
+  url: https://fadedmaps.com/
+  category: logic
+  platform: web
+  description: Place mountains and hidden landmarks on a faded map so every expedition journal's route fits, with a new map each day.
+
 - name: Fibs' Laser Chase
   url: https://lieofsight.com/laser
   category: logic
