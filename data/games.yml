@@ -1738,6 +1738,12 @@
   platform: web
   description: Name the game from up to six screenshots, starting with the least helpful one.
 
+- name: Guess the Score
+  url: https://critless.gg/guess
+  category: video-games
+  platform: web
+  description: Read five player reviews of a named game and guess the 1-to-10 rating each reviewer gave, with partial credit for near misses.
+
 - name: HowLongToBeat Daily
   url: https://howlongtobeat.com/play
   category: video-games
