@@ -516,11 +516,17 @@
   description: Seven letters, one mandatory centre letter, and a very long tail of obscure words.
   tags: [nyt, classic]
 
-- name: BeeHints Daily
+      - name: BeeHints Daily
   url: https://www.beehints.com/play
   category: word-grids
   platform: web
   description: Make words from a seven-letter hive that must use the centre letter, and hunt for the pangram.
+
+- name: Spelling Bee Answers Today
+    url: https://spellingbeeanswerstoday.com/solver/
+    category: word-grids
+    platform: web
+    description: Enter seven letters and a centre letter, and the solver finds every word and the pangram in your browser, so you can practise before you check the daily answers.
 
 - name: Blossom
   url: https://www.merriam-webster.com/games/blossom-word-game
